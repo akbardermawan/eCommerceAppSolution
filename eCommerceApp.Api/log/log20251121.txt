@@ -1,0 +1,57 @@
+2025-11-21 06:29:21.667 +07:00 [INF] Application is building
+2025-11-21 06:29:22.129 +07:00 [ERR] Application ffailed to start
+System.AggregateException: Some services are not able to be constructed (Error while validating the service descriptor 'ServiceType: eCommerceApp.Application.Services.Interfaces.Cart.ICartService Lifetime: Scoped ImplementationType: eCommerceApp.Application.Services.Implementations.Cart.CartService': Unable to resolve service for type 'eCommerceApp.Application.Services.Interfaces.Cart.IPaymentService' while attempting to activate 'eCommerceApp.Application.Services.Implementations.Cart.CartService'.)
+ ---> System.InvalidOperationException: Error while validating the service descriptor 'ServiceType: eCommerceApp.Application.Services.Interfaces.Cart.ICartService Lifetime: Scoped ImplementationType: eCommerceApp.Application.Services.Implementations.Cart.CartService': Unable to resolve service for type 'eCommerceApp.Application.Services.Interfaces.Cart.IPaymentService' while attempting to activate 'eCommerceApp.Application.Services.Implementations.Cart.CartService'.
+ ---> System.InvalidOperationException: Unable to resolve service for type 'eCommerceApp.Application.Services.Interfaces.Cart.IPaymentService' while attempting to activate 'eCommerceApp.Application.Services.Implementations.Cart.CartService'.
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteFactory.CreateArgumentCallSites(ServiceIdentifier serviceIdentifier, Type implementationType, CallSiteChain callSiteChain, ParameterInfo[] parameters, Boolean throwIfCallSiteNotFound)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteFactory.CreateConstructorCallSite(ResultCache lifetime, ServiceIdentifier serviceIdentifier, Type implementationType, CallSiteChain callSiteChain)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteFactory.TryCreateExact(ServiceDescriptor descriptor, ServiceIdentifier serviceIdentifier, CallSiteChain callSiteChain, Int32 slot)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteFactory.GetCallSite(ServiceDescriptor serviceDescriptor, CallSiteChain callSiteChain)
+   at Microsoft.Extensions.DependencyInjection.ServiceProvider.ValidateService(ServiceDescriptor descriptor)
+   --- End of inner exception stack trace ---
+   at Microsoft.Extensions.DependencyInjection.ServiceProvider.ValidateService(ServiceDescriptor descriptor)
+   at Microsoft.Extensions.DependencyInjection.ServiceProvider..ctor(ICollection`1 serviceDescriptors, ServiceProviderOptions options)
+   --- End of inner exception stack trace ---
+   at Microsoft.Extensions.DependencyInjection.ServiceProvider..ctor(ICollection`1 serviceDescriptors, ServiceProviderOptions options)
+   at Microsoft.Extensions.DependencyInjection.ServiceCollectionContainerBuilderExtensions.BuildServiceProvider(IServiceCollection services, ServiceProviderOptions options)
+   at Microsoft.Extensions.Hosting.HostApplicationBuilder.Build()
+   at Microsoft.AspNetCore.Builder.WebApplicationBuilder.Build()
+   at Program.<Main>$(String[] args) in D:\C sharp\eCommerce\eCommerceAppSolution\eCommerceApp.Api\Program.cs:line 47
+2025-11-21 06:29:35.978 +07:00 [INF] Application is building
+2025-11-21 06:29:36.064 +07:00 [ERR] Application ffailed to start
+System.AggregateException: Some services are not able to be constructed (Error while validating the service descriptor 'ServiceType: eCommerceApp.Application.Services.Interfaces.Cart.ICartService Lifetime: Scoped ImplementationType: eCommerceApp.Application.Services.Implementations.Cart.CartService': Unable to resolve service for type 'eCommerceApp.Application.Services.Interfaces.Cart.IPaymentService' while attempting to activate 'eCommerceApp.Application.Services.Implementations.Cart.CartService'.)
+ ---> System.InvalidOperationException: Error while validating the service descriptor 'ServiceType: eCommerceApp.Application.Services.Interfaces.Cart.ICartService Lifetime: Scoped ImplementationType: eCommerceApp.Application.Services.Implementations.Cart.CartService': Unable to resolve service for type 'eCommerceApp.Application.Services.Interfaces.Cart.IPaymentService' while attempting to activate 'eCommerceApp.Application.Services.Implementations.Cart.CartService'.
+ ---> System.InvalidOperationException: Unable to resolve service for type 'eCommerceApp.Application.Services.Interfaces.Cart.IPaymentService' while attempting to activate 'eCommerceApp.Application.Services.Implementations.Cart.CartService'.
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteFactory.CreateArgumentCallSites(ServiceIdentifier serviceIdentifier, Type implementationType, CallSiteChain callSiteChain, ParameterInfo[] parameters, Boolean throwIfCallSiteNotFound)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteFactory.CreateConstructorCallSite(ResultCache lifetime, ServiceIdentifier serviceIdentifier, Type implementationType, CallSiteChain callSiteChain)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteFactory.TryCreateExact(ServiceDescriptor descriptor, ServiceIdentifier serviceIdentifier, CallSiteChain callSiteChain, Int32 slot)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteFactory.GetCallSite(ServiceDescriptor serviceDescriptor, CallSiteChain callSiteChain)
+   at Microsoft.Extensions.DependencyInjection.ServiceProvider.ValidateService(ServiceDescriptor descriptor)
+   --- End of inner exception stack trace ---
+   at Microsoft.Extensions.DependencyInjection.ServiceProvider.ValidateService(ServiceDescriptor descriptor)
+   at Microsoft.Extensions.DependencyInjection.ServiceProvider..ctor(ICollection`1 serviceDescriptors, ServiceProviderOptions options)
+   --- End of inner exception stack trace ---
+   at Microsoft.Extensions.DependencyInjection.ServiceProvider..ctor(ICollection`1 serviceDescriptors, ServiceProviderOptions options)
+   at Microsoft.Extensions.DependencyInjection.ServiceCollectionContainerBuilderExtensions.BuildServiceProvider(IServiceCollection services, ServiceProviderOptions options)
+   at Microsoft.Extensions.Hosting.HostApplicationBuilder.Build()
+   at Microsoft.AspNetCore.Builder.WebApplicationBuilder.Build()
+   at Program.<Main>$(String[] args) in D:\C sharp\eCommerce\eCommerceAppSolution\eCommerceApp.Api\Program.cs:line 47
+2025-11-21 18:19:25.090 +07:00 [INF] Application is building
+2025-11-21 18:19:25.534 +07:00 [ERR] Application ffailed to start
+System.AggregateException: Some services are not able to be constructed (Error while validating the service descriptor 'ServiceType: eCommerceApp.Application.Services.Interfaces.Cart.ICartService Lifetime: Scoped ImplementationType: eCommerceApp.Application.Services.Implementations.Cart.CartService': Unable to resolve service for type 'eCommerceApp.Application.Services.Interfaces.Cart.IPaymentService' while attempting to activate 'eCommerceApp.Application.Services.Implementations.Cart.CartService'.)
+ ---> System.InvalidOperationException: Error while validating the service descriptor 'ServiceType: eCommerceApp.Application.Services.Interfaces.Cart.ICartService Lifetime: Scoped ImplementationType: eCommerceApp.Application.Services.Implementations.Cart.CartService': Unable to resolve service for type 'eCommerceApp.Application.Services.Interfaces.Cart.IPaymentService' while attempting to activate 'eCommerceApp.Application.Services.Implementations.Cart.CartService'.
+ ---> System.InvalidOperationException: Unable to resolve service for type 'eCommerceApp.Application.Services.Interfaces.Cart.IPaymentService' while attempting to activate 'eCommerceApp.Application.Services.Implementations.Cart.CartService'.
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteFactory.CreateArgumentCallSites(ServiceIdentifier serviceIdentifier, Type implementationType, CallSiteChain callSiteChain, ParameterInfo[] parameters, Boolean throwIfCallSiteNotFound)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteFactory.CreateConstructorCallSite(ResultCache lifetime, ServiceIdentifier serviceIdentifier, Type implementationType, CallSiteChain callSiteChain)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteFactory.TryCreateExact(ServiceDescriptor descriptor, ServiceIdentifier serviceIdentifier, CallSiteChain callSiteChain, Int32 slot)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteFactory.GetCallSite(ServiceDescriptor serviceDescriptor, CallSiteChain callSiteChain)
+   at Microsoft.Extensions.DependencyInjection.ServiceProvider.ValidateService(ServiceDescriptor descriptor)
+   --- End of inner exception stack trace ---
+   at Microsoft.Extensions.DependencyInjection.ServiceProvider.ValidateService(ServiceDescriptor descriptor)
+   at Microsoft.Extensions.DependencyInjection.ServiceProvider..ctor(ICollection`1 serviceDescriptors, ServiceProviderOptions options)
+   --- End of inner exception stack trace ---
+   at Microsoft.Extensions.DependencyInjection.ServiceProvider..ctor(ICollection`1 serviceDescriptors, ServiceProviderOptions options)
+   at Microsoft.Extensions.DependencyInjection.ServiceCollectionContainerBuilderExtensions.BuildServiceProvider(IServiceCollection services, ServiceProviderOptions options)
+   at Microsoft.Extensions.Hosting.HostApplicationBuilder.Build()
+   at Microsoft.AspNetCore.Builder.WebApplicationBuilder.Build()
+   at Program.<Main>$(String[] args) in D:\C sharp\eCommerce\eCommerceAppSolution\eCommerceApp.Api\Program.cs:line 47

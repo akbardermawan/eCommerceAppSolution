@@ -1,0 +1,35 @@
+2025-10-06 18:19:41.386 +07:00 [INF] Application is building
+2025-10-06 18:19:42.929 +07:00 [INF] Executed DbCommand (12ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+2025-10-06 18:19:43.253 +07:00 [INF] Executed DbCommand (6ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE IF NOT EXISTS "__EFMigrationsHistory" (
+    "MigrationId" character varying(150) NOT NULL,
+    "ProductVersion" character varying(32) NOT NULL,
+    CONSTRAINT "PK___EFMigrationsHistory" PRIMARY KEY ("MigrationId")
+);
+2025-10-06 18:19:43.258 +07:00 [INF] Acquiring an exclusive lock for migration application. See https://aka.ms/efcore-docs-migrations-lock for more information if this takes too long.
+2025-10-06 18:19:43.260 +07:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+LOCK TABLE "__EFMigrationsHistory" IN ACCESS EXCLUSIVE MODE
+2025-10-06 18:19:43.260 +07:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+2025-10-06 18:19:43.262 +07:00 [INF] No migrations were applied. The database is already up to date.
+2025-10-06 18:19:43.344 +07:00 [INF] User profile is available. Using 'C:\Users\User\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-10-06 18:19:43.419 +07:00 [INF] Application is running.....
+2025-10-06 18:19:43.519 +07:00 [INF] Now listening on: https://localhost:7291
+2025-10-06 18:19:43.520 +07:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-10-06 18:19:43.520 +07:00 [INF] Hosting environment: Development
+2025-10-06 18:19:43.520 +07:00 [INF] Content root path: D:\C#\eCommerceAppSolution\eCommerceApp.Api
+2025-10-06 18:19:43.810 +07:00 [INF] Request starting HTTP/2 GET https://localhost:7291/ - null null
+2025-10-06 18:19:43.933 +07:00 [INF] Executing endpoint 'HTTP: GET /'
+2025-10-06 18:19:43.935 +07:00 [INF] Executed endpoint 'HTTP: GET /'
+2025-10-06 18:19:43.936 +07:00 [INF] HTTP GET / responded 200 in 3.9829 ms
+2025-10-06 18:19:43.939 +07:00 [INF] Request finished HTTP/2 GET https://localhost:7291/ - 200 null text/plain; charset=utf-8 130.6469ms
+2025-10-06 18:19:43.985 +07:00 [INF] Request starting HTTP/2 GET https://localhost:7291/favicon.ico - null null
+2025-10-06 18:19:43.987 +07:00 [INF] HTTP GET /favicon.ico responded 404 in 0.1179 ms
+2025-10-06 18:19:43.987 +07:00 [INF] Request finished HTTP/2 GET https://localhost:7291/favicon.ico - 404 0 null 1.9835ms
+2025-10-06 18:19:43.988 +07:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7291/favicon.ico, Response status code: 404
+2025-10-06 20:18:20.541 +07:00 [INF] Application is shutting down...

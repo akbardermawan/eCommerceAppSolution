@@ -1,0 +1,986 @@
+2025-12-02 05:39:47.924 +07:00 [INF] Application is building
+2025-12-02 05:39:50.169 +07:00 [INF] Executed DbCommand (12ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+2025-12-02 05:39:50.443 +07:00 [INF] Executed DbCommand (6ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE IF NOT EXISTS "__EFMigrationsHistory" (
+    "MigrationId" character varying(150) NOT NULL,
+    "ProductVersion" character varying(32) NOT NULL,
+    CONSTRAINT "PK___EFMigrationsHistory" PRIMARY KEY ("MigrationId")
+);
+2025-12-02 05:39:50.449 +07:00 [INF] Acquiring an exclusive lock for migration application. See https://aka.ms/efcore-docs-migrations-lock for more information if this takes too long.
+2025-12-02 05:39:50.451 +07:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+LOCK TABLE "__EFMigrationsHistory" IN ACCESS EXCLUSIVE MODE
+2025-12-02 05:39:50.451 +07:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+2025-12-02 05:39:50.453 +07:00 [INF] No migrations were applied. The database is already up to date.
+2025-12-02 05:39:50.534 +07:00 [INF] User profile is available. Using 'C:\Users\User\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-12-02 05:39:50.611 +07:00 [INF] Application is running.....
+2025-12-02 05:39:50.701 +07:00 [INF] Now listening on: https://localhost:7291
+2025-12-02 05:39:50.702 +07:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-12-02 05:39:50.702 +07:00 [INF] Hosting environment: Development
+2025-12-02 05:39:50.702 +07:00 [INF] Content root path: D:\C sharp\eCommerce\eCommerceAppSolution\eCommerceApp.Api
+2025-12-02 05:39:50.965 +07:00 [INF] Request starting HTTP/2 GET https://localhost:7291/ - null null
+2025-12-02 05:39:51.326 +07:00 [INF] Executing endpoint 'HTTP: GET /'
+2025-12-02 05:39:51.327 +07:00 [INF] Executed endpoint 'HTTP: GET /'
+2025-12-02 05:39:51.329 +07:00 [INF] HTTP GET / responded 200 in 3.9672 ms
+2025-12-02 05:39:51.332 +07:00 [INF] Request finished HTTP/2 GET https://localhost:7291/ - 200 null text/plain; charset=utf-8 368.1828ms
+2025-12-02 05:39:51.349 +07:00 [INF] Request starting HTTP/2 GET https://localhost:7291/favicon.ico - null null
+2025-12-02 05:39:51.350 +07:00 [INF] HTTP GET /favicon.ico responded 404 in 0.1089 ms
+2025-12-02 05:39:51.350 +07:00 [INF] Request finished HTTP/2 GET https://localhost:7291/favicon.ico - 404 0 null 1.7125ms
+2025-12-02 05:39:51.351 +07:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7291/favicon.ico, Response status code: 404
+2025-12-02 05:39:55.096 +07:00 [INF] Request starting HTTP/2 OPTIONS https://localhost:7291/api/Product/all - null null
+2025-12-02 05:39:55.099 +07:00 [INF] CORS policy execution successful.
+2025-12-02 05:39:55.100 +07:00 [INF] Request finished HTTP/2 OPTIONS https://localhost:7291/api/Product/all - 204 null null 3.0657ms
+2025-12-02 05:39:55.101 +07:00 [INF] Request starting HTTP/2 GET https://localhost:7291/api/Product/all - null null
+2025-12-02 05:39:55.173 +07:00 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenExpiredException: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '16/11/2025 10:42:13', Current time (UTC): '01/12/2025 22:39:55'.
+   at Microsoft.IdentityModel.Tokens.ValidatorUtilities.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.Tokens.Validators.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateTokenPayloadAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateJWSAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+2025-12-02 05:39:55.180 +07:00 [INF] Bearer was not authenticated. Failure message: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '16/11/2025 10:42:13', Current time (UTC): '01/12/2025 22:39:55'.
+2025-12-02 05:39:55.180 +07:00 [INF] CORS policy execution successful.
+2025-12-02 05:39:55.180 +07:00 [INF] Executing endpoint 'eCommerceApp.Api.Controllers.ProductController.GetAll (eCommerceApp.Api)'
+2025-12-02 05:39:55.187 +07:00 [INF] Route matched with {action = "GetAll", controller = "Product", page = "", area = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll() on controller eCommerceApp.Api.Controllers.ProductController (eCommerceApp.Api).
+2025-12-02 05:39:55.449 +07:00 [INF] Executed DbCommand (7ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT p."Id", p."CategoryId", p."Description", p."Image", p."Name", p."Price", p."Quantity"
+FROM "Products" AS p
+2025-12-02 05:39:55.488 +07:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[eCommerceApp.Application.DTOs.Product.GetProduct, eCommerceApp.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-12-02 05:39:55.510 +07:00 [INF] Executed action eCommerceApp.Api.Controllers.ProductController.GetAll (eCommerceApp.Api) in 320.3871ms
+2025-12-02 05:39:55.510 +07:00 [INF] Executed endpoint 'eCommerceApp.Api.Controllers.ProductController.GetAll (eCommerceApp.Api)'
+2025-12-02 05:39:55.510 +07:00 [INF] HTTP GET /api/Product/all responded 200 in 330.5988 ms
+2025-12-02 05:39:55.514 +07:00 [INF] Request finished HTTP/2 GET https://localhost:7291/api/Product/all - 200 null application/json; charset=utf-8 412.7822ms
+2025-12-02 05:39:55.633 +07:00 [INF] Request starting HTTP/2 OPTIONS https://localhost:7291/api/Category/all - null null
+2025-12-02 05:39:55.634 +07:00 [INF] CORS policy execution successful.
+2025-12-02 05:39:55.634 +07:00 [INF] Request finished HTTP/2 OPTIONS https://localhost:7291/api/Category/all - 204 null null 0.4078ms
+2025-12-02 05:39:55.635 +07:00 [INF] Request starting HTTP/2 GET https://localhost:7291/api/Category/all - null null
+2025-12-02 05:39:55.636 +07:00 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenExpiredException: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '16/11/2025 10:42:13', Current time (UTC): '01/12/2025 22:39:55'.
+   at Microsoft.IdentityModel.Tokens.ValidatorUtilities.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.Tokens.Validators.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateTokenPayloadAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateJWSAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+2025-12-02 05:39:55.637 +07:00 [INF] Bearer was not authenticated. Failure message: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '16/11/2025 10:42:13', Current time (UTC): '01/12/2025 22:39:55'.
+2025-12-02 05:39:55.637 +07:00 [INF] CORS policy execution successful.
+2025-12-02 05:39:55.637 +07:00 [INF] Executing endpoint 'eCommerceApp.Api.Controllers.CategoryController.GetAll (eCommerceApp.Api)'
+2025-12-02 05:39:55.640 +07:00 [INF] Route matched with {action = "GetAll", controller = "Category", page = "", area = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll() on controller eCommerceApp.Api.Controllers.CategoryController (eCommerceApp.Api).
+2025-12-02 05:39:55.689 +07:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT c."Id", c."Name"
+FROM "Categories" AS c
+2025-12-02 05:39:55.692 +07:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[eCommerceApp.Application.DTOs.Category.GetCategory, eCommerceApp.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-12-02 05:39:55.693 +07:00 [INF] Executed action eCommerceApp.Api.Controllers.CategoryController.GetAll (eCommerceApp.Api) in 52.838ms
+2025-12-02 05:39:55.693 +07:00 [INF] Executed endpoint 'eCommerceApp.Api.Controllers.CategoryController.GetAll (eCommerceApp.Api)'
+2025-12-02 05:39:55.693 +07:00 [INF] HTTP GET /api/Category/all responded 200 in 56.2087 ms
+2025-12-02 05:39:55.693 +07:00 [INF] Request finished HTTP/2 GET https://localhost:7291/api/Category/all - 200 null application/json; charset=utf-8 58.0288ms
+2025-12-02 05:40:04.565 +07:00 [INF] Request starting HTTP/2 OPTIONS https://localhost:7291/api/Product/single/019a90cf-edad-7f11-804a-9ba18b2ec7df - null null
+2025-12-02 05:40:04.565 +07:00 [INF] CORS policy execution successful.
+2025-12-02 05:40:04.565 +07:00 [INF] Request finished HTTP/2 OPTIONS https://localhost:7291/api/Product/single/019a90cf-edad-7f11-804a-9ba18b2ec7df - 204 null null 0.4454ms
+2025-12-02 05:40:04.568 +07:00 [INF] Request starting HTTP/2 GET https://localhost:7291/api/Product/single/019a90cf-edad-7f11-804a-9ba18b2ec7df - null null
+2025-12-02 05:40:04.568 +07:00 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenExpiredException: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '16/11/2025 10:42:13', Current time (UTC): '01/12/2025 22:40:04'.
+   at Microsoft.IdentityModel.Tokens.ValidatorUtilities.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.Tokens.Validators.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateTokenPayloadAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateJWSAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+2025-12-02 05:40:04.568 +07:00 [INF] Bearer was not authenticated. Failure message: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '16/11/2025 10:42:13', Current time (UTC): '01/12/2025 22:40:04'.
+2025-12-02 05:40:04.568 +07:00 [INF] CORS policy execution successful.
+2025-12-02 05:40:04.569 +07:00 [INF] Executing endpoint 'eCommerceApp.Api.Controllers.ProductController.GetSingle (eCommerceApp.Api)'
+2025-12-02 05:40:04.573 +07:00 [INF] Route matched with {action = "GetSingle", controller = "Product", page = "", area = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetSingle(System.Guid) on controller eCommerceApp.Api.Controllers.ProductController (eCommerceApp.Api).
+2025-12-02 05:40:04.655 +07:00 [INF] Executed DbCommand (5ms) [Parameters=[@__p_0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT p."Id", p."CategoryId", p."Description", p."Image", p."Name", p."Price", p."Quantity"
+FROM "Products" AS p
+WHERE p."Id" = @__p_0
+LIMIT 1
+2025-12-02 05:40:04.691 +07:00 [INF] Executing OkObjectResult, writing value of type 'eCommerceApp.Application.DTOs.Product.GetProduct'.
+2025-12-02 05:40:04.692 +07:00 [INF] Executed action eCommerceApp.Api.Controllers.ProductController.GetSingle (eCommerceApp.Api) in 118.4551ms
+2025-12-02 05:40:04.692 +07:00 [INF] Executed endpoint 'eCommerceApp.Api.Controllers.ProductController.GetSingle (eCommerceApp.Api)'
+2025-12-02 05:40:04.692 +07:00 [INF] HTTP GET /api/Product/single/019a90cf-edad-7f11-804a-9ba18b2ec7df responded 200 in 123.6331 ms
+2025-12-02 05:40:04.692 +07:00 [INF] Request finished HTTP/2 GET https://localhost:7291/api/Product/single/019a90cf-edad-7f11-804a-9ba18b2ec7df - 200 null application/json; charset=utf-8 124.7207ms
+2025-12-02 05:40:10.451 +07:00 [INF] Request starting HTTP/2 OPTIONS https://localhost:7291/api/Order/payment-method - null null
+2025-12-02 05:40:10.452 +07:00 [INF] CORS policy execution successful.
+2025-12-02 05:40:10.452 +07:00 [INF] Request finished HTTP/2 OPTIONS https://localhost:7291/api/Order/payment-method - 204 null null 0.339ms
+2025-12-02 05:40:10.453 +07:00 [INF] Request starting HTTP/2 GET https://localhost:7291/api/Order/payment-method - null null
+2025-12-02 05:40:10.454 +07:00 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenExpiredException: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '16/11/2025 10:42:13', Current time (UTC): '01/12/2025 22:40:10'.
+   at Microsoft.IdentityModel.Tokens.ValidatorUtilities.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.Tokens.Validators.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateTokenPayloadAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateJWSAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+2025-12-02 05:40:10.455 +07:00 [INF] Bearer was not authenticated. Failure message: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '16/11/2025 10:42:13', Current time (UTC): '01/12/2025 22:40:10'.
+2025-12-02 05:40:10.455 +07:00 [INF] CORS policy execution successful.
+2025-12-02 05:40:10.455 +07:00 [INF] Executing endpoint 'eCommerceApp.Api.Controllers.OrderController.GetPaymentMethod (eCommerceApp.Api)'
+2025-12-02 05:40:10.457 +07:00 [INF] Route matched with {action = "GetPaymentMethod", controller = "Order", page = "", area = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetPaymentMethod() on controller eCommerceApp.Api.Controllers.OrderController (eCommerceApp.Api).
+2025-12-02 05:40:10.472 +07:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT p."Id", p."Name"
+FROM "PaymentMethods" AS p
+ORDER BY p."Name"
+2025-12-02 05:40:10.475 +07:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[eCommerceApp.Application.DTOs.Order.Create.GetPaymentMethod, eCommerceApp.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-12-02 05:40:10.476 +07:00 [INF] Executed action eCommerceApp.Api.Controllers.OrderController.GetPaymentMethod (eCommerceApp.Api) in 18.2942ms
+2025-12-02 05:40:10.476 +07:00 [INF] Executed endpoint 'eCommerceApp.Api.Controllers.OrderController.GetPaymentMethod (eCommerceApp.Api)'
+2025-12-02 05:40:10.476 +07:00 [INF] HTTP GET /api/Order/payment-method responded 200 in 21.0338 ms
+2025-12-02 05:40:10.476 +07:00 [INF] Request finished HTTP/2 GET https://localhost:7291/api/Order/payment-method - 200 null application/json; charset=utf-8 22.8234ms
+2025-12-02 05:40:19.080 +07:00 [INF] Request starting HTTP/2 OPTIONS https://localhost:7291/api/Order/add-v2 - null null
+2025-12-02 05:40:19.080 +07:00 [INF] CORS policy execution successful.
+2025-12-02 05:40:19.080 +07:00 [INF] Request finished HTTP/2 OPTIONS https://localhost:7291/api/Order/add-v2 - 204 null null 0.3169ms
+2025-12-02 05:40:19.081 +07:00 [INF] Request starting HTTP/2 POST https://localhost:7291/api/Order/add-v2 - application/json; charset=utf-8 293
+2025-12-02 05:40:19.082 +07:00 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenExpiredException: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '16/11/2025 10:42:13', Current time (UTC): '01/12/2025 22:40:19'.
+   at Microsoft.IdentityModel.Tokens.ValidatorUtilities.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.Tokens.Validators.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateTokenPayloadAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateJWSAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+2025-12-02 05:40:19.082 +07:00 [INF] Bearer was not authenticated. Failure message: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '16/11/2025 10:42:13', Current time (UTC): '01/12/2025 22:40:19'.
+2025-12-02 05:40:19.082 +07:00 [INF] CORS policy execution successful.
+2025-12-02 05:40:19.082 +07:00 [INF] Executing endpoint 'eCommerceApp.Api.Controllers.OrderController.AddV2 (eCommerceApp.Api)'
+2025-12-02 05:40:19.084 +07:00 [INF] Route matched with {action = "AddV2", controller = "Order", page = "", area = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] AddV2(eCommerceApp.Application.DTOs.Order.Create.CreateOrderV2Dto) on controller eCommerceApp.Api.Controllers.OrderController (eCommerceApp.Api).
+2025-12-02 05:40:19.111 +07:00 [INF] Executed DbCommand (3ms) [Parameters=[@__p_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."AccessFailedCount", a."ConcurrencyStamp", a."Email", a."EmailConfirmed", a."Fullname", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+FROM "AspNetUsers" AS a
+WHERE a."Id" = @__p_0
+LIMIT 1
+2025-12-02 05:40:19.145 +07:00 [INF] Executed DbCommand (1ms) [Parameters=[@__p_0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT p."Id", p."CategoryId", p."Description", p."Image", p."Name", p."Price", p."Quantity"
+FROM "Products" AS p
+WHERE p."Id" = @__p_0
+LIMIT 1
+2025-12-02 05:40:19.253 +07:00 [INF] Executed DbCommand (7ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?' (DbType = DateTime), @p2='?' (DbType = Boolean), @p3='?' (DbType = Boolean), @p4='?' (DbType = Decimal), @p5='?' (DbType = Guid), @p6='?' (DbType = Decimal), @p7='?' (DbType = Decimal), @p8='?' (DbType = Decimal), @p9='?' (DbType = DateTime), @p10='?' (DbType = Guid), @p11='?' (DbType = Guid), @p12='?' (DbType = Guid), @p13='?' (DbType = Decimal), @p14='?' (DbType = Guid), @p15='?', @p16='?' (DbType = Int32), @p17='?' (DbType = Guid), @p18='?', @p19='?', @p20='?', @p21='?' (DbType = Guid), @p22='?'], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "Orders" ("Id", "CreatedAt", "IsDelivered", "IsPaid", "ItemsPrice", "PaymentMethodId", "ShippingPrice", "TaxPrice", "TotalPrice", "UpdatedAt", "UserId")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10);
+INSERT INTO "OrderItems" ("Id", "OrderId", "Price", "ProductId", "ProductName", "QuantityOrder")
+VALUES (@p11, @p12, @p13, @p14, @p15, @p16);
+INSERT INTO "ShippingAddresses" ("Id", "Address", "City", "Country", "OrderId", "PostalCode")
+VALUES (@p17, @p18, @p19, @p20, @p21, @p22);
+2025-12-02 05:40:19.262 +07:00 [INF] Executing OkObjectResult, writing value of type 'eCommerceApp.Application.DTOs.OrderResponse'.
+2025-12-02 05:40:19.267 +07:00 [INF] Executed action eCommerceApp.Api.Controllers.OrderController.AddV2 (eCommerceApp.Api) in 183.0609ms
+2025-12-02 05:40:19.267 +07:00 [INF] Executed endpoint 'eCommerceApp.Api.Controllers.OrderController.AddV2 (eCommerceApp.Api)'
+2025-12-02 05:40:19.267 +07:00 [INF] HTTP POST /api/Order/add-v2 responded 200 in 185.2063 ms
+2025-12-02 05:40:19.267 +07:00 [INF] Request finished HTTP/2 POST https://localhost:7291/api/Order/add-v2 - 200 null application/json; charset=utf-8 185.8842ms
+2025-12-02 05:40:19.289 +07:00 [INF] Request starting HTTP/2 OPTIONS https://localhost:7291/api/Order/single/019adc12-ecd2-753d-ad38-02bcf37bc2a2 - null null
+2025-12-02 05:40:19.289 +07:00 [INF] CORS policy execution successful.
+2025-12-02 05:40:19.289 +07:00 [INF] Request finished HTTP/2 OPTIONS https://localhost:7291/api/Order/single/019adc12-ecd2-753d-ad38-02bcf37bc2a2 - 204 null null 0.4463ms
+2025-12-02 05:40:19.290 +07:00 [INF] Request starting HTTP/2 GET https://localhost:7291/api/Order/single/019adc12-ecd2-753d-ad38-02bcf37bc2a2 - null null
+2025-12-02 05:40:19.291 +07:00 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenExpiredException: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '16/11/2025 10:42:13', Current time (UTC): '01/12/2025 22:40:19'.
+   at Microsoft.IdentityModel.Tokens.ValidatorUtilities.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.Tokens.Validators.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateTokenPayloadAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateJWSAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+2025-12-02 05:40:19.291 +07:00 [INF] Bearer was not authenticated. Failure message: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '16/11/2025 10:42:13', Current time (UTC): '01/12/2025 22:40:19'.
+2025-12-02 05:40:19.291 +07:00 [INF] CORS policy execution successful.
+2025-12-02 05:40:19.291 +07:00 [INF] Executing endpoint 'eCommerceApp.Api.Controllers.OrderController.GetSingle (eCommerceApp.Api)'
+2025-12-02 05:40:19.294 +07:00 [INF] Route matched with {action = "GetSingle", controller = "Order", page = "", area = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetSingle(System.Guid) on controller eCommerceApp.Api.Controllers.OrderController (eCommerceApp.Api).
+2025-12-02 05:40:19.353 +07:00 [INF] Executed DbCommand (2ms) [Parameters=[@__id_0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT s0."Id", s0."CreatedAt", s0."IsDelivered", s0."IsPaid", s0."ItemsPrice", s0."PaymentMethodId", s0."ShippingPrice", s0."TaxPrice", s0."TotalPrice", s0."UpdatedAt", s0."UserId", s0."Id0", s0."Address", s0."City", s0."Country", s0."OrderId", s0."PostalCode", s0."Id1", s0."Name", o0."Id", o0."OrderId", o0."Price", o0."ProductId", o0."ProductName", o0."QuantityOrder"
+FROM (
+    SELECT o."Id", o."CreatedAt", o."IsDelivered", o."IsPaid", o."ItemsPrice", o."PaymentMethodId", o."ShippingPrice", o."TaxPrice", o."TotalPrice", o."UpdatedAt", o."UserId", s."Id" AS "Id0", s."Address", s."City", s."Country", s."OrderId", s."PostalCode", p."Id" AS "Id1", p."Name"
+    FROM "Orders" AS o
+    LEFT JOIN "ShippingAddresses" AS s ON o."Id" = s."OrderId"
+    INNER JOIN "PaymentMethods" AS p ON o."PaymentMethodId" = p."Id"
+    WHERE o."Id" = @__id_0
+    LIMIT 1
+) AS s0
+LEFT JOIN "OrderItems" AS o0 ON s0."Id" = o0."OrderId"
+ORDER BY s0."Id", s0."Id0", s0."Id1"
+2025-12-02 05:40:19.362 +07:00 [INF] Executing OkObjectResult, writing value of type 'eCommerceApp.Application.DTOs.Order.Get.GetOrderDto'.
+2025-12-02 05:40:19.365 +07:00 [INF] Executed action eCommerceApp.Api.Controllers.OrderController.GetSingle (eCommerceApp.Api) in 71.4267ms
+2025-12-02 05:40:19.365 +07:00 [INF] Executed endpoint 'eCommerceApp.Api.Controllers.OrderController.GetSingle (eCommerceApp.Api)'
+2025-12-02 05:40:19.365 +07:00 [INF] HTTP GET /api/Order/single/019adc12-ecd2-753d-ad38-02bcf37bc2a2 responded 200 in 73.9659 ms
+2025-12-02 05:40:19.365 +07:00 [INF] Request finished HTTP/2 GET https://localhost:7291/api/Order/single/019adc12-ecd2-753d-ad38-02bcf37bc2a2 - 200 null application/json; charset=utf-8 74.9244ms
+2025-12-02 05:41:02.115 +07:00 [INF] Request starting HTTP/2 OPTIONS https://localhost:7291/api/Order/payment - null null
+2025-12-02 05:41:02.115 +07:00 [INF] CORS policy execution successful.
+2025-12-02 05:41:02.115 +07:00 [INF] Request finished HTTP/2 OPTIONS https://localhost:7291/api/Order/payment - 204 null null 0.3209ms
+2025-12-02 05:41:02.116 +07:00 [INF] Request starting HTTP/2 POST https://localhost:7291/api/Order/payment - application/json; charset=utf-8 4
+2025-12-02 05:41:02.116 +07:00 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenExpiredException: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '16/11/2025 10:42:13', Current time (UTC): '01/12/2025 22:41:02'.
+   at Microsoft.IdentityModel.Tokens.ValidatorUtilities.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.Tokens.Validators.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateTokenPayloadAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateJWSAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+2025-12-02 05:41:02.117 +07:00 [INF] Bearer was not authenticated. Failure message: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '16/11/2025 10:42:13', Current time (UTC): '01/12/2025 22:41:02'.
+2025-12-02 05:41:02.117 +07:00 [INF] CORS policy execution successful.
+2025-12-02 05:41:02.117 +07:00 [INF] Executing endpoint 'eCommerceApp.Api.Controllers.OrderController.Payment (eCommerceApp.Api)'
+2025-12-02 05:41:02.119 +07:00 [INF] Route matched with {action = "Payment", controller = "Order", page = "", area = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Payment(eCommerceApp.Application.DTOs.Order.Create.CreateOrderDto) on controller eCommerceApp.Api.Controllers.OrderController (eCommerceApp.Api).
+2025-12-02 05:41:02.121 +07:00 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2025-12-02 05:41:02.129 +07:00 [INF] Executed action eCommerceApp.Api.Controllers.OrderController.Payment (eCommerceApp.Api) in 10.2708ms
+2025-12-02 05:41:02.129 +07:00 [INF] Executed endpoint 'eCommerceApp.Api.Controllers.OrderController.Payment (eCommerceApp.Api)'
+2025-12-02 05:41:02.129 +07:00 [INF] HTTP POST /api/Order/payment responded 400 in 12.3713 ms
+2025-12-02 05:41:02.129 +07:00 [INF] Request finished HTTP/2 POST https://localhost:7291/api/Order/payment - 400 null application/problem+json; charset=utf-8 13.0403ms
+2025-12-02 07:15:18.749 +07:00 [INF] Application is shutting down...
+2025-12-02 07:15:28.400 +07:00 [INF] Application is building
+2025-12-02 07:15:29.151 +07:00 [INF] Executed DbCommand (13ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+2025-12-02 07:15:29.360 +07:00 [INF] Executed DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE IF NOT EXISTS "__EFMigrationsHistory" (
+    "MigrationId" character varying(150) NOT NULL,
+    "ProductVersion" character varying(32) NOT NULL,
+    CONSTRAINT "PK___EFMigrationsHistory" PRIMARY KEY ("MigrationId")
+);
+2025-12-02 07:15:29.366 +07:00 [INF] Acquiring an exclusive lock for migration application. See https://aka.ms/efcore-docs-migrations-lock for more information if this takes too long.
+2025-12-02 07:15:29.367 +07:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+LOCK TABLE "__EFMigrationsHistory" IN ACCESS EXCLUSIVE MODE
+2025-12-02 07:15:29.367 +07:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+2025-12-02 07:15:29.369 +07:00 [INF] No migrations were applied. The database is already up to date.
+2025-12-02 07:15:29.407 +07:00 [INF] User profile is available. Using 'C:\Users\User\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-12-02 07:15:29.475 +07:00 [INF] Application is running.....
+2025-12-02 07:15:29.567 +07:00 [INF] Now listening on: https://localhost:7291
+2025-12-02 07:15:29.568 +07:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-12-02 07:15:29.568 +07:00 [INF] Hosting environment: Development
+2025-12-02 07:15:29.568 +07:00 [INF] Content root path: D:\C sharp\eCommerce\eCommerceAppSolution\eCommerceApp.Api
+2025-12-02 07:15:29.919 +07:00 [INF] Request starting HTTP/2 GET https://localhost:7291/ - null null
+2025-12-02 07:15:29.966 +07:00 [INF] Executing endpoint 'HTTP: GET /'
+2025-12-02 07:15:29.968 +07:00 [INF] Executed endpoint 'HTTP: GET /'
+2025-12-02 07:15:29.970 +07:00 [INF] HTTP GET / responded 200 in 5.4186 ms
+2025-12-02 07:15:29.973 +07:00 [INF] Request finished HTTP/2 GET https://localhost:7291/ - 200 null text/plain; charset=utf-8 54.7026ms
+2025-12-02 07:15:30.026 +07:00 [INF] Request starting HTTP/2 GET https://localhost:7291/favicon.ico - null null
+2025-12-02 07:15:30.029 +07:00 [INF] HTTP GET /favicon.ico responded 404 in 0.2364 ms
+2025-12-02 07:15:30.030 +07:00 [INF] Request finished HTTP/2 GET https://localhost:7291/favicon.ico - 404 0 null 3.7023ms
+2025-12-02 07:15:30.031 +07:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7291/favicon.ico, Response status code: 404
+2025-12-02 07:16:00.423 +07:00 [INF] Request starting HTTP/1.1 GET https://localhost:7291/api/Order/all - null null
+2025-12-02 07:16:00.426 +07:00 [INF] Executing endpoint 'eCommerceApp.Api.Controllers.OrderController.GetAll (eCommerceApp.Api)'
+2025-12-02 07:16:00.435 +07:00 [INF] Route matched with {action = "GetAll", controller = "Order", page = "", area = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll() on controller eCommerceApp.Api.Controllers.OrderController (eCommerceApp.Api).
+2025-12-02 07:16:00.634 +07:00 [INF] Executed DbCommand (5ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT o."Id", o."CreatedAt", o."IsDelivered", o."IsPaid", o."ItemsPrice", o."PaymentMethodId", o."ShippingPrice", o."TaxPrice", o."TotalPrice", o."UpdatedAt", o."UserId"
+FROM "Orders" AS o
+2025-12-02 07:16:00.663 +07:00 [INF] Executed action eCommerceApp.Api.Controllers.OrderController.GetAll (eCommerceApp.Api) in 226.0635ms
+2025-12-02 07:16:00.663 +07:00 [INF] Executed endpoint 'eCommerceApp.Api.Controllers.OrderController.GetAll (eCommerceApp.Api)'
+2025-12-02 07:16:00.664 +07:00 [ERR] Unhandled Exception
+AutoMapper.AutoMapperMappingException: Error mapping types.
+
+Mapping types:
+List`1 -> IEnumerable`1
+System.Collections.Generic.List`1[[eCommerceApp.Domain.Entities.Order.OrderEntity, eCommerceApp.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]] -> System.Collections.Generic.IEnumerable`1[[eCommerceApp.Application.DTOs.Order.Get.GetOrderDto, eCommerceApp.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]
+ ---> AutoMapper.AutoMapperMappingException: Missing type map configuration or unsupported mapping.
+
+Mapping types:
+OrderEntity -> GetOrderDto
+eCommerceApp.Domain.Entities.Order.OrderEntity -> eCommerceApp.Application.DTOs.Order.Get.GetOrderDto
+   at lambda_method104(Closure, OrderEntity, GetOrderDto, ResolutionContext)
+   at lambda_method103(Closure, Object, IEnumerable`1, ResolutionContext)
+   --- End of inner exception stack trace ---
+   at lambda_method103(Closure, Object, IEnumerable`1, ResolutionContext)
+   at eCommerceApp.Application.Services.Implementations.Order.OrderService.GetAll() in D:\C sharp\eCommerce\eCommerceAppSolution\eCommerceApp.Application\Services\Implementations\Order\OrderService.cs:line 207
+   at eCommerceApp.Api.Controllers.OrderController.GetAll() in D:\C sharp\eCommerce\eCommerceAppSolution\eCommerceApp.Api\Controllers\OrderController.cs:line 32
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResourceFilter>g__Awaited|25_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResourceExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at eCommerceApp.Infrastructure.Middleware.ExceptionHandlingMiddleware.InvokeAsync(HttpContext context) in D:\C sharp\eCommerce\eCommerceAppSolution\eCommerceApp.Infrastructure\Middleware\ExceptionHandlingMiddleware.cs:line 24
+2025-12-02 07:16:00.681 +07:00 [ERR] HTTP GET /api/Order/all responded 500 in 254.7120 ms
+2025-12-02 07:16:00.684 +07:00 [INF] Request finished HTTP/1.1 GET https://localhost:7291/api/Order/all - 500 null application/json; charset=utf-8 260.8546ms
+2025-12-02 07:16:32.504 +07:00 [INF] Request starting HTTP/1.1 GET https://localhost:7291/api/Order/all - null null
+2025-12-02 07:16:32.505 +07:00 [INF] Executing endpoint 'eCommerceApp.Api.Controllers.OrderController.GetAll (eCommerceApp.Api)'
+2025-12-02 07:16:32.505 +07:00 [INF] Route matched with {action = "GetAll", controller = "Order", page = "", area = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll() on controller eCommerceApp.Api.Controllers.OrderController (eCommerceApp.Api).
+2025-12-02 07:16:32.544 +07:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT o."Id", o."CreatedAt", o."IsDelivered", o."IsPaid", o."ItemsPrice", o."PaymentMethodId", o."ShippingPrice", o."TaxPrice", o."TotalPrice", o."UpdatedAt", o."UserId"
+FROM "Orders" AS o
+2025-12-02 07:16:32.546 +07:00 [INF] Executed action eCommerceApp.Api.Controllers.OrderController.GetAll (eCommerceApp.Api) in 40.4042ms
+2025-12-02 07:16:32.546 +07:00 [INF] Executed endpoint 'eCommerceApp.Api.Controllers.OrderController.GetAll (eCommerceApp.Api)'
+2025-12-02 07:16:32.546 +07:00 [ERR] Unhandled Exception
+AutoMapper.AutoMapperMappingException: Error mapping types.
+
+Mapping types:
+List`1 -> IEnumerable`1
+System.Collections.Generic.List`1[[eCommerceApp.Domain.Entities.Order.OrderEntity, eCommerceApp.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]] -> System.Collections.Generic.IEnumerable`1[[eCommerceApp.Application.DTOs.Order.Get.GetOrderDto, eCommerceApp.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]
+ ---> AutoMapper.AutoMapperMappingException: Missing type map configuration or unsupported mapping.
+
+Mapping types:
+OrderEntity -> GetOrderDto
+eCommerceApp.Domain.Entities.Order.OrderEntity -> eCommerceApp.Application.DTOs.Order.Get.GetOrderDto
+   at lambda_method104(Closure, OrderEntity, GetOrderDto, ResolutionContext)
+   at lambda_method103(Closure, Object, IEnumerable`1, ResolutionContext)
+   --- End of inner exception stack trace ---
+   at lambda_method103(Closure, Object, IEnumerable`1, ResolutionContext)
+   at eCommerceApp.Application.Services.Implementations.Order.OrderService.GetAll() in D:\C sharp\eCommerce\eCommerceAppSolution\eCommerceApp.Application\Services\Implementations\Order\OrderService.cs:line 207
+   at eCommerceApp.Api.Controllers.OrderController.GetAll() in D:\C sharp\eCommerce\eCommerceAppSolution\eCommerceApp.Api\Controllers\OrderController.cs:line 32
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResourceFilter>g__Awaited|25_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResourceExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at eCommerceApp.Infrastructure.Middleware.ExceptionHandlingMiddleware.InvokeAsync(HttpContext context) in D:\C sharp\eCommerce\eCommerceAppSolution\eCommerceApp.Infrastructure\Middleware\ExceptionHandlingMiddleware.cs:line 24
+2025-12-02 07:16:32.548 +07:00 [ERR] HTTP GET /api/Order/all responded 500 in 42.5828 ms
+2025-12-02 07:16:32.548 +07:00 [INF] Request finished HTTP/1.1 GET https://localhost:7291/api/Order/all - 500 null application/json; charset=utf-8 44.3203ms
+2025-12-02 07:50:16.373 +07:00 [INF] Application is shutting down...
+2025-12-02 07:50:28.496 +07:00 [INF] Application is building
+2025-12-02 07:50:29.227 +07:00 [INF] Executed DbCommand (11ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+2025-12-02 07:50:29.551 +07:00 [INF] Executed DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE IF NOT EXISTS "__EFMigrationsHistory" (
+    "MigrationId" character varying(150) NOT NULL,
+    "ProductVersion" character varying(32) NOT NULL,
+    CONSTRAINT "PK___EFMigrationsHistory" PRIMARY KEY ("MigrationId")
+);
+2025-12-02 07:50:29.557 +07:00 [INF] Acquiring an exclusive lock for migration application. See https://aka.ms/efcore-docs-migrations-lock for more information if this takes too long.
+2025-12-02 07:50:29.557 +07:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+LOCK TABLE "__EFMigrationsHistory" IN ACCESS EXCLUSIVE MODE
+2025-12-02 07:50:29.558 +07:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+2025-12-02 07:50:29.560 +07:00 [INF] No migrations were applied. The database is already up to date.
+2025-12-02 07:50:29.602 +07:00 [INF] User profile is available. Using 'C:\Users\User\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-12-02 07:50:29.663 +07:00 [INF] Application is running.....
+2025-12-02 07:50:29.747 +07:00 [INF] Now listening on: https://localhost:7291
+2025-12-02 07:50:29.748 +07:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-12-02 07:50:29.748 +07:00 [INF] Hosting environment: Development
+2025-12-02 07:50:29.748 +07:00 [INF] Content root path: D:\C sharp\eCommerce\eCommerceAppSolution\eCommerceApp.Api
+2025-12-02 07:50:30.022 +07:00 [INF] Request starting HTTP/2 GET https://localhost:7291/ - null null
+2025-12-02 07:50:30.067 +07:00 [INF] Executing endpoint 'HTTP: GET /'
+2025-12-02 07:50:30.069 +07:00 [INF] Executed endpoint 'HTTP: GET /'
+2025-12-02 07:50:30.070 +07:00 [INF] HTTP GET / responded 200 in 5.1080 ms
+2025-12-02 07:50:30.074 +07:00 [INF] Request finished HTTP/2 GET https://localhost:7291/ - 200 null text/plain; charset=utf-8 52.5063ms
+2025-12-02 07:50:33.882 +07:00 [INF] Request starting HTTP/1.1 GET https://localhost:7291/api/Order/all - null null
+2025-12-02 07:50:33.886 +07:00 [INF] Executing endpoint 'eCommerceApp.Api.Controllers.OrderController.GetAll (eCommerceApp.Api)'
+2025-12-02 07:50:33.893 +07:00 [INF] Route matched with {action = "GetAll", controller = "Order", page = "", area = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll() on controller eCommerceApp.Api.Controllers.OrderController (eCommerceApp.Api).
+2025-12-02 07:50:34.193 +07:00 [INF] Executed DbCommand (5ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT o."Id", o."CreatedAt", o."IsDelivered", o."IsPaid", o."ItemsPrice", o."PaymentMethodId", o."ShippingPrice", o."TaxPrice", o."TotalPrice", o."UpdatedAt", o."UserId", p."Id", s."Id", o0."Id", o0."OrderId", o0."Price", o0."ProductId", o0."ProductName", o0."QuantityOrder", p."Name", s."Address", s."City", s."Country", s."OrderId", s."PostalCode"
+FROM "Orders" AS o
+INNER JOIN "PaymentMethods" AS p ON o."PaymentMethodId" = p."Id"
+LEFT JOIN "ShippingAddresses" AS s ON o."Id" = s."OrderId"
+LEFT JOIN "OrderItems" AS o0 ON o."Id" = o0."OrderId"
+ORDER BY o."Id", p."Id", s."Id"
+2025-12-02 07:50:34.229 +07:00 [INF] Executed action eCommerceApp.Api.Controllers.OrderController.GetAll (eCommerceApp.Api) in 333.1988ms
+2025-12-02 07:50:34.229 +07:00 [INF] Executed endpoint 'eCommerceApp.Api.Controllers.OrderController.GetAll (eCommerceApp.Api)'
+2025-12-02 07:50:34.230 +07:00 [ERR] Unhandled Exception
+AutoMapper.AutoMapperMappingException: Error mapping types.
+
+Mapping types:
+List`1 -> IEnumerable`1
+System.Collections.Generic.List`1[[eCommerceApp.Domain.Entities.Order.OrderEntity, eCommerceApp.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]] -> System.Collections.Generic.IEnumerable`1[[eCommerceApp.Application.DTOs.Order.Get.GetOrderDto, eCommerceApp.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]
+ ---> AutoMapper.AutoMapperMappingException: Missing type map configuration or unsupported mapping.
+
+Mapping types:
+OrderEntity -> GetOrderDto
+eCommerceApp.Domain.Entities.Order.OrderEntity -> eCommerceApp.Application.DTOs.Order.Get.GetOrderDto
+   at lambda_method195(Closure, OrderEntity, GetOrderDto, ResolutionContext)
+   at lambda_method194(Closure, Object, IEnumerable`1, ResolutionContext)
+   --- End of inner exception stack trace ---
+   at lambda_method194(Closure, Object, IEnumerable`1, ResolutionContext)
+   at eCommerceApp.Application.Services.Implementations.Order.OrderService.GetAll() in D:\C sharp\eCommerce\eCommerceAppSolution\eCommerceApp.Application\Services\Implementations\Order\OrderService.cs:line 205
+   at eCommerceApp.Api.Controllers.OrderController.GetAll() in D:\C sharp\eCommerce\eCommerceAppSolution\eCommerceApp.Api\Controllers\OrderController.cs:line 32
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResourceFilter>g__Awaited|25_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResourceExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at eCommerceApp.Infrastructure.Middleware.ExceptionHandlingMiddleware.InvokeAsync(HttpContext context) in D:\C sharp\eCommerce\eCommerceAppSolution\eCommerceApp.Infrastructure\Middleware\ExceptionHandlingMiddleware.cs:line 24
+2025-12-02 07:50:34.246 +07:00 [ERR] HTTP GET /api/Order/all responded 500 in 360.2243 ms
+2025-12-02 07:50:34.250 +07:00 [INF] Request finished HTTP/1.1 GET https://localhost:7291/api/Order/all - 500 null application/json; charset=utf-8 367.4037ms
+2025-12-02 07:50:52.954 +07:00 [INF] Application is shutting down...
+2025-12-02 07:51:00.142 +07:00 [INF] Application is building
+2025-12-02 07:51:00.868 +07:00 [INF] Executed DbCommand (11ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+2025-12-02 07:51:01.070 +07:00 [INF] Executed DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE IF NOT EXISTS "__EFMigrationsHistory" (
+    "MigrationId" character varying(150) NOT NULL,
+    "ProductVersion" character varying(32) NOT NULL,
+    CONSTRAINT "PK___EFMigrationsHistory" PRIMARY KEY ("MigrationId")
+);
+2025-12-02 07:51:01.075 +07:00 [INF] Acquiring an exclusive lock for migration application. See https://aka.ms/efcore-docs-migrations-lock for more information if this takes too long.
+2025-12-02 07:51:01.076 +07:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+LOCK TABLE "__EFMigrationsHistory" IN ACCESS EXCLUSIVE MODE
+2025-12-02 07:51:01.076 +07:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+2025-12-02 07:51:01.078 +07:00 [INF] No migrations were applied. The database is already up to date.
+2025-12-02 07:51:01.117 +07:00 [INF] User profile is available. Using 'C:\Users\User\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-12-02 07:51:01.184 +07:00 [INF] Application is running.....
+2025-12-02 07:51:01.275 +07:00 [INF] Now listening on: https://localhost:7291
+2025-12-02 07:51:01.276 +07:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-12-02 07:51:01.276 +07:00 [INF] Hosting environment: Development
+2025-12-02 07:51:01.276 +07:00 [INF] Content root path: D:\C sharp\eCommerce\eCommerceAppSolution\eCommerceApp.Api
+2025-12-02 07:51:01.547 +07:00 [INF] Request starting HTTP/2 GET https://localhost:7291/ - null null
+2025-12-02 07:51:01.589 +07:00 [INF] Executing endpoint 'HTTP: GET /'
+2025-12-02 07:51:01.590 +07:00 [INF] Executed endpoint 'HTTP: GET /'
+2025-12-02 07:51:01.592 +07:00 [INF] HTTP GET / responded 200 in 3.7938 ms
+2025-12-02 07:51:01.596 +07:00 [INF] Request finished HTTP/2 GET https://localhost:7291/ - 200 null text/plain; charset=utf-8 49.9412ms
+2025-12-02 07:53:40.220 +07:00 [INF] Request starting HTTP/1.1 GET https://localhost:7291/api/Order/all - null null
+2025-12-02 07:53:40.222 +07:00 [INF] Executing endpoint 'eCommerceApp.Api.Controllers.OrderController.GetAll (eCommerceApp.Api)'
+2025-12-02 07:53:40.229 +07:00 [INF] Route matched with {action = "GetAll", controller = "Order", page = "", area = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll() on controller eCommerceApp.Api.Controllers.OrderController (eCommerceApp.Api).
+2025-12-02 07:53:40.549 +07:00 [INF] Executed DbCommand (5ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT o."Id", o."CreatedAt", o."IsDelivered", o."IsPaid", o."ItemsPrice", o."PaymentMethodId", o."ShippingPrice", o."TaxPrice", o."TotalPrice", o."UpdatedAt", o."UserId", p."Id", s."Id", o0."Id", o0."OrderId", o0."Price", o0."ProductId", o0."ProductName", o0."QuantityOrder", p."Name", s."Address", s."City", s."Country", s."OrderId", s."PostalCode"
+FROM "Orders" AS o
+INNER JOIN "PaymentMethods" AS p ON o."PaymentMethodId" = p."Id"
+LEFT JOIN "ShippingAddresses" AS s ON o."Id" = s."OrderId"
+LEFT JOIN "OrderItems" AS o0 ON o."Id" = o0."OrderId"
+ORDER BY o."Id", p."Id", s."Id"
+2025-12-02 07:53:40.583 +07:00 [INF] Executed action eCommerceApp.Api.Controllers.OrderController.GetAll (eCommerceApp.Api) in 351.4008ms
+2025-12-02 07:53:40.583 +07:00 [INF] Executed endpoint 'eCommerceApp.Api.Controllers.OrderController.GetAll (eCommerceApp.Api)'
+2025-12-02 07:53:40.584 +07:00 [ERR] Unhandled Exception
+AutoMapper.AutoMapperMappingException: Error mapping types.
+
+Mapping types:
+List`1 -> IEnumerable`1
+System.Collections.Generic.List`1[[eCommerceApp.Domain.Entities.Order.OrderEntity, eCommerceApp.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]] -> System.Collections.Generic.IEnumerable`1[[eCommerceApp.Application.DTOs.Order.Get.GetOrderDto, eCommerceApp.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]
+ ---> AutoMapper.AutoMapperMappingException: Missing type map configuration or unsupported mapping.
+
+Mapping types:
+OrderEntity -> GetOrderDto
+eCommerceApp.Domain.Entities.Order.OrderEntity -> eCommerceApp.Application.DTOs.Order.Get.GetOrderDto
+   at lambda_method195(Closure, OrderEntity, GetOrderDto, ResolutionContext)
+   at lambda_method194(Closure, Object, IEnumerable`1, ResolutionContext)
+   --- End of inner exception stack trace ---
+   at lambda_method194(Closure, Object, IEnumerable`1, ResolutionContext)
+   at eCommerceApp.Application.Services.Implementations.Order.OrderService.GetAll() in D:\C sharp\eCommerce\eCommerceAppSolution\eCommerceApp.Application\Services\Implementations\Order\OrderService.cs:line 205
+   at eCommerceApp.Api.Controllers.OrderController.GetAll() in D:\C sharp\eCommerce\eCommerceAppSolution\eCommerceApp.Api\Controllers\OrderController.cs:line 32
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResourceFilter>g__Awaited|25_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResourceExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at eCommerceApp.Infrastructure.Middleware.ExceptionHandlingMiddleware.InvokeAsync(HttpContext context) in D:\C sharp\eCommerce\eCommerceAppSolution\eCommerceApp.Infrastructure\Middleware\ExceptionHandlingMiddleware.cs:line 24
+2025-12-02 07:53:40.599 +07:00 [ERR] HTTP GET /api/Order/all responded 500 in 377.8704 ms
+2025-12-02 07:53:40.603 +07:00 [INF] Request finished HTTP/1.1 GET https://localhost:7291/api/Order/all - 500 null application/json; charset=utf-8 383.5697ms
+2025-12-02 08:04:05.358 +07:00 [INF] Application is shutting down...
+2025-12-02 08:04:14.807 +07:00 [INF] Application is building
+2025-12-02 08:04:15.535 +07:00 [INF] Executed DbCommand (14ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+2025-12-02 08:04:15.846 +07:00 [INF] Executed DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE IF NOT EXISTS "__EFMigrationsHistory" (
+    "MigrationId" character varying(150) NOT NULL,
+    "ProductVersion" character varying(32) NOT NULL,
+    CONSTRAINT "PK___EFMigrationsHistory" PRIMARY KEY ("MigrationId")
+);
+2025-12-02 08:04:15.852 +07:00 [INF] Acquiring an exclusive lock for migration application. See https://aka.ms/efcore-docs-migrations-lock for more information if this takes too long.
+2025-12-02 08:04:15.852 +07:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+LOCK TABLE "__EFMigrationsHistory" IN ACCESS EXCLUSIVE MODE
+2025-12-02 08:04:15.853 +07:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+2025-12-02 08:04:15.855 +07:00 [INF] No migrations were applied. The database is already up to date.
+2025-12-02 08:04:15.894 +07:00 [INF] User profile is available. Using 'C:\Users\User\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-12-02 08:04:15.974 +07:00 [INF] Application is running.....
+2025-12-02 08:04:16.073 +07:00 [INF] Now listening on: https://localhost:7291
+2025-12-02 08:04:16.074 +07:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-12-02 08:04:16.074 +07:00 [INF] Hosting environment: Development
+2025-12-02 08:04:16.074 +07:00 [INF] Content root path: D:\C sharp\eCommerce\eCommerceAppSolution\eCommerceApp.Api
+2025-12-02 08:04:16.346 +07:00 [INF] Request starting HTTP/2 GET https://localhost:7291/ - null null
+2025-12-02 08:04:16.394 +07:00 [INF] Executing endpoint 'HTTP: GET /'
+2025-12-02 08:04:16.395 +07:00 [INF] Executed endpoint 'HTTP: GET /'
+2025-12-02 08:04:16.397 +07:00 [INF] HTTP GET / responded 200 in 3.8936 ms
+2025-12-02 08:04:16.400 +07:00 [INF] Request finished HTTP/2 GET https://localhost:7291/ - 200 null text/plain; charset=utf-8 54.7419ms
+2025-12-02 08:04:20.460 +07:00 [INF] Request starting HTTP/1.1 GET https://localhost:7291/api/Order/all - null null
+2025-12-02 08:04:20.463 +07:00 [INF] Executing endpoint 'eCommerceApp.Api.Controllers.OrderController.GetAll (eCommerceApp.Api)'
+2025-12-02 08:04:20.470 +07:00 [INF] Route matched with {action = "GetAll", controller = "Order", page = "", area = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll() on controller eCommerceApp.Api.Controllers.OrderController (eCommerceApp.Api).
+2025-12-02 08:04:20.762 +07:00 [INF] Executed DbCommand (5ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT o."Id", o."CreatedAt", o."IsDelivered", o."IsPaid", o."ItemsPrice", o."PaymentMethodId", o."ShippingPrice", o."TaxPrice", o."TotalPrice", o."UpdatedAt", o."UserId", p."Id", s."Id", o0."Id", o0."OrderId", o0."Price", o0."ProductId", o0."ProductName", o0."QuantityOrder", p."Name", s."Address", s."City", s."Country", s."OrderId", s."PostalCode"
+FROM "Orders" AS o
+INNER JOIN "PaymentMethods" AS p ON o."PaymentMethodId" = p."Id"
+LEFT JOIN "ShippingAddresses" AS s ON o."Id" = s."OrderId"
+LEFT JOIN "OrderItems" AS o0 ON o."Id" = o0."OrderId"
+ORDER BY o."Id", p."Id", s."Id"
+2025-12-02 08:04:20.788 +07:00 [INF] Executing OkObjectResult, writing value of type 'System.Linq.Enumerable+ListSelectIterator`2[[eCommerceApp.Domain.Entities.Order.OrderEntity, eCommerceApp.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[eCommerceApp.Application.DTOs.Order.Get.GetOrderDto, eCommerceApp.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-12-02 08:04:20.811 +07:00 [INF] Executed action eCommerceApp.Api.Controllers.OrderController.GetAll (eCommerceApp.Api) in 339.479ms
+2025-12-02 08:04:20.812 +07:00 [INF] Executed endpoint 'eCommerceApp.Api.Controllers.OrderController.GetAll (eCommerceApp.Api)'
+2025-12-02 08:04:20.812 +07:00 [INF] HTTP GET /api/Order/all responded 200 in 349.5538 ms
+2025-12-02 08:04:20.815 +07:00 [INF] Request finished HTTP/1.1 GET https://localhost:7291/api/Order/all - 200 null application/json; charset=utf-8 354.7501ms
+2025-12-02 08:51:35.560 +07:00 [INF] Application is shutting down...
+2025-12-02 13:05:05.658 +07:00 [INF] Application is building
+2025-12-02 13:05:06.377 +07:00 [INF] Executed DbCommand (11ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+2025-12-02 13:05:06.569 +07:00 [INF] Executed DbCommand (6ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE IF NOT EXISTS "__EFMigrationsHistory" (
+    "MigrationId" character varying(150) NOT NULL,
+    "ProductVersion" character varying(32) NOT NULL,
+    CONSTRAINT "PK___EFMigrationsHistory" PRIMARY KEY ("MigrationId")
+);
+2025-12-02 13:05:06.574 +07:00 [INF] Acquiring an exclusive lock for migration application. See https://aka.ms/efcore-docs-migrations-lock for more information if this takes too long.
+2025-12-02 13:05:06.575 +07:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+LOCK TABLE "__EFMigrationsHistory" IN ACCESS EXCLUSIVE MODE
+2025-12-02 13:05:06.575 +07:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+2025-12-02 13:05:06.578 +07:00 [INF] No migrations were applied. The database is already up to date.
+2025-12-02 13:05:06.612 +07:00 [INF] User profile is available. Using 'C:\Users\User\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-12-02 13:05:06.673 +07:00 [INF] Application is running.....
+2025-12-02 13:05:06.759 +07:00 [INF] Now listening on: https://localhost:7291
+2025-12-02 13:05:06.760 +07:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-12-02 13:05:06.760 +07:00 [INF] Hosting environment: Development
+2025-12-02 13:05:06.760 +07:00 [INF] Content root path: D:\C sharp\eCommerce\eCommerceAppSolution\eCommerceApp.Api
+2025-12-02 13:05:07.028 +07:00 [INF] Request starting HTTP/2 GET https://localhost:7291/ - null null
+2025-12-02 13:05:07.069 +07:00 [INF] Executing endpoint 'HTTP: GET /'
+2025-12-02 13:05:07.070 +07:00 [INF] Executed endpoint 'HTTP: GET /'
+2025-12-02 13:05:07.071 +07:00 [INF] HTTP GET / responded 200 in 3.7750 ms
+2025-12-02 13:05:07.075 +07:00 [INF] Request finished HTTP/2 GET https://localhost:7291/ - 200 null text/plain; charset=utf-8 48.4734ms
+2025-12-02 13:05:07.088 +07:00 [INF] Request starting HTTP/2 GET https://localhost:7291/favicon.ico - null null
+2025-12-02 13:05:07.090 +07:00 [INF] HTTP GET /favicon.ico responded 404 in 0.1622 ms
+2025-12-02 13:05:07.090 +07:00 [INF] Request finished HTTP/2 GET https://localhost:7291/favicon.ico - 404 0 null 2.6048ms
+2025-12-02 13:05:07.091 +07:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7291/favicon.ico, Response status code: 404
+2025-12-02 13:05:30.080 +07:00 [INF] Request starting HTTP/2 OPTIONS https://localhost:7291/api/Product/all - null null
+2025-12-02 13:05:30.082 +07:00 [INF] CORS policy execution successful.
+2025-12-02 13:05:30.084 +07:00 [INF] Request finished HTTP/2 OPTIONS https://localhost:7291/api/Product/all - 204 null null 3.9217ms
+2025-12-02 13:05:30.085 +07:00 [INF] Request starting HTTP/2 GET https://localhost:7291/api/Product/all - null null
+2025-12-02 13:05:30.162 +07:00 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenExpiredException: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '16/11/2025 10:42:13', Current time (UTC): '02/12/2025 06:05:30'.
+   at Microsoft.IdentityModel.Tokens.ValidatorUtilities.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.Tokens.Validators.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateTokenPayloadAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateJWSAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+2025-12-02 13:05:30.169 +07:00 [INF] Bearer was not authenticated. Failure message: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '16/11/2025 10:42:13', Current time (UTC): '02/12/2025 06:05:30'.
+2025-12-02 13:05:30.169 +07:00 [INF] CORS policy execution successful.
+2025-12-02 13:05:30.169 +07:00 [INF] Executing endpoint 'eCommerceApp.Api.Controllers.ProductController.GetAll (eCommerceApp.Api)'
+2025-12-02 13:05:30.179 +07:00 [INF] Route matched with {action = "GetAll", controller = "Product", page = "", area = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll() on controller eCommerceApp.Api.Controllers.ProductController (eCommerceApp.Api).
+2025-12-02 13:05:30.503 +07:00 [INF] Executed DbCommand (7ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT p."Id", p."CategoryId", p."Description", p."Image", p."Name", p."Price", p."Quantity"
+FROM "Products" AS p
+2025-12-02 13:05:30.536 +07:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[eCommerceApp.Application.DTOs.Product.GetProduct, eCommerceApp.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-12-02 13:05:30.558 +07:00 [INF] Executed action eCommerceApp.Api.Controllers.ProductController.GetAll (eCommerceApp.Api) in 376.7485ms
+2025-12-02 13:05:30.558 +07:00 [INF] Executed endpoint 'eCommerceApp.Api.Controllers.ProductController.GetAll (eCommerceApp.Api)'
+2025-12-02 13:05:30.559 +07:00 [INF] HTTP GET /api/Product/all responded 200 in 389.6178 ms
+2025-12-02 13:05:30.562 +07:00 [INF] Request finished HTTP/2 GET https://localhost:7291/api/Product/all - 200 null application/json; charset=utf-8 476.5016ms
+2025-12-02 13:05:30.678 +07:00 [INF] Request starting HTTP/2 OPTIONS https://localhost:7291/api/Category/all - null null
+2025-12-02 13:05:30.678 +07:00 [INF] CORS policy execution successful.
+2025-12-02 13:05:30.679 +07:00 [INF] Request finished HTTP/2 OPTIONS https://localhost:7291/api/Category/all - 204 null null 0.4384ms
+2025-12-02 13:05:30.680 +07:00 [INF] Request starting HTTP/2 GET https://localhost:7291/api/Category/all - null null
+2025-12-02 13:05:30.681 +07:00 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenExpiredException: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '16/11/2025 10:42:13', Current time (UTC): '02/12/2025 06:05:30'.
+   at Microsoft.IdentityModel.Tokens.ValidatorUtilities.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.Tokens.Validators.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateTokenPayloadAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateJWSAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+2025-12-02 13:05:30.682 +07:00 [INF] Bearer was not authenticated. Failure message: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '16/11/2025 10:42:13', Current time (UTC): '02/12/2025 06:05:30'.
+2025-12-02 13:05:30.682 +07:00 [INF] CORS policy execution successful.
+2025-12-02 13:05:30.682 +07:00 [INF] Executing endpoint 'eCommerceApp.Api.Controllers.CategoryController.GetAll (eCommerceApp.Api)'
+2025-12-02 13:05:30.685 +07:00 [INF] Route matched with {action = "GetAll", controller = "Category", page = "", area = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll() on controller eCommerceApp.Api.Controllers.CategoryController (eCommerceApp.Api).
+2025-12-02 13:05:30.728 +07:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT c."Id", c."Name"
+FROM "Categories" AS c
+2025-12-02 13:05:30.732 +07:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[eCommerceApp.Application.DTOs.Category.GetCategory, eCommerceApp.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-12-02 13:05:30.733 +07:00 [INF] Executed action eCommerceApp.Api.Controllers.CategoryController.GetAll (eCommerceApp.Api) in 47.7676ms
+2025-12-02 13:05:30.733 +07:00 [INF] Executed endpoint 'eCommerceApp.Api.Controllers.CategoryController.GetAll (eCommerceApp.Api)'
+2025-12-02 13:05:30.733 +07:00 [INF] HTTP GET /api/Category/all responded 200 in 51.2268 ms
+2025-12-02 13:05:30.733 +07:00 [INF] Request finished HTTP/2 GET https://localhost:7291/api/Category/all - 200 null application/json; charset=utf-8 53.1128ms
+2025-12-02 13:34:39.073 +07:00 [INF] Application is shutting down...
+2025-12-02 13:34:49.152 +07:00 [INF] Application is building
+2025-12-02 13:34:50.114 +07:00 [INF] Executed DbCommand (12ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+2025-12-02 13:34:50.481 +07:00 [INF] Executed DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE IF NOT EXISTS "__EFMigrationsHistory" (
+    "MigrationId" character varying(150) NOT NULL,
+    "ProductVersion" character varying(32) NOT NULL,
+    CONSTRAINT "PK___EFMigrationsHistory" PRIMARY KEY ("MigrationId")
+);
+2025-12-02 13:34:50.487 +07:00 [INF] Acquiring an exclusive lock for migration application. See https://aka.ms/efcore-docs-migrations-lock for more information if this takes too long.
+2025-12-02 13:34:50.488 +07:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+LOCK TABLE "__EFMigrationsHistory" IN ACCESS EXCLUSIVE MODE
+2025-12-02 13:34:50.488 +07:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+2025-12-02 13:34:50.491 +07:00 [INF] No migrations were applied. The database is already up to date.
+2025-12-02 13:34:50.543 +07:00 [INF] User profile is available. Using 'C:\Users\User\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-12-02 13:34:50.621 +07:00 [INF] Application is running.....
+2025-12-02 13:34:50.717 +07:00 [INF] Now listening on: https://localhost:7291
+2025-12-02 13:34:50.718 +07:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-12-02 13:34:50.718 +07:00 [INF] Hosting environment: Development
+2025-12-02 13:34:50.718 +07:00 [INF] Content root path: D:\C sharp\eCommerce\eCommerceAppSolution\eCommerceApp.Api
+2025-12-02 13:34:51.030 +07:00 [INF] Request starting HTTP/2 GET https://localhost:7291/ - null null
+2025-12-02 13:34:51.086 +07:00 [INF] Executing endpoint 'HTTP: GET /'
+2025-12-02 13:34:51.088 +07:00 [INF] Executed endpoint 'HTTP: GET /'
+2025-12-02 13:34:51.090 +07:00 [INF] HTTP GET / responded 200 in 7.5202 ms
+2025-12-02 13:34:51.094 +07:00 [INF] Request finished HTTP/2 GET https://localhost:7291/ - 200 null text/plain; charset=utf-8 64.1325ms
+2025-12-02 13:34:58.205 +07:00 [INF] Request starting HTTP/1.1 GET https://localhost:7291/api/Order/all - null null
+2025-12-02 13:34:58.207 +07:00 [INF] Executing endpoint 'eCommerceApp.Api.Controllers.OrderController.GetAll (eCommerceApp.Api)'
+2025-12-02 13:34:58.215 +07:00 [INF] Route matched with {action = "GetAll", controller = "Order", page = "", area = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll() on controller eCommerceApp.Api.Controllers.OrderController (eCommerceApp.Api).
+2025-12-02 13:34:58.563 +07:00 [INF] Executed DbCommand (7ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT o."Id", o."CreatedAt", o."IsDelivered", o."IsPaid", o."ItemsPrice", o."PaymentMethodId", o."ShippingPrice", o."TaxPrice", o."TotalPrice", o."UpdatedAt", o."UserId", p."Id", s."Id", o0."Id", o0."OrderId", o0."Price", o0."ProductId", o0."ProductName", o0."QuantityOrder", p."Name", s."Address", s."City", s."Country", s."OrderId", s."PostalCode"
+FROM "Orders" AS o
+INNER JOIN "PaymentMethods" AS p ON o."PaymentMethodId" = p."Id"
+LEFT JOIN "ShippingAddresses" AS s ON o."Id" = s."OrderId"
+LEFT JOIN "OrderItems" AS o0 ON o."Id" = o0."OrderId"
+ORDER BY o."Id", p."Id", s."Id"
+2025-12-02 13:34:58.591 +07:00 [INF] Executing OkObjectResult, writing value of type 'System.Linq.Enumerable+ListSelectIterator`2[[eCommerceApp.Domain.Entities.Order.OrderEntity, eCommerceApp.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[eCommerceApp.Application.DTOs.Order.Get.GetOrderDto, eCommerceApp.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-12-02 13:34:58.614 +07:00 [INF] Executed action eCommerceApp.Api.Controllers.OrderController.GetAll (eCommerceApp.Api) in 396.8316ms
+2025-12-02 13:34:58.614 +07:00 [INF] Executed endpoint 'eCommerceApp.Api.Controllers.OrderController.GetAll (eCommerceApp.Api)'
+2025-12-02 13:34:58.615 +07:00 [INF] HTTP GET /api/Order/all responded 200 in 407.9391 ms
+2025-12-02 13:34:58.618 +07:00 [INF] Request finished HTTP/1.1 GET https://localhost:7291/api/Order/all - 200 null application/json; charset=utf-8 412.583ms
+2025-12-02 13:38:57.943 +07:00 [INF] Request starting HTTP/1.1 POST https://localhost:7291/api/Order/payment - application/json 138
+2025-12-02 13:38:57.946 +07:00 [INF] Executing endpoint 'eCommerceApp.Api.Controllers.OrderController.Payment (eCommerceApp.Api)'
+2025-12-02 13:38:57.951 +07:00 [INF] Route matched with {action = "Payment", controller = "Order", page = "", area = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Payment(eCommerceApp.Application.DTOs.Order.Payment.PaymentDto) on controller eCommerceApp.Api.Controllers.OrderController (eCommerceApp.Api).
+2025-12-02 13:38:57.968 +07:00 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2025-12-02 13:38:57.977 +07:00 [INF] Executed action eCommerceApp.Api.Controllers.OrderController.Payment (eCommerceApp.Api) in 25.4296ms
+2025-12-02 13:38:57.977 +07:00 [INF] Executed endpoint 'eCommerceApp.Api.Controllers.OrderController.Payment (eCommerceApp.Api)'
+2025-12-02 13:38:57.977 +07:00 [INF] HTTP POST /api/Order/payment responded 400 in 31.1225 ms
+2025-12-02 13:38:57.977 +07:00 [INF] Request finished HTTP/1.1 POST https://localhost:7291/api/Order/payment - 400 null application/problem+json; charset=utf-8 34.3715ms
+2025-12-02 13:39:15.196 +07:00 [INF] Request starting HTTP/1.1 GET https://localhost:7291/api/Order/all - null null
+2025-12-02 13:39:15.196 +07:00 [INF] Executing endpoint 'eCommerceApp.Api.Controllers.OrderController.GetAll (eCommerceApp.Api)'
+2025-12-02 13:39:15.196 +07:00 [INF] Route matched with {action = "GetAll", controller = "Order", page = "", area = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll() on controller eCommerceApp.Api.Controllers.OrderController (eCommerceApp.Api).
+2025-12-02 13:39:15.245 +07:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT o."Id", o."CreatedAt", o."IsDelivered", o."IsPaid", o."ItemsPrice", o."PaymentMethodId", o."ShippingPrice", o."TaxPrice", o."TotalPrice", o."UpdatedAt", o."UserId", p."Id", s."Id", o0."Id", o0."OrderId", o0."Price", o0."ProductId", o0."ProductName", o0."QuantityOrder", p."Name", s."Address", s."City", s."Country", s."OrderId", s."PostalCode"
+FROM "Orders" AS o
+INNER JOIN "PaymentMethods" AS p ON o."PaymentMethodId" = p."Id"
+LEFT JOIN "ShippingAddresses" AS s ON o."Id" = s."OrderId"
+LEFT JOIN "OrderItems" AS o0 ON o."Id" = o0."OrderId"
+ORDER BY o."Id", p."Id", s."Id"
+2025-12-02 13:39:15.246 +07:00 [INF] Executing OkObjectResult, writing value of type 'System.Linq.Enumerable+ListSelectIterator`2[[eCommerceApp.Domain.Entities.Order.OrderEntity, eCommerceApp.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[eCommerceApp.Application.DTOs.Order.Get.GetOrderDto, eCommerceApp.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-12-02 13:39:15.246 +07:00 [INF] Executed action eCommerceApp.Api.Controllers.OrderController.GetAll (eCommerceApp.Api) in 50.1039ms
+2025-12-02 13:39:15.246 +07:00 [INF] Executed endpoint 'eCommerceApp.Api.Controllers.OrderController.GetAll (eCommerceApp.Api)'
+2025-12-02 13:39:15.247 +07:00 [INF] HTTP GET /api/Order/all responded 200 in 50.3759 ms
+2025-12-02 13:39:15.247 +07:00 [INF] Request finished HTTP/1.1 GET https://localhost:7291/api/Order/all - 200 null application/json; charset=utf-8 50.8607ms
+2025-12-02 13:39:57.470 +07:00 [INF] Request starting HTTP/1.1 POST https://localhost:7291/api/Order/payment - application/json 138
+2025-12-02 13:39:57.470 +07:00 [INF] Executing endpoint 'eCommerceApp.Api.Controllers.OrderController.Payment (eCommerceApp.Api)'
+2025-12-02 13:39:57.470 +07:00 [INF] Route matched with {action = "Payment", controller = "Order", page = "", area = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Payment(eCommerceApp.Application.DTOs.Order.Payment.PaymentDto) on controller eCommerceApp.Api.Controllers.OrderController (eCommerceApp.Api).
+2025-12-02 13:39:57.472 +07:00 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2025-12-02 13:39:57.472 +07:00 [INF] Executed action eCommerceApp.Api.Controllers.OrderController.Payment (eCommerceApp.Api) in 1.5193ms
+2025-12-02 13:39:57.472 +07:00 [INF] Executed endpoint 'eCommerceApp.Api.Controllers.OrderController.Payment (eCommerceApp.Api)'
+2025-12-02 13:39:57.472 +07:00 [INF] HTTP POST /api/Order/payment responded 400 in 1.7288 ms
+2025-12-02 13:39:57.472 +07:00 [INF] Request finished HTTP/1.1 POST https://localhost:7291/api/Order/payment - 400 null application/problem+json; charset=utf-8 2.0944ms
+2025-12-02 13:40:08.468 +07:00 [INF] Request starting HTTP/1.1 POST https://localhost:7291/api/Order/payment - application/json 138
+2025-12-02 13:40:08.468 +07:00 [INF] Executing endpoint 'eCommerceApp.Api.Controllers.OrderController.Payment (eCommerceApp.Api)'
+2025-12-02 13:40:08.469 +07:00 [INF] Route matched with {action = "Payment", controller = "Order", page = "", area = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Payment(eCommerceApp.Application.DTOs.Order.Payment.PaymentDto) on controller eCommerceApp.Api.Controllers.OrderController (eCommerceApp.Api).
+2025-12-02 13:40:08.469 +07:00 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2025-12-02 13:40:08.470 +07:00 [INF] Executed action eCommerceApp.Api.Controllers.OrderController.Payment (eCommerceApp.Api) in 0.9265ms
+2025-12-02 13:40:08.470 +07:00 [INF] Executed endpoint 'eCommerceApp.Api.Controllers.OrderController.Payment (eCommerceApp.Api)'
+2025-12-02 13:40:08.470 +07:00 [INF] HTTP POST /api/Order/payment responded 400 in 1.2396 ms
+2025-12-02 13:40:08.470 +07:00 [INF] Request finished HTTP/1.1 POST https://localhost:7291/api/Order/payment - 400 null application/problem+json; charset=utf-8 1.5484ms
+2025-12-02 13:40:17.373 +07:00 [INF] Request starting HTTP/1.1 GET https://localhost:7291/api/Order/all - null null
+2025-12-02 13:40:17.373 +07:00 [INF] Executing endpoint 'eCommerceApp.Api.Controllers.OrderController.GetAll (eCommerceApp.Api)'
+2025-12-02 13:40:17.373 +07:00 [INF] Route matched with {action = "GetAll", controller = "Order", page = "", area = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll() on controller eCommerceApp.Api.Controllers.OrderController (eCommerceApp.Api).
+2025-12-02 13:40:17.409 +07:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT o."Id", o."CreatedAt", o."IsDelivered", o."IsPaid", o."ItemsPrice", o."PaymentMethodId", o."ShippingPrice", o."TaxPrice", o."TotalPrice", o."UpdatedAt", o."UserId", p."Id", s."Id", o0."Id", o0."OrderId", o0."Price", o0."ProductId", o0."ProductName", o0."QuantityOrder", p."Name", s."Address", s."City", s."Country", s."OrderId", s."PostalCode"
+FROM "Orders" AS o
+INNER JOIN "PaymentMethods" AS p ON o."PaymentMethodId" = p."Id"
+LEFT JOIN "ShippingAddresses" AS s ON o."Id" = s."OrderId"
+LEFT JOIN "OrderItems" AS o0 ON o."Id" = o0."OrderId"
+ORDER BY o."Id", p."Id", s."Id"
+2025-12-02 13:40:17.409 +07:00 [INF] Executing OkObjectResult, writing value of type 'System.Linq.Enumerable+ListSelectIterator`2[[eCommerceApp.Domain.Entities.Order.OrderEntity, eCommerceApp.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[eCommerceApp.Application.DTOs.Order.Get.GetOrderDto, eCommerceApp.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-12-02 13:40:17.410 +07:00 [INF] Executed action eCommerceApp.Api.Controllers.OrderController.GetAll (eCommerceApp.Api) in 36.9648ms
+2025-12-02 13:40:17.410 +07:00 [INF] Executed endpoint 'eCommerceApp.Api.Controllers.OrderController.GetAll (eCommerceApp.Api)'
+2025-12-02 13:40:17.410 +07:00 [INF] HTTP GET /api/Order/all responded 200 in 37.2218 ms
+2025-12-02 13:40:17.410 +07:00 [INF] Request finished HTTP/1.1 GET https://localhost:7291/api/Order/all - 200 null application/json; charset=utf-8 37.6296ms
+2025-12-02 13:41:25.578 +07:00 [INF] Request starting HTTP/1.1 POST https://localhost:7291/api/Order/payment - application/json 138
+2025-12-02 13:41:25.578 +07:00 [INF] Executing endpoint 'eCommerceApp.Api.Controllers.OrderController.Payment (eCommerceApp.Api)'
+2025-12-02 13:41:25.578 +07:00 [INF] Route matched with {action = "Payment", controller = "Order", page = "", area = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Payment(eCommerceApp.Application.DTOs.Order.Payment.PaymentDto) on controller eCommerceApp.Api.Controllers.OrderController (eCommerceApp.Api).
+2025-12-02 13:41:25.579 +07:00 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2025-12-02 13:41:25.579 +07:00 [INF] Executed action eCommerceApp.Api.Controllers.OrderController.Payment (eCommerceApp.Api) in 0.6871ms
+2025-12-02 13:41:25.579 +07:00 [INF] Executed endpoint 'eCommerceApp.Api.Controllers.OrderController.Payment (eCommerceApp.Api)'
+2025-12-02 13:41:25.579 +07:00 [INF] HTTP POST /api/Order/payment responded 400 in 0.9088 ms
+2025-12-02 13:41:25.579 +07:00 [INF] Request finished HTTP/1.1 POST https://localhost:7291/api/Order/payment - 400 null application/problem+json; charset=utf-8 1.2022ms
+2025-12-02 13:43:44.694 +07:00 [INF] Request starting HTTP/1.1 POST https://localhost:7291/api/Order/payment - application/json 138
+2025-12-02 13:43:44.694 +07:00 [INF] Executing endpoint 'eCommerceApp.Api.Controllers.OrderController.Payment (eCommerceApp.Api)'
+2025-12-02 13:43:44.694 +07:00 [INF] Route matched with {action = "Payment", controller = "Order", page = "", area = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Payment(eCommerceApp.Application.DTOs.Order.Payment.PaymentDto) on controller eCommerceApp.Api.Controllers.OrderController (eCommerceApp.Api).
+2025-12-02 13:43:44.695 +07:00 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2025-12-02 13:43:44.695 +07:00 [INF] Executed action eCommerceApp.Api.Controllers.OrderController.Payment (eCommerceApp.Api) in 0.7089ms
+2025-12-02 13:43:44.695 +07:00 [INF] Executed endpoint 'eCommerceApp.Api.Controllers.OrderController.Payment (eCommerceApp.Api)'
+2025-12-02 13:43:44.695 +07:00 [INF] HTTP POST /api/Order/payment responded 400 in 0.8795 ms
+2025-12-02 13:43:44.695 +07:00 [INF] Request finished HTTP/1.1 POST https://localhost:7291/api/Order/payment - 400 null application/problem+json; charset=utf-8 1.1745ms
+2025-12-02 13:46:24.128 +07:00 [INF] Request starting HTTP/1.1 POST https://localhost:7291/api/Order/payment - application/json 118
+2025-12-02 13:46:24.128 +07:00 [INF] Executing endpoint 'eCommerceApp.Api.Controllers.OrderController.Payment (eCommerceApp.Api)'
+2025-12-02 13:46:24.128 +07:00 [INF] Route matched with {action = "Payment", controller = "Order", page = "", area = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Payment(eCommerceApp.Application.DTOs.Order.Payment.PaymentDto) on controller eCommerceApp.Api.Controllers.OrderController (eCommerceApp.Api).
+2025-12-02 13:46:24.205 +07:00 [INF] Executed DbCommand (5ms) [Parameters=[@__p_0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT o."Id", o."CreatedAt", o."IsDelivered", o."IsPaid", o."ItemsPrice", o."PaymentMethodId", o."ShippingPrice", o."TaxPrice", o."TotalPrice", o."UpdatedAt", o."UserId"
+FROM "Orders" AS o
+WHERE o."Id" = @__p_0
+LIMIT 1
+2025-12-02 13:46:24.294 +07:00 [INF] Executed DbCommand (6ms) [Parameters=[@p10='?' (DbType = Guid), @p0='?' (DbType = DateTime), @p1='?' (DbType = Boolean), @p2='?' (DbType = Boolean), @p3='?' (DbType = Decimal), @p4='?' (DbType = Guid), @p5='?' (DbType = Decimal), @p6='?' (DbType = Decimal), @p7='?' (DbType = Decimal), @p8='?' (DbType = DateTime), @p9='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+UPDATE "Orders" SET "CreatedAt" = @p0, "IsDelivered" = @p1, "IsPaid" = @p2, "ItemsPrice" = @p3, "PaymentMethodId" = @p4, "ShippingPrice" = @p5, "TaxPrice" = @p6, "TotalPrice" = @p7, "UpdatedAt" = @p8, "UserId" = @p9
+WHERE "Id" = @p10;
+2025-12-02 13:46:24.299 +07:00 [INF] Executing OkObjectResult, writing value of type 'eCommerceApp.Application.DTOs.ServiceResponse'.
+2025-12-02 13:46:24.302 +07:00 [INF] Executed action eCommerceApp.Api.Controllers.OrderController.Payment (eCommerceApp.Api) in 173.4716ms
+2025-12-02 13:46:24.302 +07:00 [INF] Executed endpoint 'eCommerceApp.Api.Controllers.OrderController.Payment (eCommerceApp.Api)'
+2025-12-02 13:46:24.302 +07:00 [INF] HTTP POST /api/Order/payment responded 200 in 173.8145 ms
+2025-12-02 13:46:24.302 +07:00 [INF] Request finished HTTP/1.1 POST https://localhost:7291/api/Order/payment - 200 null application/json; charset=utf-8 174.1096ms
+2025-12-02 13:46:29.004 +07:00 [INF] Request starting HTTP/1.1 GET https://localhost:7291/api/Order/all - null null
+2025-12-02 13:46:29.004 +07:00 [INF] Executing endpoint 'eCommerceApp.Api.Controllers.OrderController.GetAll (eCommerceApp.Api)'
+2025-12-02 13:46:29.004 +07:00 [INF] Route matched with {action = "GetAll", controller = "Order", page = "", area = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll() on controller eCommerceApp.Api.Controllers.OrderController (eCommerceApp.Api).
+2025-12-02 13:46:29.007 +07:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT o."Id", o."CreatedAt", o."IsDelivered", o."IsPaid", o."ItemsPrice", o."PaymentMethodId", o."ShippingPrice", o."TaxPrice", o."TotalPrice", o."UpdatedAt", o."UserId", p."Id", s."Id", o0."Id", o0."OrderId", o0."Price", o0."ProductId", o0."ProductName", o0."QuantityOrder", p."Name", s."Address", s."City", s."Country", s."OrderId", s."PostalCode"
+FROM "Orders" AS o
+INNER JOIN "PaymentMethods" AS p ON o."PaymentMethodId" = p."Id"
+LEFT JOIN "ShippingAddresses" AS s ON o."Id" = s."OrderId"
+LEFT JOIN "OrderItems" AS o0 ON o."Id" = o0."OrderId"
+ORDER BY o."Id", p."Id", s."Id"
+2025-12-02 13:46:29.007 +07:00 [INF] Executing OkObjectResult, writing value of type 'System.Linq.Enumerable+ListSelectIterator`2[[eCommerceApp.Domain.Entities.Order.OrderEntity, eCommerceApp.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[eCommerceApp.Application.DTOs.Order.Get.GetOrderDto, eCommerceApp.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-12-02 13:46:29.007 +07:00 [INF] Executed action eCommerceApp.Api.Controllers.OrderController.GetAll (eCommerceApp.Api) in 2.9526ms
+2025-12-02 13:46:29.007 +07:00 [INF] Executed endpoint 'eCommerceApp.Api.Controllers.OrderController.GetAll (eCommerceApp.Api)'
+2025-12-02 13:46:29.007 +07:00 [INF] HTTP GET /api/Order/all responded 200 in 3.1283 ms
+2025-12-02 13:46:29.008 +07:00 [INF] Request finished HTTP/1.1 GET https://localhost:7291/api/Order/all - 200 null application/json; charset=utf-8 3.4115ms
+2025-12-02 14:34:39.762 +07:00 [INF] Request starting HTTP/2 OPTIONS https://localhost:7291/api/Product/all - null null
+2025-12-02 14:34:39.764 +07:00 [INF] CORS policy execution successful.
+2025-12-02 14:34:39.765 +07:00 [INF] Request finished HTTP/2 OPTIONS https://localhost:7291/api/Product/all - 204 null null 2.9436ms
+2025-12-02 14:34:39.767 +07:00 [INF] Request starting HTTP/2 GET https://localhost:7291/api/Product/all - null null
+2025-12-02 14:34:39.798 +07:00 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenExpiredException: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '16/11/2025 10:42:13', Current time (UTC): '02/12/2025 07:34:39'.
+   at Microsoft.IdentityModel.Tokens.ValidatorUtilities.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.Tokens.Validators.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateTokenPayloadAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateJWSAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+2025-12-02 14:34:39.807 +07:00 [INF] Bearer was not authenticated. Failure message: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '16/11/2025 10:42:13', Current time (UTC): '02/12/2025 07:34:39'.
+2025-12-02 14:34:39.807 +07:00 [INF] CORS policy execution successful.
+2025-12-02 14:34:39.807 +07:00 [INF] Executing endpoint 'eCommerceApp.Api.Controllers.ProductController.GetAll (eCommerceApp.Api)'
+2025-12-02 14:34:39.810 +07:00 [INF] Route matched with {action = "GetAll", controller = "Product", page = "", area = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll() on controller eCommerceApp.Api.Controllers.ProductController (eCommerceApp.Api).
+2025-12-02 14:34:39.849 +07:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT p."Id", p."CategoryId", p."Description", p."Image", p."Name", p."Price", p."Quantity"
+FROM "Products" AS p
+2025-12-02 14:34:39.861 +07:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[eCommerceApp.Application.DTOs.Product.GetProduct, eCommerceApp.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-12-02 14:34:39.869 +07:00 [INF] Executed action eCommerceApp.Api.Controllers.ProductController.GetAll (eCommerceApp.Api) in 59.1923ms
+2025-12-02 14:34:39.869 +07:00 [INF] Executed endpoint 'eCommerceApp.Api.Controllers.ProductController.GetAll (eCommerceApp.Api)'
+2025-12-02 14:34:39.869 +07:00 [INF] HTTP GET /api/Product/all responded 200 in 62.3141 ms
+2025-12-02 14:34:39.869 +07:00 [INF] Request finished HTTP/2 GET https://localhost:7291/api/Product/all - 200 null application/json; charset=utf-8 102.6599ms
+2025-12-02 14:34:40.006 +07:00 [INF] Request starting HTTP/2 OPTIONS https://localhost:7291/api/Category/all - null null
+2025-12-02 14:34:40.006 +07:00 [INF] CORS policy execution successful.
+2025-12-02 14:34:40.006 +07:00 [INF] Request finished HTTP/2 OPTIONS https://localhost:7291/api/Category/all - 204 null null 0.2684ms
+2025-12-02 14:34:40.007 +07:00 [INF] Request starting HTTP/2 GET https://localhost:7291/api/Category/all - null null
+2025-12-02 14:34:40.008 +07:00 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenExpiredException: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '16/11/2025 10:42:13', Current time (UTC): '02/12/2025 07:34:40'.
+   at Microsoft.IdentityModel.Tokens.ValidatorUtilities.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.Tokens.Validators.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateTokenPayloadAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateJWSAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+2025-12-02 14:34:40.008 +07:00 [INF] Bearer was not authenticated. Failure message: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '16/11/2025 10:42:13', Current time (UTC): '02/12/2025 07:34:40'.
+2025-12-02 14:34:40.008 +07:00 [INF] CORS policy execution successful.
+2025-12-02 14:34:40.008 +07:00 [INF] Executing endpoint 'eCommerceApp.Api.Controllers.CategoryController.GetAll (eCommerceApp.Api)'
+2025-12-02 14:34:40.010 +07:00 [INF] Route matched with {action = "GetAll", controller = "Category", page = "", area = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll() on controller eCommerceApp.Api.Controllers.CategoryController (eCommerceApp.Api).
+2025-12-02 14:34:40.017 +07:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT c."Id", c."Name"
+FROM "Categories" AS c
+2025-12-02 14:34:40.022 +07:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[eCommerceApp.Application.DTOs.Category.GetCategory, eCommerceApp.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-12-02 14:34:40.022 +07:00 [INF] Executed action eCommerceApp.Api.Controllers.CategoryController.GetAll (eCommerceApp.Api) in 12.0632ms
+2025-12-02 14:34:40.022 +07:00 [INF] Executed endpoint 'eCommerceApp.Api.Controllers.CategoryController.GetAll (eCommerceApp.Api)'
+2025-12-02 14:34:40.022 +07:00 [INF] HTTP GET /api/Category/all responded 200 in 14.0710 ms
+2025-12-02 14:34:40.023 +07:00 [INF] Request finished HTTP/2 GET https://localhost:7291/api/Category/all - 200 null application/json; charset=utf-8 15.6343ms
+2025-12-02 14:56:26.503 +07:00 [INF] Request starting HTTP/2 OPTIONS https://localhost:7291/api/Product/all - null null
+2025-12-02 14:56:26.503 +07:00 [INF] CORS policy execution successful.
+2025-12-02 14:56:26.503 +07:00 [INF] Request finished HTTP/2 OPTIONS https://localhost:7291/api/Product/all - 204 null null 0.2786ms
+2025-12-02 14:56:26.504 +07:00 [INF] Request starting HTTP/2 GET https://localhost:7291/api/Product/all - null null
+2025-12-02 14:56:26.504 +07:00 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenExpiredException: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '16/11/2025 10:42:13', Current time (UTC): '02/12/2025 07:56:26'.
+   at Microsoft.IdentityModel.Tokens.ValidatorUtilities.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.Tokens.Validators.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateTokenPayloadAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateJWSAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+2025-12-02 14:56:26.505 +07:00 [INF] Bearer was not authenticated. Failure message: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '16/11/2025 10:42:13', Current time (UTC): '02/12/2025 07:56:26'.
+2025-12-02 14:56:26.505 +07:00 [INF] CORS policy execution successful.
+2025-12-02 14:56:26.505 +07:00 [INF] Executing endpoint 'eCommerceApp.Api.Controllers.ProductController.GetAll (eCommerceApp.Api)'
+2025-12-02 14:56:26.505 +07:00 [INF] Route matched with {action = "GetAll", controller = "Product", page = "", area = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll() on controller eCommerceApp.Api.Controllers.ProductController (eCommerceApp.Api).
+2025-12-02 14:56:26.652 +07:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT p."Id", p."CategoryId", p."Description", p."Image", p."Name", p."Price", p."Quantity"
+FROM "Products" AS p
+2025-12-02 14:56:26.653 +07:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[eCommerceApp.Application.DTOs.Product.GetProduct, eCommerceApp.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-12-02 14:56:26.656 +07:00 [INF] Executed action eCommerceApp.Api.Controllers.ProductController.GetAll (eCommerceApp.Api) in 151.1031ms
+2025-12-02 14:56:26.656 +07:00 [INF] Executed endpoint 'eCommerceApp.Api.Controllers.ProductController.GetAll (eCommerceApp.Api)'
+2025-12-02 14:56:26.656 +07:00 [INF] HTTP GET /api/Product/all responded 200 in 151.3181 ms
+2025-12-02 14:56:26.656 +07:00 [INF] Request finished HTTP/2 GET https://localhost:7291/api/Product/all - 200 null application/json; charset=utf-8 152.0846ms
+2025-12-02 14:56:26.781 +07:00 [INF] Request starting HTTP/2 OPTIONS https://localhost:7291/api/Category/all - null null
+2025-12-02 14:56:26.781 +07:00 [INF] CORS policy execution successful.
+2025-12-02 14:56:26.781 +07:00 [INF] Request finished HTTP/2 OPTIONS https://localhost:7291/api/Category/all - 204 null null 0.2208ms
+2025-12-02 14:56:26.782 +07:00 [INF] Request starting HTTP/2 GET https://localhost:7291/api/Category/all - null null
+2025-12-02 14:56:26.783 +07:00 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenExpiredException: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '16/11/2025 10:42:13', Current time (UTC): '02/12/2025 07:56:26'.
+   at Microsoft.IdentityModel.Tokens.ValidatorUtilities.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.Tokens.Validators.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateTokenPayloadAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateJWSAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+2025-12-02 14:56:26.783 +07:00 [INF] Bearer was not authenticated. Failure message: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '16/11/2025 10:42:13', Current time (UTC): '02/12/2025 07:56:26'.
+2025-12-02 14:56:26.783 +07:00 [INF] CORS policy execution successful.
+2025-12-02 14:56:26.783 +07:00 [INF] Executing endpoint 'eCommerceApp.Api.Controllers.CategoryController.GetAll (eCommerceApp.Api)'
+2025-12-02 14:56:26.783 +07:00 [INF] Route matched with {action = "GetAll", controller = "Category", page = "", area = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll() on controller eCommerceApp.Api.Controllers.CategoryController (eCommerceApp.Api).
+2025-12-02 14:56:26.784 +07:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT c."Id", c."Name"
+FROM "Categories" AS c
+2025-12-02 14:56:26.785 +07:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[eCommerceApp.Application.DTOs.Category.GetCategory, eCommerceApp.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-12-02 14:56:26.785 +07:00 [INF] Executed action eCommerceApp.Api.Controllers.CategoryController.GetAll (eCommerceApp.Api) in 1.7763ms
+2025-12-02 14:56:26.785 +07:00 [INF] Executed endpoint 'eCommerceApp.Api.Controllers.CategoryController.GetAll (eCommerceApp.Api)'
+2025-12-02 14:56:26.785 +07:00 [INF] HTTP GET /api/Category/all responded 200 in 1.9295 ms
+2025-12-02 14:56:26.785 +07:00 [INF] Request finished HTTP/2 GET https://localhost:7291/api/Category/all - 200 null application/json; charset=utf-8 2.5377ms
+2025-12-02 14:58:01.669 +07:00 [INF] Request starting HTTP/2 OPTIONS https://localhost:7291/api/Product/single/019a90cf-edad-7f11-804a-9ba18b2ec7df - null null
+2025-12-02 14:58:01.670 +07:00 [INF] CORS policy execution successful.
+2025-12-02 14:58:01.670 +07:00 [INF] Request finished HTTP/2 OPTIONS https://localhost:7291/api/Product/single/019a90cf-edad-7f11-804a-9ba18b2ec7df - 204 null null 0.3158ms
+2025-12-02 14:58:01.671 +07:00 [INF] Request starting HTTP/2 GET https://localhost:7291/api/Product/single/019a90cf-edad-7f11-804a-9ba18b2ec7df - null null
+2025-12-02 14:58:01.672 +07:00 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenExpiredException: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '16/11/2025 10:42:13', Current time (UTC): '02/12/2025 07:58:01'.
+   at Microsoft.IdentityModel.Tokens.ValidatorUtilities.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.Tokens.Validators.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateTokenPayloadAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateJWSAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+2025-12-02 14:58:01.672 +07:00 [INF] Bearer was not authenticated. Failure message: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '16/11/2025 10:42:13', Current time (UTC): '02/12/2025 07:58:01'.
+2025-12-02 14:58:01.672 +07:00 [INF] CORS policy execution successful.
+2025-12-02 14:58:01.672 +07:00 [INF] Executing endpoint 'eCommerceApp.Api.Controllers.ProductController.GetSingle (eCommerceApp.Api)'
+2025-12-02 14:58:01.675 +07:00 [INF] Route matched with {action = "GetSingle", controller = "Product", page = "", area = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetSingle(System.Guid) on controller eCommerceApp.Api.Controllers.ProductController (eCommerceApp.Api).
+2025-12-02 14:58:01.686 +07:00 [INF] Executed DbCommand (1ms) [Parameters=[@__p_0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT p."Id", p."CategoryId", p."Description", p."Image", p."Name", p."Price", p."Quantity"
+FROM "Products" AS p
+WHERE p."Id" = @__p_0
+LIMIT 1
+2025-12-02 14:58:01.701 +07:00 [INF] Executing OkObjectResult, writing value of type 'eCommerceApp.Application.DTOs.Product.GetProduct'.
+2025-12-02 14:58:01.702 +07:00 [INF] Executed action eCommerceApp.Api.Controllers.ProductController.GetSingle (eCommerceApp.Api) in 27.2784ms
+2025-12-02 14:58:01.702 +07:00 [INF] Executed endpoint 'eCommerceApp.Api.Controllers.ProductController.GetSingle (eCommerceApp.Api)'
+2025-12-02 14:58:01.702 +07:00 [INF] HTTP GET /api/Product/single/019a90cf-edad-7f11-804a-9ba18b2ec7df responded 200 in 30.1706 ms
+2025-12-02 14:58:01.702 +07:00 [INF] Request finished HTTP/2 GET https://localhost:7291/api/Product/single/019a90cf-edad-7f11-804a-9ba18b2ec7df - 200 null application/json; charset=utf-8 31.1081ms
+2025-12-02 14:58:05.318 +07:00 [INF] Request starting HTTP/2 OPTIONS https://localhost:7291/api/Order/payment-method - null null
+2025-12-02 14:58:05.318 +07:00 [INF] CORS policy execution successful.
+2025-12-02 14:58:05.318 +07:00 [INF] Request finished HTTP/2 OPTIONS https://localhost:7291/api/Order/payment-method - 204 null null 0.245ms
+2025-12-02 14:58:05.320 +07:00 [INF] Request starting HTTP/2 GET https://localhost:7291/api/Order/payment-method - null null
+2025-12-02 14:58:05.320 +07:00 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenExpiredException: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '16/11/2025 10:42:13', Current time (UTC): '02/12/2025 07:58:05'.
+   at Microsoft.IdentityModel.Tokens.ValidatorUtilities.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.Tokens.Validators.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateTokenPayloadAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateJWSAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+2025-12-02 14:58:05.320 +07:00 [INF] Bearer was not authenticated. Failure message: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '16/11/2025 10:42:13', Current time (UTC): '02/12/2025 07:58:05'.
+2025-12-02 14:58:05.320 +07:00 [INF] CORS policy execution successful.
+2025-12-02 14:58:05.320 +07:00 [INF] Executing endpoint 'eCommerceApp.Api.Controllers.OrderController.GetPaymentMethod (eCommerceApp.Api)'
+2025-12-02 14:58:05.323 +07:00 [INF] Route matched with {action = "GetPaymentMethod", controller = "Order", page = "", area = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetPaymentMethod() on controller eCommerceApp.Api.Controllers.OrderController (eCommerceApp.Api).
+2025-12-02 14:58:05.341 +07:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT p."Id", p."Name"
+FROM "PaymentMethods" AS p
+ORDER BY p."Name"
+2025-12-02 14:58:05.343 +07:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[eCommerceApp.Application.DTOs.Order.Create.GetPaymentMethod, eCommerceApp.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-12-02 14:58:05.344 +07:00 [INF] Executed action eCommerceApp.Api.Controllers.OrderController.GetPaymentMethod (eCommerceApp.Api) in 21.2125ms
+2025-12-02 14:58:05.344 +07:00 [INF] Executed endpoint 'eCommerceApp.Api.Controllers.OrderController.GetPaymentMethod (eCommerceApp.Api)'
+2025-12-02 14:58:05.344 +07:00 [INF] HTTP GET /api/Order/payment-method responded 200 in 23.7233 ms
+2025-12-02 14:58:05.344 +07:00 [INF] Request finished HTTP/2 GET https://localhost:7291/api/Order/payment-method - 200 null application/json; charset=utf-8 24.6101ms
+2025-12-02 14:58:13.681 +07:00 [INF] Request starting HTTP/2 OPTIONS https://localhost:7291/api/Order/add-v2 - null null
+2025-12-02 14:58:13.681 +07:00 [INF] CORS policy execution successful.
+2025-12-02 14:58:13.681 +07:00 [INF] Request finished HTTP/2 OPTIONS https://localhost:7291/api/Order/add-v2 - 204 null null 0.2952ms
+2025-12-02 14:58:13.682 +07:00 [INF] Request starting HTTP/2 POST https://localhost:7291/api/Order/add-v2 - application/json; charset=utf-8 296
+2025-12-02 14:58:13.683 +07:00 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenExpiredException: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '16/11/2025 10:42:13', Current time (UTC): '02/12/2025 07:58:13'.
+   at Microsoft.IdentityModel.Tokens.ValidatorUtilities.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.Tokens.Validators.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateTokenPayloadAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateJWSAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+2025-12-02 14:58:13.683 +07:00 [INF] Bearer was not authenticated. Failure message: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '16/11/2025 10:42:13', Current time (UTC): '02/12/2025 07:58:13'.
+2025-12-02 14:58:13.683 +07:00 [INF] CORS policy execution successful.
+2025-12-02 14:58:13.683 +07:00 [INF] Executing endpoint 'eCommerceApp.Api.Controllers.OrderController.AddV2 (eCommerceApp.Api)'
+2025-12-02 14:58:13.685 +07:00 [INF] Route matched with {action = "AddV2", controller = "Order", page = "", area = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] AddV2(eCommerceApp.Application.DTOs.Order.Create.CreateOrderV2Dto) on controller eCommerceApp.Api.Controllers.OrderController (eCommerceApp.Api).
+2025-12-02 14:58:13.712 +07:00 [INF] Executed DbCommand (2ms) [Parameters=[@__p_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."AccessFailedCount", a."ConcurrencyStamp", a."Email", a."EmailConfirmed", a."Fullname", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+FROM "AspNetUsers" AS a
+WHERE a."Id" = @__p_0
+LIMIT 1
+2025-12-02 14:58:13.744 +07:00 [INF] Executed DbCommand (1ms) [Parameters=[@__p_0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT p."Id", p."CategoryId", p."Description", p."Image", p."Name", p."Price", p."Quantity"
+FROM "Products" AS p
+WHERE p."Id" = @__p_0
+LIMIT 1
+2025-12-02 14:58:13.799 +07:00 [INF] Executed DbCommand (4ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?' (DbType = DateTime), @p2='?' (DbType = Boolean), @p3='?' (DbType = Boolean), @p4='?' (DbType = Decimal), @p5='?' (DbType = Guid), @p6='?' (DbType = Decimal), @p7='?' (DbType = Decimal), @p8='?' (DbType = Decimal), @p9='?' (DbType = DateTime), @p10='?' (DbType = Guid), @p11='?' (DbType = Guid), @p12='?' (DbType = Guid), @p13='?' (DbType = Decimal), @p14='?' (DbType = Guid), @p15='?', @p16='?' (DbType = Int32), @p17='?' (DbType = Guid), @p18='?', @p19='?', @p20='?', @p21='?' (DbType = Guid), @p22='?'], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "Orders" ("Id", "CreatedAt", "IsDelivered", "IsPaid", "ItemsPrice", "PaymentMethodId", "ShippingPrice", "TaxPrice", "TotalPrice", "UpdatedAt", "UserId")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10);
+INSERT INTO "OrderItems" ("Id", "OrderId", "Price", "ProductId", "ProductName", "QuantityOrder")
+VALUES (@p11, @p12, @p13, @p14, @p15, @p16);
+INSERT INTO "ShippingAddresses" ("Id", "Address", "City", "Country", "OrderId", "PostalCode")
+VALUES (@p17, @p18, @p19, @p20, @p21, @p22);
+2025-12-02 14:58:13.803 +07:00 [INF] Executing OkObjectResult, writing value of type 'eCommerceApp.Application.DTOs.OrderResponse'.
+2025-12-02 14:58:13.806 +07:00 [INF] Executed action eCommerceApp.Api.Controllers.OrderController.AddV2 (eCommerceApp.Api) in 121.7137ms
+2025-12-02 14:58:13.806 +07:00 [INF] Executed endpoint 'eCommerceApp.Api.Controllers.OrderController.AddV2 (eCommerceApp.Api)'
+2025-12-02 14:58:13.806 +07:00 [INF] HTTP POST /api/Order/add-v2 responded 200 in 123.6030 ms
+2025-12-02 14:58:13.806 +07:00 [INF] Request finished HTTP/2 POST https://localhost:7291/api/Order/add-v2 - 200 null application/json; charset=utf-8 124.1757ms
+2025-12-02 14:58:13.829 +07:00 [INF] Request starting HTTP/2 OPTIONS https://localhost:7291/api/Order/single/019ade11-b4f6-7866-a9e4-7cce1edd9406 - null null
+2025-12-02 14:58:13.829 +07:00 [INF] CORS policy execution successful.
+2025-12-02 14:58:13.829 +07:00 [INF] Request finished HTTP/2 OPTIONS https://localhost:7291/api/Order/single/019ade11-b4f6-7866-a9e4-7cce1edd9406 - 204 null null 0.4134ms
+2025-12-02 14:58:13.830 +07:00 [INF] Request starting HTTP/2 GET https://localhost:7291/api/Order/single/019ade11-b4f6-7866-a9e4-7cce1edd9406 - null null
+2025-12-02 14:58:13.831 +07:00 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenExpiredException: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '16/11/2025 10:42:13', Current time (UTC): '02/12/2025 07:58:13'.
+   at Microsoft.IdentityModel.Tokens.ValidatorUtilities.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.Tokens.Validators.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateTokenPayloadAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateJWSAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+2025-12-02 14:58:13.831 +07:00 [INF] Bearer was not authenticated. Failure message: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '16/11/2025 10:42:13', Current time (UTC): '02/12/2025 07:58:13'.
+2025-12-02 14:58:13.831 +07:00 [INF] CORS policy execution successful.
+2025-12-02 14:58:13.831 +07:00 [INF] Executing endpoint 'eCommerceApp.Api.Controllers.OrderController.GetSingle (eCommerceApp.Api)'
+2025-12-02 14:58:13.834 +07:00 [INF] Route matched with {action = "GetSingle", controller = "Order", page = "", area = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetSingle(System.Guid) on controller eCommerceApp.Api.Controllers.OrderController (eCommerceApp.Api).
+2025-12-02 14:58:13.868 +07:00 [INF] Executed DbCommand (2ms) [Parameters=[@__id_0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT s0."Id", s0."CreatedAt", s0."IsDelivered", s0."IsPaid", s0."ItemsPrice", s0."PaymentMethodId", s0."ShippingPrice", s0."TaxPrice", s0."TotalPrice", s0."UpdatedAt", s0."UserId", s0."Id0", s0."Address", s0."City", s0."Country", s0."OrderId", s0."PostalCode", s0."Id1", s0."Name", o0."Id", o0."OrderId", o0."Price", o0."ProductId", o0."ProductName", o0."QuantityOrder"
+FROM (
+    SELECT o."Id", o."CreatedAt", o."IsDelivered", o."IsPaid", o."ItemsPrice", o."PaymentMethodId", o."ShippingPrice", o."TaxPrice", o."TotalPrice", o."UpdatedAt", o."UserId", s."Id" AS "Id0", s."Address", s."City", s."Country", s."OrderId", s."PostalCode", p."Id" AS "Id1", p."Name"
+    FROM "Orders" AS o
+    LEFT JOIN "ShippingAddresses" AS s ON o."Id" = s."OrderId"
+    INNER JOIN "PaymentMethods" AS p ON o."PaymentMethodId" = p."Id"
+    WHERE o."Id" = @__id_0
+    LIMIT 1
+) AS s0
+LEFT JOIN "OrderItems" AS o0 ON s0."Id" = o0."OrderId"
+ORDER BY s0."Id", s0."Id0", s0."Id1"
+2025-12-02 14:58:13.873 +07:00 [INF] Executing OkObjectResult, writing value of type 'eCommerceApp.Application.DTOs.Order.Get.GetOrderDto'.
+2025-12-02 14:58:13.874 +07:00 [INF] Executed action eCommerceApp.Api.Controllers.OrderController.GetSingle (eCommerceApp.Api) in 39.7994ms
+2025-12-02 14:58:13.874 +07:00 [INF] Executed endpoint 'eCommerceApp.Api.Controllers.OrderController.GetSingle (eCommerceApp.Api)'
+2025-12-02 14:58:13.874 +07:00 [INF] HTTP GET /api/Order/single/019ade11-b4f6-7866-a9e4-7cce1edd9406 responded 200 in 42.4627 ms
+2025-12-02 14:58:13.874 +07:00 [INF] Request finished HTTP/2 GET https://localhost:7291/api/Order/single/019ade11-b4f6-7866-a9e4-7cce1edd9406 - 200 null application/json; charset=utf-8 43.5004ms
+2025-12-02 14:58:32.641 +07:00 [INF] Request starting HTTP/2 OPTIONS https://localhost:7291/api/Order/payment - null null
+2025-12-02 14:58:32.642 +07:00 [INF] CORS policy execution successful.
+2025-12-02 14:58:32.642 +07:00 [INF] Request finished HTTP/2 OPTIONS https://localhost:7291/api/Order/payment - 204 null null 0.3825ms
+2025-12-02 14:58:32.643 +07:00 [INF] Request starting HTTP/2 POST https://localhost:7291/api/Order/payment - application/json; charset=utf-8 98
+2025-12-02 14:58:32.644 +07:00 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenExpiredException: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '16/11/2025 10:42:13', Current time (UTC): '02/12/2025 07:58:32'.
+   at Microsoft.IdentityModel.Tokens.ValidatorUtilities.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.Tokens.Validators.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateTokenPayloadAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateJWSAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+2025-12-02 14:58:32.644 +07:00 [INF] Bearer was not authenticated. Failure message: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '16/11/2025 10:42:13', Current time (UTC): '02/12/2025 07:58:32'.
+2025-12-02 14:58:32.644 +07:00 [INF] CORS policy execution successful.
+2025-12-02 14:58:32.644 +07:00 [INF] Executing endpoint 'eCommerceApp.Api.Controllers.OrderController.Payment (eCommerceApp.Api)'
+2025-12-02 14:58:32.644 +07:00 [INF] Route matched with {action = "Payment", controller = "Order", page = "", area = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Payment(eCommerceApp.Application.DTOs.Order.Payment.PaymentDto) on controller eCommerceApp.Api.Controllers.OrderController (eCommerceApp.Api).
+2025-12-02 14:58:32.646 +07:00 [INF] Executed DbCommand (0ms) [Parameters=[@__p_0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT o."Id", o."CreatedAt", o."IsDelivered", o."IsPaid", o."ItemsPrice", o."PaymentMethodId", o."ShippingPrice", o."TaxPrice", o."TotalPrice", o."UpdatedAt", o."UserId"
+FROM "Orders" AS o
+WHERE o."Id" = @__p_0
+LIMIT 1
+2025-12-02 14:58:32.647 +07:00 [INF] Executed DbCommand (0ms) [Parameters=[@p10='?' (DbType = Guid), @p0='?' (DbType = DateTime), @p1='?' (DbType = Boolean), @p2='?' (DbType = Boolean), @p3='?' (DbType = Decimal), @p4='?' (DbType = Guid), @p5='?' (DbType = Decimal), @p6='?' (DbType = Decimal), @p7='?' (DbType = Decimal), @p8='?' (DbType = DateTime), @p9='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+UPDATE "Orders" SET "CreatedAt" = @p0, "IsDelivered" = @p1, "IsPaid" = @p2, "ItemsPrice" = @p3, "PaymentMethodId" = @p4, "ShippingPrice" = @p5, "TaxPrice" = @p6, "TotalPrice" = @p7, "UpdatedAt" = @p8, "UserId" = @p9
+WHERE "Id" = @p10;
+2025-12-02 14:58:32.647 +07:00 [INF] Executing OkObjectResult, writing value of type 'eCommerceApp.Application.DTOs.ServiceResponse'.
+2025-12-02 14:58:32.647 +07:00 [INF] Executed action eCommerceApp.Api.Controllers.OrderController.Payment (eCommerceApp.Api) in 2.9099ms
+2025-12-02 14:58:32.647 +07:00 [INF] Executed endpoint 'eCommerceApp.Api.Controllers.OrderController.Payment (eCommerceApp.Api)'
+2025-12-02 14:58:32.647 +07:00 [INF] HTTP POST /api/Order/payment responded 200 in 3.0487 ms
+2025-12-02 14:58:32.647 +07:00 [INF] Request finished HTTP/2 POST https://localhost:7291/api/Order/payment - 200 null application/json; charset=utf-8 3.7525ms
+2025-12-02 15:01:23.004 +07:00 [INF] Application is shutting down...

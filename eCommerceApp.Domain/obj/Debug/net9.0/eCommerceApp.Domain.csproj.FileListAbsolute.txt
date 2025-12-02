@@ -1,0 +1,36 @@
+D:\C#\eCommerceAppSolution\eCommerceApp.Domain\bin\Debug\net9.0\eCommerceApp.Domain.deps.json
+D:\C#\eCommerceAppSolution\eCommerceApp.Domain\bin\Debug\net9.0\eCommerceApp.Domain.dll
+D:\C#\eCommerceAppSolution\eCommerceApp.Domain\bin\Debug\net9.0\eCommerceApp.Domain.pdb
+D:\C#\eCommerceAppSolution\eCommerceApp.Domain\obj\Debug\net9.0\eCommerceApp.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\C#\eCommerceAppSolution\eCommerceApp.Domain\obj\Debug\net9.0\eCommerceApp.Domain.AssemblyInfoInputs.cache
+D:\C#\eCommerceAppSolution\eCommerceApp.Domain\obj\Debug\net9.0\eCommerceApp.Domain.AssemblyInfo.cs
+D:\C#\eCommerceAppSolution\eCommerceApp.Domain\obj\Debug\net9.0\eCommerceApp.Domain.csproj.CoreCompileInputs.cache
+D:\C#\eCommerceAppSolution\eCommerceApp.Domain\obj\Debug\net9.0\eCommerceApp.Domain.dll
+D:\C#\eCommerceAppSolution\eCommerceApp.Domain\obj\Debug\net9.0\refint\eCommerceApp.Domain.dll
+D:\C#\eCommerceAppSolution\eCommerceApp.Domain\obj\Debug\net9.0\eCommerceApp.Domain.pdb
+D:\C#\eCommerceAppSolution\eCommerceApp.Domain\obj\Debug\net9.0\ref\eCommerceApp.Domain.dll
+D:\C#\eCommerceAppSolution\eCommerceApp.Domain\obj\Debug\net9.0\eCommerceApp.Domain.csproj.AssemblyReference.cache
+D:\C#\eCommerce\eCommerceAppSolution\eCommerceApp.Domain\bin\Debug\net9.0\eCommerceApp.Domain.deps.json
+D:\C#\eCommerce\eCommerceAppSolution\eCommerceApp.Domain\bin\Debug\net9.0\eCommerceApp.Domain.dll
+D:\C#\eCommerce\eCommerceAppSolution\eCommerceApp.Domain\bin\Debug\net9.0\eCommerceApp.Domain.pdb
+D:\C#\eCommerce\eCommerceAppSolution\eCommerceApp.Domain\obj\Debug\net9.0\eCommerceApp.Domain.csproj.AssemblyReference.cache
+D:\C#\eCommerce\eCommerceAppSolution\eCommerceApp.Domain\obj\Debug\net9.0\eCommerceApp.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\C#\eCommerce\eCommerceAppSolution\eCommerceApp.Domain\obj\Debug\net9.0\eCommerceApp.Domain.AssemblyInfoInputs.cache
+D:\C#\eCommerce\eCommerceAppSolution\eCommerceApp.Domain\obj\Debug\net9.0\eCommerceApp.Domain.AssemblyInfo.cs
+D:\C#\eCommerce\eCommerceAppSolution\eCommerceApp.Domain\obj\Debug\net9.0\eCommerceApp.Domain.csproj.CoreCompileInputs.cache
+D:\C#\eCommerce\eCommerceAppSolution\eCommerceApp.Domain\obj\Debug\net9.0\eCommerceApp.Domain.dll
+D:\C#\eCommerce\eCommerceAppSolution\eCommerceApp.Domain\obj\Debug\net9.0\refint\eCommerceApp.Domain.dll
+D:\C#\eCommerce\eCommerceAppSolution\eCommerceApp.Domain\obj\Debug\net9.0\eCommerceApp.Domain.pdb
+D:\C#\eCommerce\eCommerceAppSolution\eCommerceApp.Domain\obj\Debug\net9.0\ref\eCommerceApp.Domain.dll
+D:\C sharp\eCommerce\eCommerceAppSolution\eCommerceApp.Domain\bin\Debug\net9.0\eCommerceApp.Domain.deps.json
+D:\C sharp\eCommerce\eCommerceAppSolution\eCommerceApp.Domain\bin\Debug\net9.0\eCommerceApp.Domain.dll
+D:\C sharp\eCommerce\eCommerceAppSolution\eCommerceApp.Domain\bin\Debug\net9.0\eCommerceApp.Domain.pdb
+D:\C sharp\eCommerce\eCommerceAppSolution\eCommerceApp.Domain\obj\Debug\net9.0\eCommerceApp.Domain.csproj.AssemblyReference.cache
+D:\C sharp\eCommerce\eCommerceAppSolution\eCommerceApp.Domain\obj\Debug\net9.0\eCommerceApp.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\C sharp\eCommerce\eCommerceAppSolution\eCommerceApp.Domain\obj\Debug\net9.0\eCommerceApp.Domain.AssemblyInfoInputs.cache
+D:\C sharp\eCommerce\eCommerceAppSolution\eCommerceApp.Domain\obj\Debug\net9.0\eCommerceApp.Domain.AssemblyInfo.cs
+D:\C sharp\eCommerce\eCommerceAppSolution\eCommerceApp.Domain\obj\Debug\net9.0\eCommerceApp.Domain.csproj.CoreCompileInputs.cache
+D:\C sharp\eCommerce\eCommerceAppSolution\eCommerceApp.Domain\obj\Debug\net9.0\eCommerceApp.Domain.dll
+D:\C sharp\eCommerce\eCommerceAppSolution\eCommerceApp.Domain\obj\Debug\net9.0\refint\eCommerceApp.Domain.dll
+D:\C sharp\eCommerce\eCommerceAppSolution\eCommerceApp.Domain\obj\Debug\net9.0\eCommerceApp.Domain.pdb
+D:\C sharp\eCommerce\eCommerceAppSolution\eCommerceApp.Domain\obj\Debug\net9.0\ref\eCommerceApp.Domain.dll

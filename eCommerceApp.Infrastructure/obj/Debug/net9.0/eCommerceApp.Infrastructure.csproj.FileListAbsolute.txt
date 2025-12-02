@@ -1,0 +1,51 @@
+D:\C#\eCommerceAppSolution\eCommerceApp.Infrastructure\bin\Debug\net9.0\eCommerceApp.Infrastructure.deps.json
+D:\C#\eCommerceAppSolution\eCommerceApp.Infrastructure\bin\Debug\net9.0\eCommerceApp.Infrastructure.dll
+D:\C#\eCommerceAppSolution\eCommerceApp.Infrastructure\bin\Debug\net9.0\eCommerceApp.Infrastructure.pdb
+D:\C#\eCommerceAppSolution\eCommerceApp.Infrastructure\bin\Debug\net9.0\eCommerceApp.Application.dll
+D:\C#\eCommerceAppSolution\eCommerceApp.Infrastructure\bin\Debug\net9.0\eCommerceApp.Domain.dll
+D:\C#\eCommerceAppSolution\eCommerceApp.Infrastructure\bin\Debug\net9.0\eCommerceApp.Application.pdb
+D:\C#\eCommerceAppSolution\eCommerceApp.Infrastructure\bin\Debug\net9.0\eCommerceApp.Domain.pdb
+D:\C#\eCommerceAppSolution\eCommerceApp.Infrastructure\obj\Debug\net9.0\eCommerceApp.Infrastructure.csproj.AssemblyReference.cache
+D:\C#\eCommerceAppSolution\eCommerceApp.Infrastructure\obj\Debug\net9.0\eCommerceApp.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+D:\C#\eCommerceAppSolution\eCommerceApp.Infrastructure\obj\Debug\net9.0\eCommerceApp.Infrastructure.AssemblyInfoInputs.cache
+D:\C#\eCommerceAppSolution\eCommerceApp.Infrastructure\obj\Debug\net9.0\eCommerceApp.Infrastructure.AssemblyInfo.cs
+D:\C#\eCommerceAppSolution\eCommerceApp.Infrastructure\obj\Debug\net9.0\eCommerceApp.Infrastructure.csproj.CoreCompileInputs.cache
+D:\C#\eCommerceAppSolution\eCommerceApp.Infrastructure\obj\Debug\net9.0\eCommerc.83131B78.Up2Date
+D:\C#\eCommerceAppSolution\eCommerceApp.Infrastructure\obj\Debug\net9.0\eCommerceApp.Infrastructure.dll
+D:\C#\eCommerceAppSolution\eCommerceApp.Infrastructure\obj\Debug\net9.0\refint\eCommerceApp.Infrastructure.dll
+D:\C#\eCommerceAppSolution\eCommerceApp.Infrastructure\obj\Debug\net9.0\eCommerceApp.Infrastructure.pdb
+D:\C#\eCommerceAppSolution\eCommerceApp.Infrastructure\obj\Debug\net9.0\ref\eCommerceApp.Infrastructure.dll
+D:\C#\eCommerce\eCommerceAppSolution\eCommerceApp.Infrastructure\bin\Debug\net9.0\eCommerceApp.Infrastructure.deps.json
+D:\C#\eCommerce\eCommerceAppSolution\eCommerceApp.Infrastructure\bin\Debug\net9.0\eCommerceApp.Infrastructure.dll
+D:\C#\eCommerce\eCommerceAppSolution\eCommerceApp.Infrastructure\bin\Debug\net9.0\eCommerceApp.Infrastructure.pdb
+D:\C#\eCommerce\eCommerceAppSolution\eCommerceApp.Infrastructure\bin\Debug\net9.0\eCommerceApp.Application.dll
+D:\C#\eCommerce\eCommerceAppSolution\eCommerceApp.Infrastructure\bin\Debug\net9.0\eCommerceApp.Domain.dll
+D:\C#\eCommerce\eCommerceAppSolution\eCommerceApp.Infrastructure\bin\Debug\net9.0\eCommerceApp.Application.pdb
+D:\C#\eCommerce\eCommerceAppSolution\eCommerceApp.Infrastructure\bin\Debug\net9.0\eCommerceApp.Domain.pdb
+D:\C#\eCommerce\eCommerceAppSolution\eCommerceApp.Infrastructure\obj\Debug\net9.0\eCommerceApp.Infrastructure.csproj.AssemblyReference.cache
+D:\C#\eCommerce\eCommerceAppSolution\eCommerceApp.Infrastructure\obj\Debug\net9.0\eCommerceApp.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+D:\C#\eCommerce\eCommerceAppSolution\eCommerceApp.Infrastructure\obj\Debug\net9.0\eCommerceApp.Infrastructure.AssemblyInfoInputs.cache
+D:\C#\eCommerce\eCommerceAppSolution\eCommerceApp.Infrastructure\obj\Debug\net9.0\eCommerceApp.Infrastructure.AssemblyInfo.cs
+D:\C#\eCommerce\eCommerceAppSolution\eCommerceApp.Infrastructure\obj\Debug\net9.0\eCommerceApp.Infrastructure.csproj.CoreCompileInputs.cache
+D:\C#\eCommerce\eCommerceAppSolution\eCommerceApp.Infrastructure\obj\Debug\net9.0\eCommerc.83131B78.Up2Date
+D:\C#\eCommerce\eCommerceAppSolution\eCommerceApp.Infrastructure\obj\Debug\net9.0\eCommerceApp.Infrastructure.dll
+D:\C#\eCommerce\eCommerceAppSolution\eCommerceApp.Infrastructure\obj\Debug\net9.0\refint\eCommerceApp.Infrastructure.dll
+D:\C#\eCommerce\eCommerceAppSolution\eCommerceApp.Infrastructure\obj\Debug\net9.0\eCommerceApp.Infrastructure.pdb
+D:\C#\eCommerce\eCommerceAppSolution\eCommerceApp.Infrastructure\obj\Debug\net9.0\ref\eCommerceApp.Infrastructure.dll
+D:\C sharp\eCommerce\eCommerceAppSolution\eCommerceApp.Infrastructure\bin\Debug\net9.0\eCommerceApp.Infrastructure.deps.json
+D:\C sharp\eCommerce\eCommerceAppSolution\eCommerceApp.Infrastructure\bin\Debug\net9.0\eCommerceApp.Infrastructure.dll
+D:\C sharp\eCommerce\eCommerceAppSolution\eCommerceApp.Infrastructure\bin\Debug\net9.0\eCommerceApp.Infrastructure.pdb
+D:\C sharp\eCommerce\eCommerceAppSolution\eCommerceApp.Infrastructure\bin\Debug\net9.0\eCommerceApp.Application.dll
+D:\C sharp\eCommerce\eCommerceAppSolution\eCommerceApp.Infrastructure\bin\Debug\net9.0\eCommerceApp.Domain.dll
+D:\C sharp\eCommerce\eCommerceAppSolution\eCommerceApp.Infrastructure\bin\Debug\net9.0\eCommerceApp.Application.pdb
+D:\C sharp\eCommerce\eCommerceAppSolution\eCommerceApp.Infrastructure\bin\Debug\net9.0\eCommerceApp.Domain.pdb
+D:\C sharp\eCommerce\eCommerceAppSolution\eCommerceApp.Infrastructure\obj\Debug\net9.0\eCommerceApp.Infrastructure.csproj.AssemblyReference.cache
+D:\C sharp\eCommerce\eCommerceAppSolution\eCommerceApp.Infrastructure\obj\Debug\net9.0\eCommerceApp.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+D:\C sharp\eCommerce\eCommerceAppSolution\eCommerceApp.Infrastructure\obj\Debug\net9.0\eCommerceApp.Infrastructure.AssemblyInfoInputs.cache
+D:\C sharp\eCommerce\eCommerceAppSolution\eCommerceApp.Infrastructure\obj\Debug\net9.0\eCommerceApp.Infrastructure.AssemblyInfo.cs
+D:\C sharp\eCommerce\eCommerceAppSolution\eCommerceApp.Infrastructure\obj\Debug\net9.0\eCommerceApp.Infrastructure.csproj.CoreCompileInputs.cache
+D:\C sharp\eCommerce\eCommerceAppSolution\eCommerceApp.Infrastructure\obj\Debug\net9.0\eCommerc.83131B78.Up2Date
+D:\C sharp\eCommerce\eCommerceAppSolution\eCommerceApp.Infrastructure\obj\Debug\net9.0\eCommerceApp.Infrastructure.dll
+D:\C sharp\eCommerce\eCommerceAppSolution\eCommerceApp.Infrastructure\obj\Debug\net9.0\refint\eCommerceApp.Infrastructure.dll
+D:\C sharp\eCommerce\eCommerceAppSolution\eCommerceApp.Infrastructure\obj\Debug\net9.0\eCommerceApp.Infrastructure.pdb
+D:\C sharp\eCommerce\eCommerceAppSolution\eCommerceApp.Infrastructure\obj\Debug\net9.0\ref\eCommerceApp.Infrastructure.dll

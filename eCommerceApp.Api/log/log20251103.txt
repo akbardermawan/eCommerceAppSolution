@@ -1,0 +1,1094 @@
+2025-11-03 05:48:16.957 +07:00 [INF] Application is building
+2025-11-03 05:48:17.725 +07:00 [INF] Executed DbCommand (15ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+2025-11-03 05:48:18.023 +07:00 [INF] Executed DbCommand (6ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE IF NOT EXISTS "__EFMigrationsHistory" (
+    "MigrationId" character varying(150) NOT NULL,
+    "ProductVersion" character varying(32) NOT NULL,
+    CONSTRAINT "PK___EFMigrationsHistory" PRIMARY KEY ("MigrationId")
+);
+2025-11-03 05:48:18.028 +07:00 [INF] Acquiring an exclusive lock for migration application. See https://aka.ms/efcore-docs-migrations-lock for more information if this takes too long.
+2025-11-03 05:48:18.030 +07:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+LOCK TABLE "__EFMigrationsHistory" IN ACCESS EXCLUSIVE MODE
+2025-11-03 05:48:18.030 +07:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+2025-11-03 05:48:18.033 +07:00 [INF] No migrations were applied. The database is already up to date.
+2025-11-03 05:48:18.076 +07:00 [INF] User profile is available. Using 'C:\Users\User\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-11-03 05:48:18.155 +07:00 [INF] Application is running.....
+2025-11-03 05:48:18.267 +07:00 [INF] Now listening on: https://localhost:7291
+2025-11-03 05:48:18.269 +07:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-11-03 05:48:18.269 +07:00 [INF] Hosting environment: Development
+2025-11-03 05:48:18.269 +07:00 [INF] Content root path: D:\C sharp\eCommerce\eCommerceAppSolution\eCommerceApp.Api
+2025-11-03 05:48:18.552 +07:00 [INF] Request starting HTTP/2 GET https://localhost:7291/ - null null
+2025-11-03 05:48:18.585 +07:00 [INF] Executing endpoint 'HTTP: GET /'
+2025-11-03 05:48:18.587 +07:00 [INF] Executed endpoint 'HTTP: GET /'
+2025-11-03 05:48:18.588 +07:00 [INF] HTTP GET / responded 200 in 4.0677 ms
+2025-11-03 05:48:18.592 +07:00 [INF] Request finished HTTP/2 GET https://localhost:7291/ - 200 null text/plain; charset=utf-8 40.4753ms
+2025-11-03 05:48:18.642 +07:00 [INF] Request starting HTTP/2 GET https://localhost:7291/favicon.ico - null null
+2025-11-03 05:48:18.645 +07:00 [INF] HTTP GET /favicon.ico responded 404 in 0.1948 ms
+2025-11-03 05:48:18.645 +07:00 [INF] Request finished HTTP/2 GET https://localhost:7291/favicon.ico - 404 0 null 3.1251ms
+2025-11-03 05:48:18.646 +07:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7291/favicon.ico, Response status code: 404
+2025-11-03 05:50:19.314 +07:00 [INF] Request starting HTTP/2 OPTIONS https://localhost:7291/api/Authentication/login - null null
+2025-11-03 05:50:19.317 +07:00 [INF] CORS policy execution successful.
+2025-11-03 05:50:19.318 +07:00 [INF] Request finished HTTP/2 OPTIONS https://localhost:7291/api/Authentication/login - 204 null null 4.3111ms
+2025-11-03 05:50:19.320 +07:00 [INF] Request starting HTTP/2 POST https://localhost:7291/api/Authentication/login - application/json; charset=utf-8 52
+2025-11-03 05:50:19.321 +07:00 [INF] CORS policy execution successful.
+2025-11-03 05:50:19.322 +07:00 [INF] Executing endpoint 'AuthenticationController.LoginUser (eCommerceApp.Api)'
+2025-11-03 05:50:19.335 +07:00 [INF] Route matched with {action = "LoginUser", controller = "Authentication", page = "", area = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] LoginUser(eCommerceApp.Application.DTOs.Identity.LoginUser) on controller AuthenticationController (eCommerceApp.Api).
+2025-11-03 05:50:19.832 +07:00 [INF] Executed DbCommand (10ms) [Parameters=[@__normalizedEmail_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."AccessFailedCount", a."ConcurrencyStamp", a."Email", a."EmailConfirmed", a."Fullname", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+FROM "AspNetUsers" AS a
+WHERE a."NormalizedEmail" = @__normalizedEmail_0
+LIMIT 2
+2025-11-03 05:50:19.964 +07:00 [INF] Executed DbCommand (1ms) [Parameters=[@__normalizedEmail_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."AccessFailedCount", a."ConcurrencyStamp", a."Email", a."EmailConfirmed", a."Fullname", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+FROM "AspNetUsers" AS a
+WHERE a."NormalizedEmail" = @__normalizedEmail_0
+LIMIT 2
+2025-11-03 05:50:20.010 +07:00 [INF] Executed DbCommand (2ms) [Parameters=[@__userId_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a0."Name"
+FROM "AspNetUserRoles" AS a
+INNER JOIN "AspNetRoles" AS a0 ON a."RoleId" = a0."Id"
+WHERE a."UserId" = @__userId_0
+2025-11-03 05:50:20.012 +07:00 [INF] Executed DbCommand (0ms) [Parameters=[@__normalizedEmail_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."AccessFailedCount", a."ConcurrencyStamp", a."Email", a."EmailConfirmed", a."Fullname", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+FROM "AspNetUsers" AS a
+WHERE a."NormalizedEmail" = @__normalizedEmail_0
+LIMIT 2
+2025-11-03 05:50:20.013 +07:00 [INF] Executed DbCommand (0ms) [Parameters=[@__normalizedEmail_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."AccessFailedCount", a."ConcurrencyStamp", a."Email", a."EmailConfirmed", a."Fullname", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+FROM "AspNetUsers" AS a
+WHERE a."NormalizedEmail" = @__normalizedEmail_0
+LIMIT 2
+2025-11-03 05:50:20.014 +07:00 [INF] Executed DbCommand (0ms) [Parameters=[@__normalizedEmail_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."AccessFailedCount", a."ConcurrencyStamp", a."Email", a."EmailConfirmed", a."Fullname", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+FROM "AspNetUsers" AS a
+WHERE a."NormalizedEmail" = @__normalizedEmail_0
+LIMIT 2
+2025-11-03 05:50:20.015 +07:00 [INF] Executed DbCommand (0ms) [Parameters=[@__userId_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a0."Name"
+FROM "AspNetUserRoles" AS a
+INNER JOIN "AspNetRoles" AS a0 ON a."RoleId" = a0."Id"
+WHERE a."UserId" = @__userId_0
+2025-11-03 05:50:20.150 +07:00 [INF] Executed DbCommand (10ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?' (DbType = DateTime), @p2='?' (DbType = Boolean), @p3='?', @p4='?'], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "RefreshToken" ("Id", "ExpiryDate", "IsRevoked", "Token", "UserId")
+VALUES (@p0, @p1, @p2, @p3, @p4);
+2025-11-03 05:50:20.160 +07:00 [INF] Executing OkObjectResult, writing value of type 'eCommerceApp.Application.DTOs.LoginResponse'.
+2025-11-03 05:50:20.172 +07:00 [INF] Executed action AuthenticationController.LoginUser (eCommerceApp.Api) in 834.7961ms
+2025-11-03 05:50:20.172 +07:00 [INF] Executed endpoint 'AuthenticationController.LoginUser (eCommerceApp.Api)'
+2025-11-03 05:50:20.173 +07:00 [INF] HTTP POST /api/Authentication/login responded 200 in 851.1550 ms
+2025-11-03 05:50:20.176 +07:00 [INF] Request finished HTTP/2 POST https://localhost:7291/api/Authentication/login - 200 null application/json; charset=utf-8 855.4904ms
+2025-11-03 06:39:07.829 +07:00 [INF] Request starting HTTP/2 OPTIONS https://localhost:7291/api/Authentication/login - null null
+2025-11-03 06:39:07.830 +07:00 [INF] CORS policy execution successful.
+2025-11-03 06:39:07.831 +07:00 [INF] Request finished HTTP/2 OPTIONS https://localhost:7291/api/Authentication/login - 204 null null 1.8784ms
+2025-11-03 06:39:07.832 +07:00 [INF] Request starting HTTP/2 POST https://localhost:7291/api/Authentication/login - application/json; charset=utf-8 52
+2025-11-03 06:39:07.833 +07:00 [INF] CORS policy execution successful.
+2025-11-03 06:39:07.833 +07:00 [INF] Executing endpoint 'AuthenticationController.LoginUser (eCommerceApp.Api)'
+2025-11-03 06:39:07.834 +07:00 [INF] Route matched with {action = "LoginUser", controller = "Authentication", page = "", area = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] LoginUser(eCommerceApp.Application.DTOs.Identity.LoginUser) on controller AuthenticationController (eCommerceApp.Api).
+2025-11-03 06:39:07.916 +07:00 [INF] Executed DbCommand (3ms) [Parameters=[@__normalizedEmail_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."AccessFailedCount", a."ConcurrencyStamp", a."Email", a."EmailConfirmed", a."Fullname", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+FROM "AspNetUsers" AS a
+WHERE a."NormalizedEmail" = @__normalizedEmail_0
+LIMIT 2
+2025-11-03 06:39:07.967 +07:00 [INF] Executed DbCommand (1ms) [Parameters=[@__normalizedEmail_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."AccessFailedCount", a."ConcurrencyStamp", a."Email", a."EmailConfirmed", a."Fullname", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+FROM "AspNetUsers" AS a
+WHERE a."NormalizedEmail" = @__normalizedEmail_0
+LIMIT 2
+2025-11-03 06:39:07.969 +07:00 [INF] Executed DbCommand (1ms) [Parameters=[@__userId_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a0."Name"
+FROM "AspNetUserRoles" AS a
+INNER JOIN "AspNetRoles" AS a0 ON a."RoleId" = a0."Id"
+WHERE a."UserId" = @__userId_0
+2025-11-03 06:39:07.970 +07:00 [INF] Executed DbCommand (0ms) [Parameters=[@__normalizedEmail_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."AccessFailedCount", a."ConcurrencyStamp", a."Email", a."EmailConfirmed", a."Fullname", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+FROM "AspNetUsers" AS a
+WHERE a."NormalizedEmail" = @__normalizedEmail_0
+LIMIT 2
+2025-11-03 06:39:07.971 +07:00 [INF] Executed DbCommand (0ms) [Parameters=[@__normalizedEmail_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."AccessFailedCount", a."ConcurrencyStamp", a."Email", a."EmailConfirmed", a."Fullname", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+FROM "AspNetUsers" AS a
+WHERE a."NormalizedEmail" = @__normalizedEmail_0
+LIMIT 2
+2025-11-03 06:39:07.971 +07:00 [INF] Executed DbCommand (0ms) [Parameters=[@__normalizedEmail_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."AccessFailedCount", a."ConcurrencyStamp", a."Email", a."EmailConfirmed", a."Fullname", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+FROM "AspNetUsers" AS a
+WHERE a."NormalizedEmail" = @__normalizedEmail_0
+LIMIT 2
+2025-11-03 06:39:07.972 +07:00 [INF] Executed DbCommand (0ms) [Parameters=[@__userId_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a0."Name"
+FROM "AspNetUserRoles" AS a
+INNER JOIN "AspNetRoles" AS a0 ON a."RoleId" = a0."Id"
+WHERE a."UserId" = @__userId_0
+2025-11-03 06:39:07.977 +07:00 [INF] Executed DbCommand (2ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?' (DbType = DateTime), @p2='?' (DbType = Boolean), @p3='?', @p4='?'], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "RefreshToken" ("Id", "ExpiryDate", "IsRevoked", "Token", "UserId")
+VALUES (@p0, @p1, @p2, @p3, @p4);
+2025-11-03 06:39:07.978 +07:00 [INF] Executing OkObjectResult, writing value of type 'eCommerceApp.Application.DTOs.LoginResponse'.
+2025-11-03 06:39:07.978 +07:00 [INF] Executed action AuthenticationController.LoginUser (eCommerceApp.Api) in 143.9804ms
+2025-11-03 06:39:07.978 +07:00 [INF] Executed endpoint 'AuthenticationController.LoginUser (eCommerceApp.Api)'
+2025-11-03 06:39:07.978 +07:00 [INF] HTTP POST /api/Authentication/login responded 200 in 145.1615 ms
+2025-11-03 06:39:07.978 +07:00 [INF] Request finished HTTP/2 POST https://localhost:7291/api/Authentication/login - 200 null application/json; charset=utf-8 145.9991ms
+2025-11-03 06:40:14.272 +07:00 [INF] Request starting HTTP/2 OPTIONS https://localhost:7291/api/Authentication/login - null null
+2025-11-03 06:40:14.272 +07:00 [INF] CORS policy execution successful.
+2025-11-03 06:40:14.272 +07:00 [INF] Request finished HTTP/2 OPTIONS https://localhost:7291/api/Authentication/login - 204 null null 0.3359ms
+2025-11-03 06:40:14.274 +07:00 [INF] Request starting HTTP/2 POST https://localhost:7291/api/Authentication/login - application/json; charset=utf-8 52
+2025-11-03 06:40:14.274 +07:00 [INF] CORS policy execution successful.
+2025-11-03 06:40:14.274 +07:00 [INF] Executing endpoint 'AuthenticationController.LoginUser (eCommerceApp.Api)'
+2025-11-03 06:40:14.274 +07:00 [INF] Route matched with {action = "LoginUser", controller = "Authentication", page = "", area = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] LoginUser(eCommerceApp.Application.DTOs.Identity.LoginUser) on controller AuthenticationController (eCommerceApp.Api).
+2025-11-03 06:40:14.286 +07:00 [INF] Executed DbCommand (1ms) [Parameters=[@__normalizedEmail_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."AccessFailedCount", a."ConcurrencyStamp", a."Email", a."EmailConfirmed", a."Fullname", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+FROM "AspNetUsers" AS a
+WHERE a."NormalizedEmail" = @__normalizedEmail_0
+LIMIT 2
+2025-11-03 06:40:14.336 +07:00 [INF] Executed DbCommand (0ms) [Parameters=[@__normalizedEmail_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."AccessFailedCount", a."ConcurrencyStamp", a."Email", a."EmailConfirmed", a."Fullname", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+FROM "AspNetUsers" AS a
+WHERE a."NormalizedEmail" = @__normalizedEmail_0
+LIMIT 2
+2025-11-03 06:40:14.337 +07:00 [INF] Executed DbCommand (0ms) [Parameters=[@__userId_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a0."Name"
+FROM "AspNetUserRoles" AS a
+INNER JOIN "AspNetRoles" AS a0 ON a."RoleId" = a0."Id"
+WHERE a."UserId" = @__userId_0
+2025-11-03 06:40:14.337 +07:00 [INF] Executed DbCommand (0ms) [Parameters=[@__normalizedEmail_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."AccessFailedCount", a."ConcurrencyStamp", a."Email", a."EmailConfirmed", a."Fullname", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+FROM "AspNetUsers" AS a
+WHERE a."NormalizedEmail" = @__normalizedEmail_0
+LIMIT 2
+2025-11-03 06:40:14.338 +07:00 [INF] Executed DbCommand (0ms) [Parameters=[@__normalizedEmail_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."AccessFailedCount", a."ConcurrencyStamp", a."Email", a."EmailConfirmed", a."Fullname", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+FROM "AspNetUsers" AS a
+WHERE a."NormalizedEmail" = @__normalizedEmail_0
+LIMIT 2
+2025-11-03 06:40:14.338 +07:00 [INF] Executed DbCommand (0ms) [Parameters=[@__normalizedEmail_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."AccessFailedCount", a."ConcurrencyStamp", a."Email", a."EmailConfirmed", a."Fullname", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+FROM "AspNetUsers" AS a
+WHERE a."NormalizedEmail" = @__normalizedEmail_0
+LIMIT 2
+2025-11-03 06:40:14.339 +07:00 [INF] Executed DbCommand (0ms) [Parameters=[@__userId_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a0."Name"
+FROM "AspNetUserRoles" AS a
+INNER JOIN "AspNetRoles" AS a0 ON a."RoleId" = a0."Id"
+WHERE a."UserId" = @__userId_0
+2025-11-03 06:40:14.340 +07:00 [INF] Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?' (DbType = DateTime), @p2='?' (DbType = Boolean), @p3='?', @p4='?'], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "RefreshToken" ("Id", "ExpiryDate", "IsRevoked", "Token", "UserId")
+VALUES (@p0, @p1, @p2, @p3, @p4);
+2025-11-03 06:40:14.340 +07:00 [INF] Executing OkObjectResult, writing value of type 'eCommerceApp.Application.DTOs.LoginResponse'.
+2025-11-03 06:40:14.340 +07:00 [INF] Executed action AuthenticationController.LoginUser (eCommerceApp.Api) in 66.3652ms
+2025-11-03 06:40:14.340 +07:00 [INF] Executed endpoint 'AuthenticationController.LoginUser (eCommerceApp.Api)'
+2025-11-03 06:40:14.340 +07:00 [INF] HTTP POST /api/Authentication/login responded 200 in 66.5759 ms
+2025-11-03 06:40:14.340 +07:00 [INF] Request finished HTTP/2 POST https://localhost:7291/api/Authentication/login - 200 null application/json; charset=utf-8 66.849ms
+2025-11-03 06:53:31.725 +07:00 [INF] Request starting HTTP/2 OPTIONS https://localhost:7291/api/Authentication/login - null null
+2025-11-03 06:53:31.725 +07:00 [INF] CORS policy execution successful.
+2025-11-03 06:53:31.725 +07:00 [INF] Request finished HTTP/2 OPTIONS https://localhost:7291/api/Authentication/login - 204 null null 0.4113ms
+2025-11-03 06:53:31.726 +07:00 [INF] Request starting HTTP/2 POST https://localhost:7291/api/Authentication/login - application/json; charset=utf-8 52
+2025-11-03 06:53:31.727 +07:00 [INF] CORS policy execution successful.
+2025-11-03 06:53:31.727 +07:00 [INF] Executing endpoint 'AuthenticationController.LoginUser (eCommerceApp.Api)'
+2025-11-03 06:53:31.727 +07:00 [INF] Route matched with {action = "LoginUser", controller = "Authentication", page = "", area = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] LoginUser(eCommerceApp.Application.DTOs.Identity.LoginUser) on controller AuthenticationController (eCommerceApp.Api).
+2025-11-03 06:53:31.756 +07:00 [INF] Executed DbCommand (2ms) [Parameters=[@__normalizedEmail_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."AccessFailedCount", a."ConcurrencyStamp", a."Email", a."EmailConfirmed", a."Fullname", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+FROM "AspNetUsers" AS a
+WHERE a."NormalizedEmail" = @__normalizedEmail_0
+LIMIT 2
+2025-11-03 06:53:31.808 +07:00 [INF] Executed DbCommand (0ms) [Parameters=[@__normalizedEmail_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."AccessFailedCount", a."ConcurrencyStamp", a."Email", a."EmailConfirmed", a."Fullname", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+FROM "AspNetUsers" AS a
+WHERE a."NormalizedEmail" = @__normalizedEmail_0
+LIMIT 2
+2025-11-03 06:53:31.810 +07:00 [INF] Executed DbCommand (1ms) [Parameters=[@__userId_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a0."Name"
+FROM "AspNetUserRoles" AS a
+INNER JOIN "AspNetRoles" AS a0 ON a."RoleId" = a0."Id"
+WHERE a."UserId" = @__userId_0
+2025-11-03 06:53:31.811 +07:00 [INF] Executed DbCommand (0ms) [Parameters=[@__normalizedEmail_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."AccessFailedCount", a."ConcurrencyStamp", a."Email", a."EmailConfirmed", a."Fullname", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+FROM "AspNetUsers" AS a
+WHERE a."NormalizedEmail" = @__normalizedEmail_0
+LIMIT 2
+2025-11-03 06:53:31.811 +07:00 [INF] Executed DbCommand (0ms) [Parameters=[@__normalizedEmail_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."AccessFailedCount", a."ConcurrencyStamp", a."Email", a."EmailConfirmed", a."Fullname", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+FROM "AspNetUsers" AS a
+WHERE a."NormalizedEmail" = @__normalizedEmail_0
+LIMIT 2
+2025-11-03 06:53:31.812 +07:00 [INF] Executed DbCommand (0ms) [Parameters=[@__normalizedEmail_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."AccessFailedCount", a."ConcurrencyStamp", a."Email", a."EmailConfirmed", a."Fullname", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+FROM "AspNetUsers" AS a
+WHERE a."NormalizedEmail" = @__normalizedEmail_0
+LIMIT 2
+2025-11-03 06:53:31.812 +07:00 [INF] Executed DbCommand (0ms) [Parameters=[@__userId_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a0."Name"
+FROM "AspNetUserRoles" AS a
+INNER JOIN "AspNetRoles" AS a0 ON a."RoleId" = a0."Id"
+WHERE a."UserId" = @__userId_0
+2025-11-03 06:53:31.815 +07:00 [INF] Executed DbCommand (2ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?' (DbType = DateTime), @p2='?' (DbType = Boolean), @p3='?', @p4='?'], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "RefreshToken" ("Id", "ExpiryDate", "IsRevoked", "Token", "UserId")
+VALUES (@p0, @p1, @p2, @p3, @p4);
+2025-11-03 06:53:31.815 +07:00 [INF] Executing OkObjectResult, writing value of type 'eCommerceApp.Application.DTOs.LoginResponse'.
+2025-11-03 06:53:31.815 +07:00 [INF] Executed action AuthenticationController.LoginUser (eCommerceApp.Api) in 88.5318ms
+2025-11-03 06:53:31.815 +07:00 [INF] Executed endpoint 'AuthenticationController.LoginUser (eCommerceApp.Api)'
+2025-11-03 06:53:31.815 +07:00 [INF] HTTP POST /api/Authentication/login responded 200 in 88.7891 ms
+2025-11-03 06:53:31.816 +07:00 [INF] Request finished HTTP/2 POST https://localhost:7291/api/Authentication/login - 200 null application/json; charset=utf-8 89.0985ms
+2025-11-03 06:54:27.929 +07:00 [INF] Request starting HTTP/2 OPTIONS https://localhost:7291/api/Authentication/login - null null
+2025-11-03 06:54:27.954 +07:00 [INF] CORS policy execution successful.
+2025-11-03 06:54:27.954 +07:00 [INF] Request finished HTTP/2 OPTIONS https://localhost:7291/api/Authentication/login - 204 null null 25.6062ms
+2025-11-03 06:54:27.956 +07:00 [INF] Request starting HTTP/2 POST https://localhost:7291/api/Authentication/login - application/json; charset=utf-8 52
+2025-11-03 06:54:27.956 +07:00 [INF] CORS policy execution successful.
+2025-11-03 06:54:27.956 +07:00 [INF] Executing endpoint 'AuthenticationController.LoginUser (eCommerceApp.Api)'
+2025-11-03 06:54:27.956 +07:00 [INF] Route matched with {action = "LoginUser", controller = "Authentication", page = "", area = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] LoginUser(eCommerceApp.Application.DTOs.Identity.LoginUser) on controller AuthenticationController (eCommerceApp.Api).
+2025-11-03 06:54:27.958 +07:00 [INF] Executed DbCommand (0ms) [Parameters=[@__normalizedEmail_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."AccessFailedCount", a."ConcurrencyStamp", a."Email", a."EmailConfirmed", a."Fullname", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+FROM "AspNetUsers" AS a
+WHERE a."NormalizedEmail" = @__normalizedEmail_0
+LIMIT 2
+2025-11-03 06:54:28.007 +07:00 [INF] Executed DbCommand (0ms) [Parameters=[@__normalizedEmail_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."AccessFailedCount", a."ConcurrencyStamp", a."Email", a."EmailConfirmed", a."Fullname", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+FROM "AspNetUsers" AS a
+WHERE a."NormalizedEmail" = @__normalizedEmail_0
+LIMIT 2
+2025-11-03 06:54:28.007 +07:00 [INF] Executed DbCommand (0ms) [Parameters=[@__userId_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a0."Name"
+FROM "AspNetUserRoles" AS a
+INNER JOIN "AspNetRoles" AS a0 ON a."RoleId" = a0."Id"
+WHERE a."UserId" = @__userId_0
+2025-11-03 06:54:28.008 +07:00 [INF] Executed DbCommand (0ms) [Parameters=[@__normalizedEmail_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."AccessFailedCount", a."ConcurrencyStamp", a."Email", a."EmailConfirmed", a."Fullname", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+FROM "AspNetUsers" AS a
+WHERE a."NormalizedEmail" = @__normalizedEmail_0
+LIMIT 2
+2025-11-03 06:54:28.008 +07:00 [INF] Executed DbCommand (0ms) [Parameters=[@__normalizedEmail_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."AccessFailedCount", a."ConcurrencyStamp", a."Email", a."EmailConfirmed", a."Fullname", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+FROM "AspNetUsers" AS a
+WHERE a."NormalizedEmail" = @__normalizedEmail_0
+LIMIT 2
+2025-11-03 06:54:28.009 +07:00 [INF] Executed DbCommand (0ms) [Parameters=[@__normalizedEmail_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."AccessFailedCount", a."ConcurrencyStamp", a."Email", a."EmailConfirmed", a."Fullname", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+FROM "AspNetUsers" AS a
+WHERE a."NormalizedEmail" = @__normalizedEmail_0
+LIMIT 2
+2025-11-03 06:54:28.009 +07:00 [INF] Executed DbCommand (0ms) [Parameters=[@__userId_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a0."Name"
+FROM "AspNetUserRoles" AS a
+INNER JOIN "AspNetRoles" AS a0 ON a."RoleId" = a0."Id"
+WHERE a."UserId" = @__userId_0
+2025-11-03 06:54:28.010 +07:00 [INF] Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?' (DbType = DateTime), @p2='?' (DbType = Boolean), @p3='?', @p4='?'], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "RefreshToken" ("Id", "ExpiryDate", "IsRevoked", "Token", "UserId")
+VALUES (@p0, @p1, @p2, @p3, @p4);
+2025-11-03 06:54:28.010 +07:00 [INF] Executing OkObjectResult, writing value of type 'eCommerceApp.Application.DTOs.LoginResponse'.
+2025-11-03 06:54:28.011 +07:00 [INF] Executed action AuthenticationController.LoginUser (eCommerceApp.Api) in 54.6224ms
+2025-11-03 06:54:28.011 +07:00 [INF] Executed endpoint 'AuthenticationController.LoginUser (eCommerceApp.Api)'
+2025-11-03 06:54:28.011 +07:00 [INF] HTTP POST /api/Authentication/login responded 200 in 54.7905 ms
+2025-11-03 06:54:28.011 +07:00 [INF] Request finished HTTP/2 POST https://localhost:7291/api/Authentication/login - 200 null application/json; charset=utf-8 54.9988ms
+2025-11-03 06:56:56.889 +07:00 [INF] Request starting HTTP/1.1 POST https://localhost:7291/api/Authentication/login - application/json 64
+2025-11-03 06:56:56.890 +07:00 [INF] Executing endpoint 'AuthenticationController.LoginUser (eCommerceApp.Api)'
+2025-11-03 06:56:56.890 +07:00 [INF] Route matched with {action = "LoginUser", controller = "Authentication", page = "", area = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] LoginUser(eCommerceApp.Application.DTOs.Identity.LoginUser) on controller AuthenticationController (eCommerceApp.Api).
+2025-11-03 06:56:56.892 +07:00 [INF] Executed DbCommand (0ms) [Parameters=[@__normalizedEmail_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."AccessFailedCount", a."ConcurrencyStamp", a."Email", a."EmailConfirmed", a."Fullname", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+FROM "AspNetUsers" AS a
+WHERE a."NormalizedEmail" = @__normalizedEmail_0
+LIMIT 2
+2025-11-03 06:56:56.941 +07:00 [INF] Executed DbCommand (0ms) [Parameters=[@__normalizedEmail_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."AccessFailedCount", a."ConcurrencyStamp", a."Email", a."EmailConfirmed", a."Fullname", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+FROM "AspNetUsers" AS a
+WHERE a."NormalizedEmail" = @__normalizedEmail_0
+LIMIT 2
+2025-11-03 06:56:56.942 +07:00 [INF] Executed DbCommand (0ms) [Parameters=[@__userId_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a0."Name"
+FROM "AspNetUserRoles" AS a
+INNER JOIN "AspNetRoles" AS a0 ON a."RoleId" = a0."Id"
+WHERE a."UserId" = @__userId_0
+2025-11-03 06:56:56.942 +07:00 [INF] Executed DbCommand (0ms) [Parameters=[@__normalizedEmail_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."AccessFailedCount", a."ConcurrencyStamp", a."Email", a."EmailConfirmed", a."Fullname", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+FROM "AspNetUsers" AS a
+WHERE a."NormalizedEmail" = @__normalizedEmail_0
+LIMIT 2
+2025-11-03 06:56:56.942 +07:00 [INF] Executed DbCommand (0ms) [Parameters=[@__normalizedEmail_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."AccessFailedCount", a."ConcurrencyStamp", a."Email", a."EmailConfirmed", a."Fullname", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+FROM "AspNetUsers" AS a
+WHERE a."NormalizedEmail" = @__normalizedEmail_0
+LIMIT 2
+2025-11-03 06:56:56.943 +07:00 [INF] Executed DbCommand (0ms) [Parameters=[@__normalizedEmail_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."AccessFailedCount", a."ConcurrencyStamp", a."Email", a."EmailConfirmed", a."Fullname", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+FROM "AspNetUsers" AS a
+WHERE a."NormalizedEmail" = @__normalizedEmail_0
+LIMIT 2
+2025-11-03 06:56:56.943 +07:00 [INF] Executed DbCommand (0ms) [Parameters=[@__userId_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a0."Name"
+FROM "AspNetUserRoles" AS a
+INNER JOIN "AspNetRoles" AS a0 ON a."RoleId" = a0."Id"
+WHERE a."UserId" = @__userId_0
+2025-11-03 06:56:56.944 +07:00 [INF] Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?' (DbType = DateTime), @p2='?' (DbType = Boolean), @p3='?', @p4='?'], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "RefreshToken" ("Id", "ExpiryDate", "IsRevoked", "Token", "UserId")
+VALUES (@p0, @p1, @p2, @p3, @p4);
+2025-11-03 06:56:56.945 +07:00 [INF] Executing OkObjectResult, writing value of type 'eCommerceApp.Application.DTOs.LoginResponse'.
+2025-11-03 06:56:56.946 +07:00 [INF] Executed action AuthenticationController.LoginUser (eCommerceApp.Api) in 55.7167ms
+2025-11-03 06:56:56.946 +07:00 [INF] Executed endpoint 'AuthenticationController.LoginUser (eCommerceApp.Api)'
+2025-11-03 06:56:56.946 +07:00 [INF] HTTP POST /api/Authentication/login responded 200 in 55.9262 ms
+2025-11-03 06:56:56.946 +07:00 [INF] Request finished HTTP/1.1 POST https://localhost:7291/api/Authentication/login - 200 null application/json; charset=utf-8 56.3824ms
+2025-11-03 06:59:31.695 +07:00 [INF] Request starting HTTP/2 OPTIONS https://localhost:7291/api/Authentication/login - null null
+2025-11-03 06:59:31.695 +07:00 [INF] CORS policy execution successful.
+2025-11-03 06:59:31.695 +07:00 [INF] Request finished HTTP/2 OPTIONS https://localhost:7291/api/Authentication/login - 204 null null 0.2747ms
+2025-11-03 06:59:31.696 +07:00 [INF] Request starting HTTP/2 POST https://localhost:7291/api/Authentication/login - application/json; charset=utf-8 52
+2025-11-03 06:59:31.696 +07:00 [INF] CORS policy execution successful.
+2025-11-03 06:59:31.697 +07:00 [INF] Executing endpoint 'AuthenticationController.LoginUser (eCommerceApp.Api)'
+2025-11-03 06:59:31.697 +07:00 [INF] Route matched with {action = "LoginUser", controller = "Authentication", page = "", area = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] LoginUser(eCommerceApp.Application.DTOs.Identity.LoginUser) on controller AuthenticationController (eCommerceApp.Api).
+2025-11-03 06:59:31.724 +07:00 [INF] Executed DbCommand (1ms) [Parameters=[@__normalizedEmail_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."AccessFailedCount", a."ConcurrencyStamp", a."Email", a."EmailConfirmed", a."Fullname", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+FROM "AspNetUsers" AS a
+WHERE a."NormalizedEmail" = @__normalizedEmail_0
+LIMIT 2
+2025-11-03 06:59:31.773 +07:00 [INF] Executed DbCommand (0ms) [Parameters=[@__normalizedEmail_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."AccessFailedCount", a."ConcurrencyStamp", a."Email", a."EmailConfirmed", a."Fullname", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+FROM "AspNetUsers" AS a
+WHERE a."NormalizedEmail" = @__normalizedEmail_0
+LIMIT 2
+2025-11-03 06:59:31.774 +07:00 [INF] Executed DbCommand (1ms) [Parameters=[@__userId_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a0."Name"
+FROM "AspNetUserRoles" AS a
+INNER JOIN "AspNetRoles" AS a0 ON a."RoleId" = a0."Id"
+WHERE a."UserId" = @__userId_0
+2025-11-03 06:59:31.774 +07:00 [INF] Executed DbCommand (0ms) [Parameters=[@__normalizedEmail_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."AccessFailedCount", a."ConcurrencyStamp", a."Email", a."EmailConfirmed", a."Fullname", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+FROM "AspNetUsers" AS a
+WHERE a."NormalizedEmail" = @__normalizedEmail_0
+LIMIT 2
+2025-11-03 06:59:31.775 +07:00 [INF] Executed DbCommand (0ms) [Parameters=[@__normalizedEmail_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."AccessFailedCount", a."ConcurrencyStamp", a."Email", a."EmailConfirmed", a."Fullname", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+FROM "AspNetUsers" AS a
+WHERE a."NormalizedEmail" = @__normalizedEmail_0
+LIMIT 2
+2025-11-03 06:59:31.775 +07:00 [INF] Executed DbCommand (0ms) [Parameters=[@__normalizedEmail_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."AccessFailedCount", a."ConcurrencyStamp", a."Email", a."EmailConfirmed", a."Fullname", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+FROM "AspNetUsers" AS a
+WHERE a."NormalizedEmail" = @__normalizedEmail_0
+LIMIT 2
+2025-11-03 06:59:31.776 +07:00 [INF] Executed DbCommand (0ms) [Parameters=[@__userId_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a0."Name"
+FROM "AspNetUserRoles" AS a
+INNER JOIN "AspNetRoles" AS a0 ON a."RoleId" = a0."Id"
+WHERE a."UserId" = @__userId_0
+2025-11-03 06:59:31.778 +07:00 [INF] Executed DbCommand (2ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?' (DbType = DateTime), @p2='?' (DbType = Boolean), @p3='?', @p4='?'], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "RefreshToken" ("Id", "ExpiryDate", "IsRevoked", "Token", "UserId")
+VALUES (@p0, @p1, @p2, @p3, @p4);
+2025-11-03 06:59:31.778 +07:00 [INF] Executing OkObjectResult, writing value of type 'eCommerceApp.Application.DTOs.LoginResponse'.
+2025-11-03 06:59:31.778 +07:00 [INF] Executed action AuthenticationController.LoginUser (eCommerceApp.Api) in 81.4137ms
+2025-11-03 06:59:31.778 +07:00 [INF] Executed endpoint 'AuthenticationController.LoginUser (eCommerceApp.Api)'
+2025-11-03 06:59:31.778 +07:00 [INF] HTTP POST /api/Authentication/login responded 200 in 81.5790 ms
+2025-11-03 06:59:31.778 +07:00 [INF] Request finished HTTP/2 POST https://localhost:7291/api/Authentication/login - 200 null application/json; charset=utf-8 81.7763ms
+2025-11-03 06:59:44.047 +07:00 [INF] Request starting HTTP/2 OPTIONS https://localhost:7291/api/Authentication/login - null null
+2025-11-03 06:59:44.047 +07:00 [INF] CORS policy execution successful.
+2025-11-03 06:59:44.047 +07:00 [INF] Request finished HTTP/2 OPTIONS https://localhost:7291/api/Authentication/login - 204 null null 0.3747ms
+2025-11-03 06:59:44.048 +07:00 [INF] Request starting HTTP/2 POST https://localhost:7291/api/Authentication/login - application/json; charset=utf-8 52
+2025-11-03 06:59:44.048 +07:00 [INF] CORS policy execution successful.
+2025-11-03 06:59:44.048 +07:00 [INF] Executing endpoint 'AuthenticationController.LoginUser (eCommerceApp.Api)'
+2025-11-03 06:59:44.049 +07:00 [INF] Route matched with {action = "LoginUser", controller = "Authentication", page = "", area = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] LoginUser(eCommerceApp.Application.DTOs.Identity.LoginUser) on controller AuthenticationController (eCommerceApp.Api).
+2025-11-03 06:59:44.050 +07:00 [INF] Executed DbCommand (0ms) [Parameters=[@__normalizedEmail_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."AccessFailedCount", a."ConcurrencyStamp", a."Email", a."EmailConfirmed", a."Fullname", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+FROM "AspNetUsers" AS a
+WHERE a."NormalizedEmail" = @__normalizedEmail_0
+LIMIT 2
+2025-11-03 06:59:44.099 +07:00 [INF] Executed DbCommand (0ms) [Parameters=[@__normalizedEmail_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."AccessFailedCount", a."ConcurrencyStamp", a."Email", a."EmailConfirmed", a."Fullname", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+FROM "AspNetUsers" AS a
+WHERE a."NormalizedEmail" = @__normalizedEmail_0
+LIMIT 2
+2025-11-03 06:59:44.100 +07:00 [INF] Executed DbCommand (0ms) [Parameters=[@__userId_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a0."Name"
+FROM "AspNetUserRoles" AS a
+INNER JOIN "AspNetRoles" AS a0 ON a."RoleId" = a0."Id"
+WHERE a."UserId" = @__userId_0
+2025-11-03 06:59:44.100 +07:00 [INF] Executed DbCommand (0ms) [Parameters=[@__normalizedEmail_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."AccessFailedCount", a."ConcurrencyStamp", a."Email", a."EmailConfirmed", a."Fullname", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+FROM "AspNetUsers" AS a
+WHERE a."NormalizedEmail" = @__normalizedEmail_0
+LIMIT 2
+2025-11-03 06:59:44.100 +07:00 [INF] Executed DbCommand (0ms) [Parameters=[@__normalizedEmail_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."AccessFailedCount", a."ConcurrencyStamp", a."Email", a."EmailConfirmed", a."Fullname", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+FROM "AspNetUsers" AS a
+WHERE a."NormalizedEmail" = @__normalizedEmail_0
+LIMIT 2
+2025-11-03 06:59:44.101 +07:00 [INF] Executed DbCommand (0ms) [Parameters=[@__normalizedEmail_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."AccessFailedCount", a."ConcurrencyStamp", a."Email", a."EmailConfirmed", a."Fullname", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+FROM "AspNetUsers" AS a
+WHERE a."NormalizedEmail" = @__normalizedEmail_0
+LIMIT 2
+2025-11-03 06:59:44.101 +07:00 [INF] Executed DbCommand (0ms) [Parameters=[@__userId_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a0."Name"
+FROM "AspNetUserRoles" AS a
+INNER JOIN "AspNetRoles" AS a0 ON a."RoleId" = a0."Id"
+WHERE a."UserId" = @__userId_0
+2025-11-03 06:59:44.102 +07:00 [INF] Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?' (DbType = DateTime), @p2='?' (DbType = Boolean), @p3='?', @p4='?'], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "RefreshToken" ("Id", "ExpiryDate", "IsRevoked", "Token", "UserId")
+VALUES (@p0, @p1, @p2, @p3, @p4);
+2025-11-03 06:59:44.102 +07:00 [INF] Executing OkObjectResult, writing value of type 'eCommerceApp.Application.DTOs.LoginResponse'.
+2025-11-03 06:59:44.102 +07:00 [INF] Executed action AuthenticationController.LoginUser (eCommerceApp.Api) in 53.8727ms
+2025-11-03 06:59:44.102 +07:00 [INF] Executed endpoint 'AuthenticationController.LoginUser (eCommerceApp.Api)'
+2025-11-03 06:59:44.102 +07:00 [INF] HTTP POST /api/Authentication/login responded 200 in 54.0604 ms
+2025-11-03 06:59:44.103 +07:00 [INF] Request finished HTTP/2 POST https://localhost:7291/api/Authentication/login - 200 null application/json; charset=utf-8 54.3829ms
+2025-11-03 08:13:49.597 +07:00 [INF] Request starting HTTP/2 OPTIONS https://localhost:7291/api/Authentication/login - null null
+2025-11-03 08:13:49.598 +07:00 [INF] CORS policy execution successful.
+2025-11-03 08:13:49.599 +07:00 [INF] Request finished HTTP/2 OPTIONS https://localhost:7291/api/Authentication/login - 204 null null 1.2357ms
+2025-11-03 08:13:49.600 +07:00 [INF] Request starting HTTP/2 POST https://localhost:7291/api/Authentication/login - application/json; charset=utf-8 52
+2025-11-03 08:13:49.600 +07:00 [INF] CORS policy execution successful.
+2025-11-03 08:13:49.600 +07:00 [INF] Executing endpoint 'AuthenticationController.LoginUser (eCommerceApp.Api)'
+2025-11-03 08:13:49.601 +07:00 [INF] Route matched with {action = "LoginUser", controller = "Authentication", page = "", area = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] LoginUser(eCommerceApp.Application.DTOs.Identity.LoginUser) on controller AuthenticationController (eCommerceApp.Api).
+2025-11-03 08:13:49.632 +07:00 [INF] Executed DbCommand (2ms) [Parameters=[@__normalizedEmail_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."AccessFailedCount", a."ConcurrencyStamp", a."Email", a."EmailConfirmed", a."Fullname", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+FROM "AspNetUsers" AS a
+WHERE a."NormalizedEmail" = @__normalizedEmail_0
+LIMIT 2
+2025-11-03 08:13:49.681 +07:00 [INF] Executed DbCommand (0ms) [Parameters=[@__normalizedEmail_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."AccessFailedCount", a."ConcurrencyStamp", a."Email", a."EmailConfirmed", a."Fullname", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+FROM "AspNetUsers" AS a
+WHERE a."NormalizedEmail" = @__normalizedEmail_0
+LIMIT 2
+2025-11-03 08:13:49.683 +07:00 [INF] Executed DbCommand (1ms) [Parameters=[@__userId_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a0."Name"
+FROM "AspNetUserRoles" AS a
+INNER JOIN "AspNetRoles" AS a0 ON a."RoleId" = a0."Id"
+WHERE a."UserId" = @__userId_0
+2025-11-03 08:13:49.683 +07:00 [INF] Executed DbCommand (0ms) [Parameters=[@__normalizedEmail_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."AccessFailedCount", a."ConcurrencyStamp", a."Email", a."EmailConfirmed", a."Fullname", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+FROM "AspNetUsers" AS a
+WHERE a."NormalizedEmail" = @__normalizedEmail_0
+LIMIT 2
+2025-11-03 08:13:49.684 +07:00 [INF] Executed DbCommand (0ms) [Parameters=[@__normalizedEmail_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."AccessFailedCount", a."ConcurrencyStamp", a."Email", a."EmailConfirmed", a."Fullname", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+FROM "AspNetUsers" AS a
+WHERE a."NormalizedEmail" = @__normalizedEmail_0
+LIMIT 2
+2025-11-03 08:13:49.684 +07:00 [INF] Executed DbCommand (0ms) [Parameters=[@__normalizedEmail_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."AccessFailedCount", a."ConcurrencyStamp", a."Email", a."EmailConfirmed", a."Fullname", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+FROM "AspNetUsers" AS a
+WHERE a."NormalizedEmail" = @__normalizedEmail_0
+LIMIT 2
+2025-11-03 08:13:49.685 +07:00 [INF] Executed DbCommand (0ms) [Parameters=[@__userId_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a0."Name"
+FROM "AspNetUserRoles" AS a
+INNER JOIN "AspNetRoles" AS a0 ON a."RoleId" = a0."Id"
+WHERE a."UserId" = @__userId_0
+2025-11-03 08:13:49.687 +07:00 [INF] Executed DbCommand (1ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?' (DbType = DateTime), @p2='?' (DbType = Boolean), @p3='?', @p4='?'], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "RefreshToken" ("Id", "ExpiryDate", "IsRevoked", "Token", "UserId")
+VALUES (@p0, @p1, @p2, @p3, @p4);
+2025-11-03 08:13:49.687 +07:00 [INF] Executing OkObjectResult, writing value of type 'eCommerceApp.Application.DTOs.LoginResponse'.
+2025-11-03 08:13:49.687 +07:00 [INF] Executed action AuthenticationController.LoginUser (eCommerceApp.Api) in 86.4727ms
+2025-11-03 08:13:49.687 +07:00 [INF] Executed endpoint 'AuthenticationController.LoginUser (eCommerceApp.Api)'
+2025-11-03 08:13:49.687 +07:00 [INF] HTTP POST /api/Authentication/login responded 200 in 87.0475 ms
+2025-11-03 08:13:49.687 +07:00 [INF] Request finished HTTP/2 POST https://localhost:7291/api/Authentication/login - 200 null application/json; charset=utf-8 87.4643ms
+2025-11-03 08:14:38.379 +07:00 [INF] Request starting HTTP/2 OPTIONS https://localhost:7291/api/Authentication/login - null null
+2025-11-03 08:14:38.379 +07:00 [INF] CORS policy execution successful.
+2025-11-03 08:14:38.379 +07:00 [INF] Request finished HTTP/2 OPTIONS https://localhost:7291/api/Authentication/login - 204 null null 0.353ms
+2025-11-03 08:14:38.380 +07:00 [INF] Request starting HTTP/2 POST https://localhost:7291/api/Authentication/login - application/json; charset=utf-8 52
+2025-11-03 08:14:38.380 +07:00 [INF] CORS policy execution successful.
+2025-11-03 08:14:38.380 +07:00 [INF] Executing endpoint 'AuthenticationController.LoginUser (eCommerceApp.Api)'
+2025-11-03 08:14:38.381 +07:00 [INF] Route matched with {action = "LoginUser", controller = "Authentication", page = "", area = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] LoginUser(eCommerceApp.Application.DTOs.Identity.LoginUser) on controller AuthenticationController (eCommerceApp.Api).
+2025-11-03 08:14:38.382 +07:00 [INF] Executed DbCommand (0ms) [Parameters=[@__normalizedEmail_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."AccessFailedCount", a."ConcurrencyStamp", a."Email", a."EmailConfirmed", a."Fullname", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+FROM "AspNetUsers" AS a
+WHERE a."NormalizedEmail" = @__normalizedEmail_0
+LIMIT 2
+2025-11-03 08:14:38.431 +07:00 [INF] Executed DbCommand (0ms) [Parameters=[@__normalizedEmail_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."AccessFailedCount", a."ConcurrencyStamp", a."Email", a."EmailConfirmed", a."Fullname", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+FROM "AspNetUsers" AS a
+WHERE a."NormalizedEmail" = @__normalizedEmail_0
+LIMIT 2
+2025-11-03 08:14:38.432 +07:00 [INF] Executed DbCommand (0ms) [Parameters=[@__userId_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a0."Name"
+FROM "AspNetUserRoles" AS a
+INNER JOIN "AspNetRoles" AS a0 ON a."RoleId" = a0."Id"
+WHERE a."UserId" = @__userId_0
+2025-11-03 08:14:38.432 +07:00 [INF] Executed DbCommand (0ms) [Parameters=[@__normalizedEmail_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."AccessFailedCount", a."ConcurrencyStamp", a."Email", a."EmailConfirmed", a."Fullname", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+FROM "AspNetUsers" AS a
+WHERE a."NormalizedEmail" = @__normalizedEmail_0
+LIMIT 2
+2025-11-03 08:14:38.433 +07:00 [INF] Executed DbCommand (0ms) [Parameters=[@__normalizedEmail_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."AccessFailedCount", a."ConcurrencyStamp", a."Email", a."EmailConfirmed", a."Fullname", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+FROM "AspNetUsers" AS a
+WHERE a."NormalizedEmail" = @__normalizedEmail_0
+LIMIT 2
+2025-11-03 08:14:38.433 +07:00 [INF] Executed DbCommand (0ms) [Parameters=[@__normalizedEmail_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."AccessFailedCount", a."ConcurrencyStamp", a."Email", a."EmailConfirmed", a."Fullname", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+FROM "AspNetUsers" AS a
+WHERE a."NormalizedEmail" = @__normalizedEmail_0
+LIMIT 2
+2025-11-03 08:14:38.433 +07:00 [INF] Executed DbCommand (0ms) [Parameters=[@__userId_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a0."Name"
+FROM "AspNetUserRoles" AS a
+INNER JOIN "AspNetRoles" AS a0 ON a."RoleId" = a0."Id"
+WHERE a."UserId" = @__userId_0
+2025-11-03 08:14:38.435 +07:00 [INF] Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?' (DbType = DateTime), @p2='?' (DbType = Boolean), @p3='?', @p4='?'], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "RefreshToken" ("Id", "ExpiryDate", "IsRevoked", "Token", "UserId")
+VALUES (@p0, @p1, @p2, @p3, @p4);
+2025-11-03 08:14:38.435 +07:00 [INF] Executing OkObjectResult, writing value of type 'eCommerceApp.Application.DTOs.LoginResponse'.
+2025-11-03 08:14:38.435 +07:00 [INF] Executed action AuthenticationController.LoginUser (eCommerceApp.Api) in 54.278ms
+2025-11-03 08:14:38.435 +07:00 [INF] Executed endpoint 'AuthenticationController.LoginUser (eCommerceApp.Api)'
+2025-11-03 08:14:38.435 +07:00 [INF] HTTP POST /api/Authentication/login responded 200 in 54.4386 ms
+2025-11-03 08:14:38.435 +07:00 [INF] Request finished HTTP/2 POST https://localhost:7291/api/Authentication/login - 200 null application/json; charset=utf-8 54.6805ms
+2025-11-03 09:32:19.868 +07:00 [INF] Request starting HTTP/2 GET https://localhost:7291/api/product/all - null null
+2025-11-03 09:32:19.869 +07:00 [INF] CORS policy execution successful.
+2025-11-03 09:32:19.869 +07:00 [INF] Executing endpoint 'eCommerceApp.Api.Controllers.ProductController.GetAll (eCommerceApp.Api)'
+2025-11-03 09:32:19.875 +07:00 [INF] Route matched with {action = "GetAll", controller = "Product", page = "", area = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll() on controller eCommerceApp.Api.Controllers.ProductController (eCommerceApp.Api).
+2025-11-03 09:32:19.939 +07:00 [INF] Executed DbCommand (4ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT p."Id", p."CategoryId", p."Description", p."Image", p."Name", p."Price", p."Quantity"
+FROM "Products" AS p
+2025-11-03 09:32:19.964 +07:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[eCommerceApp.Application.DTOs.Product.GetProduct, eCommerceApp.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-11-03 09:32:19.980 +07:00 [INF] Executed action eCommerceApp.Api.Controllers.ProductController.GetAll (eCommerceApp.Api) in 105.5551ms
+2025-11-03 09:32:19.980 +07:00 [INF] Executed endpoint 'eCommerceApp.Api.Controllers.ProductController.GetAll (eCommerceApp.Api)'
+2025-11-03 09:32:19.980 +07:00 [INF] HTTP GET /api/product/all responded 200 in 111.3873 ms
+2025-11-03 09:32:19.981 +07:00 [INF] Request finished HTTP/2 GET https://localhost:7291/api/product/all - 200 null application/json; charset=utf-8 112.6036ms
+2025-11-03 09:34:27.561 +07:00 [INF] Application is shutting down...
+2025-11-03 16:21:38.282 +07:00 [INF] Application is building
+2025-11-03 16:21:40.121 +07:00 [INF] Executed DbCommand (15ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+2025-11-03 16:21:40.366 +07:00 [INF] Executed DbCommand (6ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE IF NOT EXISTS "__EFMigrationsHistory" (
+    "MigrationId" character varying(150) NOT NULL,
+    "ProductVersion" character varying(32) NOT NULL,
+    CONSTRAINT "PK___EFMigrationsHistory" PRIMARY KEY ("MigrationId")
+);
+2025-11-03 16:21:40.371 +07:00 [INF] Acquiring an exclusive lock for migration application. See https://aka.ms/efcore-docs-migrations-lock for more information if this takes too long.
+2025-11-03 16:21:40.372 +07:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+LOCK TABLE "__EFMigrationsHistory" IN ACCESS EXCLUSIVE MODE
+2025-11-03 16:21:40.372 +07:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+2025-11-03 16:21:40.375 +07:00 [INF] No migrations were applied. The database is already up to date.
+2025-11-03 16:21:40.447 +07:00 [INF] User profile is available. Using 'C:\Users\User\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-11-03 16:21:40.525 +07:00 [INF] Application is running.....
+2025-11-03 16:21:40.634 +07:00 [INF] Now listening on: https://localhost:7291
+2025-11-03 16:21:40.635 +07:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-11-03 16:21:40.636 +07:00 [INF] Hosting environment: Development
+2025-11-03 16:21:40.636 +07:00 [INF] Content root path: D:\C sharp\eCommerce\eCommerceAppSolution\eCommerceApp.Api
+2025-11-03 16:21:40.905 +07:00 [INF] Request starting HTTP/2 GET https://localhost:7291/ - null null
+2025-11-03 16:21:41.028 +07:00 [INF] Executing endpoint 'HTTP: GET /'
+2025-11-03 16:21:41.030 +07:00 [INF] Executed endpoint 'HTTP: GET /'
+2025-11-03 16:21:41.031 +07:00 [INF] HTTP GET / responded 200 in 4.0619 ms
+2025-11-03 16:21:41.035 +07:00 [INF] Request finished HTTP/2 GET https://localhost:7291/ - 200 null text/plain; charset=utf-8 130.6875ms
+2025-11-03 16:21:41.070 +07:00 [INF] Request starting HTTP/2 GET https://localhost:7291/favicon.ico - null null
+2025-11-03 16:21:41.071 +07:00 [INF] HTTP GET /favicon.ico responded 404 in 0.1095 ms
+2025-11-03 16:21:41.072 +07:00 [INF] Request finished HTTP/2 GET https://localhost:7291/favicon.ico - 404 0 null 1.7177ms
+2025-11-03 16:21:41.072 +07:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7291/favicon.ico, Response status code: 404
+2025-11-03 16:33:01.664 +07:00 [INF] Request starting HTTP/2 GET https://localhost:7291/api/product/all - null null
+2025-11-03 16:33:01.667 +07:00 [INF] CORS policy execution successful.
+2025-11-03 16:33:01.667 +07:00 [INF] Executing endpoint 'eCommerceApp.Api.Controllers.ProductController.GetAll (eCommerceApp.Api)'
+2025-11-03 16:33:01.676 +07:00 [INF] Route matched with {action = "GetAll", controller = "Product", page = "", area = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll() on controller eCommerceApp.Api.Controllers.ProductController (eCommerceApp.Api).
+2025-11-03 16:33:01.970 +07:00 [INF] Executed DbCommand (6ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT p."Id", p."CategoryId", p."Description", p."Image", p."Name", p."Price", p."Quantity"
+FROM "Products" AS p
+2025-11-03 16:33:02.007 +07:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[eCommerceApp.Application.DTOs.Product.GetProduct, eCommerceApp.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-11-03 16:33:02.057 +07:00 [INF] Executed action eCommerceApp.Api.Controllers.ProductController.GetAll (eCommerceApp.Api) in 379.0265ms
+2025-11-03 16:33:02.058 +07:00 [INF] Executed endpoint 'eCommerceApp.Api.Controllers.ProductController.GetAll (eCommerceApp.Api)'
+2025-11-03 16:33:02.058 +07:00 [INF] HTTP GET /api/product/all responded 200 in 390.8745 ms
+2025-11-03 16:33:02.061 +07:00 [INF] Request finished HTTP/2 GET https://localhost:7291/api/product/all - 200 null application/json; charset=utf-8 396.8135ms
+2025-11-03 16:37:10.912 +07:00 [INF] Request starting HTTP/1.1 GET https://localhost:7291/api/Product/all - application/json 247
+2025-11-03 16:37:10.913 +07:00 [INF] Executing endpoint 'eCommerceApp.Api.Controllers.ProductController.GetAll (eCommerceApp.Api)'
+2025-11-03 16:37:10.913 +07:00 [INF] Route matched with {action = "GetAll", controller = "Product", page = "", area = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll() on controller eCommerceApp.Api.Controllers.ProductController (eCommerceApp.Api).
+2025-11-03 16:37:10.952 +07:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT p."Id", p."CategoryId", p."Description", p."Image", p."Name", p."Price", p."Quantity"
+FROM "Products" AS p
+2025-11-03 16:37:10.953 +07:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[eCommerceApp.Application.DTOs.Product.GetProduct, eCommerceApp.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-11-03 16:37:10.954 +07:00 [INF] Executed action eCommerceApp.Api.Controllers.ProductController.GetAll (eCommerceApp.Api) in 40.7132ms
+2025-11-03 16:37:10.954 +07:00 [INF] Executed endpoint 'eCommerceApp.Api.Controllers.ProductController.GetAll (eCommerceApp.Api)'
+2025-11-03 16:37:10.954 +07:00 [INF] HTTP GET /api/Product/all responded 200 in 41.3232 ms
+2025-11-03 16:37:10.955 +07:00 [INF] Request finished HTTP/1.1 GET https://localhost:7291/api/Product/all - 200 null application/json; charset=utf-8 42.9652ms
+2025-11-03 16:39:25.124 +07:00 [INF] Request starting HTTP/1.1 DELETE https://localhost:7291/api/Product/delete/0199b1c1-e0b5-7c63-897d-743fe5ec297a - application/json 247
+2025-11-03 16:39:25.125 +07:00 [INF] Executing endpoint 'eCommerceApp.Api.Controllers.ProductController.Delete (eCommerceApp.Api)'
+2025-11-03 16:39:25.131 +07:00 [INF] Route matched with {action = "Delete", controller = "Product", page = "", area = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Delete(System.Guid) on controller eCommerceApp.Api.Controllers.ProductController (eCommerceApp.Api).
+2025-11-03 16:39:25.383 +07:00 [INF] Executed DbCommand (11ms) [Parameters=[@__p_0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT p."Id", p."CategoryId", p."Description", p."Image", p."Name", p."Price", p."Quantity"
+FROM "Products" AS p
+WHERE p."Id" = @__p_0
+LIMIT 1
+2025-11-03 16:39:25.456 +07:00 [INF] Executed DbCommand (5ms) [Parameters=[@p0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+DELETE FROM "Products"
+WHERE "Id" = @p0;
+2025-11-03 16:39:25.462 +07:00 [INF] Executing OkObjectResult, writing value of type 'eCommerceApp.Application.DTOs.ServiceResponse'.
+2025-11-03 16:39:25.468 +07:00 [INF] Executed action eCommerceApp.Api.Controllers.ProductController.Delete (eCommerceApp.Api) in 336.8818ms
+2025-11-03 16:39:25.468 +07:00 [INF] Executed endpoint 'eCommerceApp.Api.Controllers.ProductController.Delete (eCommerceApp.Api)'
+2025-11-03 16:39:25.468 +07:00 [INF] HTTP DELETE /api/Product/delete/0199b1c1-e0b5-7c63-897d-743fe5ec297a responded 200 in 343.1366 ms
+2025-11-03 16:39:25.468 +07:00 [INF] Request finished HTTP/1.1 DELETE https://localhost:7291/api/Product/delete/0199b1c1-e0b5-7c63-897d-743fe5ec297a - 200 null application/json; charset=utf-8 343.7121ms
+2025-11-03 16:39:55.893 +07:00 [INF] Request starting HTTP/1.1 GET https://localhost:7291/api/Product/delete/all - application/json 247
+2025-11-03 16:39:55.894 +07:00 [INF] Executing endpoint '405 HTTP Method Not Supported'
+2025-11-03 16:39:55.894 +07:00 [INF] Executed endpoint '405 HTTP Method Not Supported'
+2025-11-03 16:39:55.894 +07:00 [INF] HTTP GET /api/Product/delete/all responded 405 in 0.2030 ms
+2025-11-03 16:39:55.894 +07:00 [INF] Request finished HTTP/1.1 GET https://localhost:7291/api/Product/delete/all - 405 0 null 0.6635ms
+2025-11-03 16:40:01.881 +07:00 [INF] Request starting HTTP/1.1 GET https://localhost:7291/api/Product/delete/all - application/json 247
+2025-11-03 16:40:01.881 +07:00 [INF] Executing endpoint '405 HTTP Method Not Supported'
+2025-11-03 16:40:01.881 +07:00 [INF] Executed endpoint '405 HTTP Method Not Supported'
+2025-11-03 16:40:01.881 +07:00 [INF] HTTP GET /api/Product/delete/all responded 405 in 0.0995 ms
+2025-11-03 16:40:01.882 +07:00 [INF] Request finished HTTP/1.1 GET https://localhost:7291/api/Product/delete/all - 405 0 null 0.4776ms
+2025-11-03 16:40:11.708 +07:00 [INF] Request starting HTTP/1.1 GET https://localhost:7291/api/Product/all - application/json 247
+2025-11-03 16:40:11.708 +07:00 [INF] Executing endpoint 'eCommerceApp.Api.Controllers.ProductController.GetAll (eCommerceApp.Api)'
+2025-11-03 16:40:11.708 +07:00 [INF] Route matched with {action = "GetAll", controller = "Product", page = "", area = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll() on controller eCommerceApp.Api.Controllers.ProductController (eCommerceApp.Api).
+2025-11-03 16:40:11.709 +07:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT p."Id", p."CategoryId", p."Description", p."Image", p."Name", p."Price", p."Quantity"
+FROM "Products" AS p
+2025-11-03 16:40:11.710 +07:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[eCommerceApp.Application.DTOs.Product.GetProduct, eCommerceApp.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-11-03 16:40:11.710 +07:00 [INF] Executed action eCommerceApp.Api.Controllers.ProductController.GetAll (eCommerceApp.Api) in 1.6475ms
+2025-11-03 16:40:11.710 +07:00 [INF] Executed endpoint 'eCommerceApp.Api.Controllers.ProductController.GetAll (eCommerceApp.Api)'
+2025-11-03 16:40:11.710 +07:00 [INF] HTTP GET /api/Product/all responded 200 in 1.8657 ms
+2025-11-03 16:40:11.710 +07:00 [INF] Request finished HTTP/1.1 GET https://localhost:7291/api/Product/all - 200 null application/json; charset=utf-8 2.3037ms
+2025-11-03 16:40:42.657 +07:00 [INF] Request starting HTTP/1.1 GET https://localhost:7291/api/Product/delete/0199b1c3-1d94-7720-b876-c27ab6e458ea - application/json 247
+2025-11-03 16:40:42.657 +07:00 [INF] Executing endpoint '405 HTTP Method Not Supported'
+2025-11-03 16:40:42.657 +07:00 [INF] Executed endpoint '405 HTTP Method Not Supported'
+2025-11-03 16:40:42.657 +07:00 [INF] HTTP GET /api/Product/delete/0199b1c3-1d94-7720-b876-c27ab6e458ea responded 405 in 0.0742 ms
+2025-11-03 16:40:42.658 +07:00 [INF] Request finished HTTP/1.1 GET https://localhost:7291/api/Product/delete/0199b1c3-1d94-7720-b876-c27ab6e458ea - 405 0 null 0.4571ms
+2025-11-03 16:40:48.354 +07:00 [INF] Request starting HTTP/1.1 DELETE https://localhost:7291/api/Product/delete/0199b1c3-1d94-7720-b876-c27ab6e458ea - application/json 247
+2025-11-03 16:40:48.354 +07:00 [INF] Executing endpoint 'eCommerceApp.Api.Controllers.ProductController.Delete (eCommerceApp.Api)'
+2025-11-03 16:40:48.354 +07:00 [INF] Route matched with {action = "Delete", controller = "Product", page = "", area = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Delete(System.Guid) on controller eCommerceApp.Api.Controllers.ProductController (eCommerceApp.Api).
+2025-11-03 16:40:48.359 +07:00 [INF] Executed DbCommand (1ms) [Parameters=[@__p_0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT p."Id", p."CategoryId", p."Description", p."Image", p."Name", p."Price", p."Quantity"
+FROM "Products" AS p
+WHERE p."Id" = @__p_0
+LIMIT 1
+2025-11-03 16:40:48.361 +07:00 [INF] Executed DbCommand (1ms) [Parameters=[@p0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+DELETE FROM "Products"
+WHERE "Id" = @p0;
+2025-11-03 16:40:48.361 +07:00 [INF] Executing OkObjectResult, writing value of type 'eCommerceApp.Application.DTOs.ServiceResponse'.
+2025-11-03 16:40:48.362 +07:00 [INF] Executed action eCommerceApp.Api.Controllers.ProductController.Delete (eCommerceApp.Api) in 7.4525ms
+2025-11-03 16:40:48.362 +07:00 [INF] Executed endpoint 'eCommerceApp.Api.Controllers.ProductController.Delete (eCommerceApp.Api)'
+2025-11-03 16:40:48.362 +07:00 [INF] HTTP DELETE /api/Product/delete/0199b1c3-1d94-7720-b876-c27ab6e458ea responded 200 in 7.7223 ms
+2025-11-03 16:40:48.362 +07:00 [INF] Request finished HTTP/1.1 DELETE https://localhost:7291/api/Product/delete/0199b1c3-1d94-7720-b876-c27ab6e458ea - 200 null application/json; charset=utf-8 8.2352ms
+2025-11-03 16:41:00.840 +07:00 [INF] Request starting HTTP/1.1 DELETE https://localhost:7291/api/Product/all - application/json 247
+2025-11-03 16:41:00.841 +07:00 [INF] Executing endpoint '405 HTTP Method Not Supported'
+2025-11-03 16:41:00.841 +07:00 [INF] Executed endpoint '405 HTTP Method Not Supported'
+2025-11-03 16:41:00.841 +07:00 [INF] HTTP DELETE /api/Product/all responded 405 in 0.0699 ms
+2025-11-03 16:41:00.841 +07:00 [INF] Request finished HTTP/1.1 DELETE https://localhost:7291/api/Product/all - 405 0 null 0.4053ms
+2025-11-03 16:41:04.852 +07:00 [INF] Request starting HTTP/1.1 GET https://localhost:7291/api/Product/all - application/json 247
+2025-11-03 16:41:04.852 +07:00 [INF] Executing endpoint 'eCommerceApp.Api.Controllers.ProductController.GetAll (eCommerceApp.Api)'
+2025-11-03 16:41:04.852 +07:00 [INF] Route matched with {action = "GetAll", controller = "Product", page = "", area = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll() on controller eCommerceApp.Api.Controllers.ProductController (eCommerceApp.Api).
+2025-11-03 16:41:04.853 +07:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT p."Id", p."CategoryId", p."Description", p."Image", p."Name", p."Price", p."Quantity"
+FROM "Products" AS p
+2025-11-03 16:41:04.854 +07:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[eCommerceApp.Application.DTOs.Product.GetProduct, eCommerceApp.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-11-03 16:41:04.854 +07:00 [INF] Executed action eCommerceApp.Api.Controllers.ProductController.GetAll (eCommerceApp.Api) in 1.8715ms
+2025-11-03 16:41:04.854 +07:00 [INF] Executed endpoint 'eCommerceApp.Api.Controllers.ProductController.GetAll (eCommerceApp.Api)'
+2025-11-03 16:41:04.854 +07:00 [INF] HTTP GET /api/Product/all responded 200 in 2.0687 ms
+2025-11-03 16:41:04.854 +07:00 [INF] Request finished HTTP/1.1 GET https://localhost:7291/api/Product/all - 200 null application/json; charset=utf-8 2.3498ms
+2025-11-03 16:41:34.644 +07:00 [INF] Request starting HTTP/1.1 GET https://localhost:7291/api/Product/delete/0199b1c3-f031-7cdf-930e-3afb2b885281 - application/json 247
+2025-11-03 16:41:34.644 +07:00 [INF] Executing endpoint '405 HTTP Method Not Supported'
+2025-11-03 16:41:34.644 +07:00 [INF] Executed endpoint '405 HTTP Method Not Supported'
+2025-11-03 16:41:34.644 +07:00 [INF] HTTP GET /api/Product/delete/0199b1c3-f031-7cdf-930e-3afb2b885281 responded 405 in 0.0648 ms
+2025-11-03 16:41:34.644 +07:00 [INF] Request finished HTTP/1.1 GET https://localhost:7291/api/Product/delete/0199b1c3-f031-7cdf-930e-3afb2b885281 - 405 0 null 0.348ms
+2025-11-03 16:41:40.725 +07:00 [INF] Request starting HTTP/1.1 DELETE https://localhost:7291/api/Product/delete/0199b1c3-f031-7cdf-930e-3afb2b885281 - application/json 247
+2025-11-03 16:41:40.725 +07:00 [INF] Executing endpoint 'eCommerceApp.Api.Controllers.ProductController.Delete (eCommerceApp.Api)'
+2025-11-03 16:41:40.726 +07:00 [INF] Route matched with {action = "Delete", controller = "Product", page = "", area = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Delete(System.Guid) on controller eCommerceApp.Api.Controllers.ProductController (eCommerceApp.Api).
+2025-11-03 16:41:40.728 +07:00 [INF] Executed DbCommand (0ms) [Parameters=[@__p_0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT p."Id", p."CategoryId", p."Description", p."Image", p."Name", p."Price", p."Quantity"
+FROM "Products" AS p
+WHERE p."Id" = @__p_0
+LIMIT 1
+2025-11-03 16:41:40.729 +07:00 [INF] Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+DELETE FROM "Products"
+WHERE "Id" = @p0;
+2025-11-03 16:41:40.729 +07:00 [INF] Executing OkObjectResult, writing value of type 'eCommerceApp.Application.DTOs.ServiceResponse'.
+2025-11-03 16:41:40.729 +07:00 [INF] Executed action eCommerceApp.Api.Controllers.ProductController.Delete (eCommerceApp.Api) in 3.4712ms
+2025-11-03 16:41:40.729 +07:00 [INF] Executed endpoint 'eCommerceApp.Api.Controllers.ProductController.Delete (eCommerceApp.Api)'
+2025-11-03 16:41:40.729 +07:00 [INF] HTTP DELETE /api/Product/delete/0199b1c3-f031-7cdf-930e-3afb2b885281 responded 200 in 3.6811 ms
+2025-11-03 16:41:40.729 +07:00 [INF] Request finished HTTP/1.1 DELETE https://localhost:7291/api/Product/delete/0199b1c3-f031-7cdf-930e-3afb2b885281 - 200 null application/json; charset=utf-8 3.9884ms
+2025-11-03 16:42:14.730 +07:00 [INF] Request starting HTTP/1.1 GET https://localhost:7291/api/Category/all - null null
+2025-11-03 16:42:14.730 +07:00 [INF] Executing endpoint 'eCommerceApp.Api.Controllers.CategoryController.GetAll (eCommerceApp.Api)'
+2025-11-03 16:42:14.732 +07:00 [INF] Route matched with {action = "GetAll", controller = "Category", page = "", area = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll() on controller eCommerceApp.Api.Controllers.CategoryController (eCommerceApp.Api).
+2025-11-03 16:42:14.740 +07:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT c."Id", c."Name"
+FROM "Categories" AS c
+2025-11-03 16:42:14.743 +07:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[eCommerceApp.Application.DTOs.Category.GetCategory, eCommerceApp.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-11-03 16:42:14.745 +07:00 [INF] Executed action eCommerceApp.Api.Controllers.CategoryController.GetAll (eCommerceApp.Api) in 12.4087ms
+2025-11-03 16:42:14.745 +07:00 [INF] Executed endpoint 'eCommerceApp.Api.Controllers.CategoryController.GetAll (eCommerceApp.Api)'
+2025-11-03 16:42:14.745 +07:00 [INF] HTTP GET /api/Category/all responded 200 in 14.3087 ms
+2025-11-03 16:42:14.745 +07:00 [INF] Request finished HTTP/1.1 GET https://localhost:7291/api/Category/all - 200 null application/json; charset=utf-8 14.6092ms
+2025-11-03 16:43:06.701 +07:00 [INF] Request starting HTTP/1.1 POST https://localhost:7291/api/Category/add - application/json 34
+2025-11-03 16:43:06.702 +07:00 [INF] Executing endpoint 'eCommerceApp.Api.Controllers.CategoryController.Add (eCommerceApp.Api)'
+2025-11-03 16:43:06.704 +07:00 [INF] Route matched with {action = "Add", controller = "Category", page = "", area = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Add(eCommerceApp.Application.DTOs.Category.CreateCategory) on controller eCommerceApp.Api.Controllers.CategoryController (eCommerceApp.Api).
+2025-11-03 16:43:06.750 +07:00 [INF] Executed DbCommand (2ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?'], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "Categories" ("Id", "Name")
+VALUES (@p0, @p1);
+2025-11-03 16:43:06.750 +07:00 [INF] Executing OkObjectResult, writing value of type 'eCommerceApp.Application.DTOs.ServiceResponse'.
+2025-11-03 16:43:06.752 +07:00 [INF] Executed action eCommerceApp.Api.Controllers.CategoryController.Add (eCommerceApp.Api) in 47.7954ms
+2025-11-03 16:43:06.752 +07:00 [INF] Executed endpoint 'eCommerceApp.Api.Controllers.CategoryController.Add (eCommerceApp.Api)'
+2025-11-03 16:43:06.752 +07:00 [INF] HTTP POST /api/Category/add responded 200 in 50.4644 ms
+2025-11-03 16:43:06.754 +07:00 [INF] Request finished HTTP/1.1 POST https://localhost:7291/api/Category/add - 200 null application/json; charset=utf-8 52.3332ms
+2025-11-03 16:43:19.830 +07:00 [INF] Request starting HTTP/1.1 POST https://localhost:7291/api/Category/add - application/json 30
+2025-11-03 16:43:19.830 +07:00 [INF] Executing endpoint 'eCommerceApp.Api.Controllers.CategoryController.Add (eCommerceApp.Api)'
+2025-11-03 16:43:19.830 +07:00 [INF] Route matched with {action = "Add", controller = "Category", page = "", area = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Add(eCommerceApp.Application.DTOs.Category.CreateCategory) on controller eCommerceApp.Api.Controllers.CategoryController (eCommerceApp.Api).
+2025-11-03 16:43:19.835 +07:00 [INF] Executed DbCommand (1ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?'], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "Categories" ("Id", "Name")
+VALUES (@p0, @p1);
+2025-11-03 16:43:19.835 +07:00 [INF] Executing OkObjectResult, writing value of type 'eCommerceApp.Application.DTOs.ServiceResponse'.
+2025-11-03 16:43:19.835 +07:00 [INF] Executed action eCommerceApp.Api.Controllers.CategoryController.Add (eCommerceApp.Api) in 4.6134ms
+2025-11-03 16:43:19.835 +07:00 [INF] Executed endpoint 'eCommerceApp.Api.Controllers.CategoryController.Add (eCommerceApp.Api)'
+2025-11-03 16:43:19.835 +07:00 [INF] HTTP POST /api/Category/add responded 200 in 4.7935 ms
+2025-11-03 16:43:19.835 +07:00 [INF] Request finished HTTP/1.1 POST https://localhost:7291/api/Category/add - 200 null application/json; charset=utf-8 5.0808ms
+2025-11-03 16:43:41.303 +07:00 [INF] Request starting HTTP/1.1 POST https://localhost:7291/api/Category/add - application/json 28
+2025-11-03 16:43:41.304 +07:00 [INF] Executing endpoint 'eCommerceApp.Api.Controllers.CategoryController.Add (eCommerceApp.Api)'
+2025-11-03 16:43:41.304 +07:00 [INF] Route matched with {action = "Add", controller = "Category", page = "", area = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Add(eCommerceApp.Application.DTOs.Category.CreateCategory) on controller eCommerceApp.Api.Controllers.CategoryController (eCommerceApp.Api).
+2025-11-03 16:43:41.306 +07:00 [INF] Executed DbCommand (1ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?'], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "Categories" ("Id", "Name")
+VALUES (@p0, @p1);
+2025-11-03 16:43:41.306 +07:00 [INF] Executing OkObjectResult, writing value of type 'eCommerceApp.Application.DTOs.ServiceResponse'.
+2025-11-03 16:43:41.306 +07:00 [INF] Executed action eCommerceApp.Api.Controllers.CategoryController.Add (eCommerceApp.Api) in 2.8059ms
+2025-11-03 16:43:41.306 +07:00 [INF] Executed endpoint 'eCommerceApp.Api.Controllers.CategoryController.Add (eCommerceApp.Api)'
+2025-11-03 16:43:41.307 +07:00 [INF] HTTP POST /api/Category/add responded 200 in 3.0399 ms
+2025-11-03 16:43:41.307 +07:00 [INF] Request finished HTTP/1.1 POST https://localhost:7291/api/Category/add - 200 null application/json; charset=utf-8 3.3342ms
+2025-11-03 16:43:45.527 +07:00 [INF] Request starting HTTP/1.1 GET https://localhost:7291/api/Category/all - null null
+2025-11-03 16:43:45.527 +07:00 [INF] Executing endpoint 'eCommerceApp.Api.Controllers.CategoryController.GetAll (eCommerceApp.Api)'
+2025-11-03 16:43:45.527 +07:00 [INF] Route matched with {action = "GetAll", controller = "Category", page = "", area = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll() on controller eCommerceApp.Api.Controllers.CategoryController (eCommerceApp.Api).
+2025-11-03 16:43:45.528 +07:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT c."Id", c."Name"
+FROM "Categories" AS c
+2025-11-03 16:43:45.529 +07:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[eCommerceApp.Application.DTOs.Category.GetCategory, eCommerceApp.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-11-03 16:43:45.529 +07:00 [INF] Executed action eCommerceApp.Api.Controllers.CategoryController.GetAll (eCommerceApp.Api) in 1.6721ms
+2025-11-03 16:43:45.529 +07:00 [INF] Executed endpoint 'eCommerceApp.Api.Controllers.CategoryController.GetAll (eCommerceApp.Api)'
+2025-11-03 16:43:45.529 +07:00 [INF] HTTP GET /api/Category/all responded 200 in 1.8462 ms
+2025-11-03 16:43:45.529 +07:00 [INF] Request finished HTTP/1.1 GET https://localhost:7291/api/Category/all - 200 null application/json; charset=utf-8 2.1191ms
+2025-11-03 16:44:14.259 +07:00 [INF] Request starting HTTP/1.1 GET https://localhost:7291/api/Category/delete/0199b1bc-50e2-7b98-9d3d-ce627c65f989 - null null
+2025-11-03 16:44:14.259 +07:00 [INF] Executing endpoint '405 HTTP Method Not Supported'
+2025-11-03 16:44:14.259 +07:00 [INF] Executed endpoint '405 HTTP Method Not Supported'
+2025-11-03 16:44:14.259 +07:00 [INF] HTTP GET /api/Category/delete/0199b1bc-50e2-7b98-9d3d-ce627c65f989 responded 405 in 0.0562 ms
+2025-11-03 16:44:14.259 +07:00 [INF] Request finished HTTP/1.1 GET https://localhost:7291/api/Category/delete/0199b1bc-50e2-7b98-9d3d-ce627c65f989 - 405 0 null 0.3058ms
+2025-11-03 16:44:22.212 +07:00 [INF] Request starting HTTP/1.1 DELETE https://localhost:7291/api/Category/delete/0199b1bc-50e2-7b98-9d3d-ce627c65f989 - null null
+2025-11-03 16:44:22.212 +07:00 [INF] Executing endpoint 'eCommerceApp.Api.Controllers.CategoryController.Delete (eCommerceApp.Api)'
+2025-11-03 16:44:22.214 +07:00 [INF] Route matched with {action = "Delete", controller = "Category", page = "", area = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Delete(System.Guid) on controller eCommerceApp.Api.Controllers.CategoryController (eCommerceApp.Api).
+2025-11-03 16:44:22.221 +07:00 [INF] Executed DbCommand (0ms) [Parameters=[@__p_0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT c."Id", c."Name"
+FROM "Categories" AS c
+WHERE c."Id" = @__p_0
+LIMIT 1
+2025-11-03 16:44:22.230 +07:00 [INF] Executed DbCommand (7ms) [Parameters=[@p0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+DELETE FROM "Categories"
+WHERE "Id" = @p0;
+2025-11-03 16:44:22.230 +07:00 [INF] Executing OkObjectResult, writing value of type 'eCommerceApp.Application.DTOs.ServiceResponse'.
+2025-11-03 16:44:22.230 +07:00 [INF] Executed action eCommerceApp.Api.Controllers.CategoryController.Delete (eCommerceApp.Api) in 15.7524ms
+2025-11-03 16:44:22.230 +07:00 [INF] Executed endpoint 'eCommerceApp.Api.Controllers.CategoryController.Delete (eCommerceApp.Api)'
+2025-11-03 16:44:22.230 +07:00 [INF] HTTP DELETE /api/Category/delete/0199b1bc-50e2-7b98-9d3d-ce627c65f989 responded 200 in 17.9218 ms
+2025-11-03 16:44:22.230 +07:00 [INF] Request finished HTTP/1.1 DELETE https://localhost:7291/api/Category/delete/0199b1bc-50e2-7b98-9d3d-ce627c65f989 - 200 null application/json; charset=utf-8 18.2014ms
+2025-11-03 16:44:35.256 +07:00 [INF] Request starting HTTP/1.1 GET https://localhost:7291/api/Category/all - null null
+2025-11-03 16:44:35.256 +07:00 [INF] Executing endpoint 'eCommerceApp.Api.Controllers.CategoryController.GetAll (eCommerceApp.Api)'
+2025-11-03 16:44:35.256 +07:00 [INF] Route matched with {action = "GetAll", controller = "Category", page = "", area = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll() on controller eCommerceApp.Api.Controllers.CategoryController (eCommerceApp.Api).
+2025-11-03 16:44:35.283 +07:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT c."Id", c."Name"
+FROM "Categories" AS c
+2025-11-03 16:44:35.283 +07:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[eCommerceApp.Application.DTOs.Category.GetCategory, eCommerceApp.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-11-03 16:44:35.283 +07:00 [INF] Executed action eCommerceApp.Api.Controllers.CategoryController.GetAll (eCommerceApp.Api) in 26.7606ms
+2025-11-03 16:44:35.283 +07:00 [INF] Executed endpoint 'eCommerceApp.Api.Controllers.CategoryController.GetAll (eCommerceApp.Api)'
+2025-11-03 16:44:35.283 +07:00 [INF] HTTP GET /api/Category/all responded 200 in 26.9184 ms
+2025-11-03 16:44:35.283 +07:00 [INF] Request finished HTTP/1.1 GET https://localhost:7291/api/Category/all - 200 null application/json; charset=utf-8 27.1692ms
+2025-11-03 16:45:00.374 +07:00 [INF] Request starting HTTP/1.1 DELETE https://localhost:7291/api/Category/delete/0199b1bd-910f-7474-b2f9-a2aa574d5467 - null null
+2025-11-03 16:45:00.374 +07:00 [INF] Executing endpoint 'eCommerceApp.Api.Controllers.CategoryController.Delete (eCommerceApp.Api)'
+2025-11-03 16:45:00.374 +07:00 [INF] Route matched with {action = "Delete", controller = "Category", page = "", area = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Delete(System.Guid) on controller eCommerceApp.Api.Controllers.CategoryController (eCommerceApp.Api).
+2025-11-03 16:45:00.376 +07:00 [INF] Executed DbCommand (1ms) [Parameters=[@__p_0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT c."Id", c."Name"
+FROM "Categories" AS c
+WHERE c."Id" = @__p_0
+LIMIT 1
+2025-11-03 16:45:00.379 +07:00 [INF] Executed DbCommand (2ms) [Parameters=[@p0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+DELETE FROM "Categories"
+WHERE "Id" = @p0;
+2025-11-03 16:45:00.380 +07:00 [INF] Executing OkObjectResult, writing value of type 'eCommerceApp.Application.DTOs.ServiceResponse'.
+2025-11-03 16:45:00.380 +07:00 [INF] Executed action eCommerceApp.Api.Controllers.CategoryController.Delete (eCommerceApp.Api) in 6.0248ms
+2025-11-03 16:45:00.380 +07:00 [INF] Executed endpoint 'eCommerceApp.Api.Controllers.CategoryController.Delete (eCommerceApp.Api)'
+2025-11-03 16:45:00.380 +07:00 [INF] HTTP DELETE /api/Category/delete/0199b1bd-910f-7474-b2f9-a2aa574d5467 responded 200 in 6.2547 ms
+2025-11-03 16:45:00.380 +07:00 [INF] Request finished HTTP/1.1 DELETE https://localhost:7291/api/Category/delete/0199b1bd-910f-7474-b2f9-a2aa574d5467 - 200 null application/json; charset=utf-8 6.7107ms
+2025-11-03 16:48:47.831 +07:00 [INF] Request starting HTTP/1.1 GET https://localhost:7291/api/Category/all - null null
+2025-11-03 16:48:47.831 +07:00 [INF] Executing endpoint 'eCommerceApp.Api.Controllers.CategoryController.GetAll (eCommerceApp.Api)'
+2025-11-03 16:48:47.831 +07:00 [INF] Route matched with {action = "GetAll", controller = "Category", page = "", area = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll() on controller eCommerceApp.Api.Controllers.CategoryController (eCommerceApp.Api).
+2025-11-03 16:48:47.832 +07:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT c."Id", c."Name"
+FROM "Categories" AS c
+2025-11-03 16:48:47.833 +07:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[eCommerceApp.Application.DTOs.Category.GetCategory, eCommerceApp.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-11-03 16:48:47.833 +07:00 [INF] Executed action eCommerceApp.Api.Controllers.CategoryController.GetAll (eCommerceApp.Api) in 1.2269ms
+2025-11-03 16:48:47.833 +07:00 [INF] Executed endpoint 'eCommerceApp.Api.Controllers.CategoryController.GetAll (eCommerceApp.Api)'
+2025-11-03 16:48:47.833 +07:00 [INF] HTTP GET /api/Category/all responded 200 in 1.4823 ms
+2025-11-03 16:48:47.833 +07:00 [INF] Request finished HTTP/1.1 GET https://localhost:7291/api/Category/all - 200 null application/json; charset=utf-8 1.7096ms
+2025-11-03 16:49:09.530 +07:00 [INF] Request starting HTTP/1.1 POST https://localhost:7291/api/Product/add - application/json 362
+2025-11-03 16:49:09.530 +07:00 [INF] Executing endpoint 'eCommerceApp.Api.Controllers.ProductController.Add (eCommerceApp.Api)'
+2025-11-03 16:49:09.532 +07:00 [INF] Route matched with {action = "Add", controller = "Product", page = "", area = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Add(eCommerceApp.Application.DTOs.Product.CreateProduct) on controller eCommerceApp.Api.Controllers.ProductController (eCommerceApp.Api).
+2025-11-03 16:49:09.545 +07:00 [INF] Executed DbCommand (5ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?' (DbType = Guid), @p2='?', @p3='?', @p4='?', @p5='?' (DbType = Decimal), @p6='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "Products" ("Id", "CategoryId", "Description", "Image", "Name", "Price", "Quantity")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6);
+2025-11-03 16:49:09.545 +07:00 [INF] Executing OkObjectResult, writing value of type 'eCommerceApp.Application.DTOs.ServiceResponse'.
+2025-11-03 16:49:09.546 +07:00 [INF] Executed action eCommerceApp.Api.Controllers.ProductController.Add (eCommerceApp.Api) in 13.9398ms
+2025-11-03 16:49:09.546 +07:00 [INF] Executed endpoint 'eCommerceApp.Api.Controllers.ProductController.Add (eCommerceApp.Api)'
+2025-11-03 16:49:09.546 +07:00 [INF] HTTP POST /api/Product/add responded 200 in 15.9137 ms
+2025-11-03 16:49:09.546 +07:00 [INF] Request finished HTTP/1.1 POST https://localhost:7291/api/Product/add - 200 null application/json; charset=utf-8 16.1696ms
+2025-11-03 16:51:46.221 +07:00 [INF] Request starting HTTP/1.1 POST https://localhost:7291/api/Product/add - application/json 379
+2025-11-03 16:51:46.221 +07:00 [INF] Executing endpoint 'eCommerceApp.Api.Controllers.ProductController.Add (eCommerceApp.Api)'
+2025-11-03 16:51:46.221 +07:00 [INF] Route matched with {action = "Add", controller = "Product", page = "", area = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Add(eCommerceApp.Application.DTOs.Product.CreateProduct) on controller eCommerceApp.Api.Controllers.ProductController (eCommerceApp.Api).
+2025-11-03 16:51:46.250 +07:00 [INF] Executed DbCommand (1ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?' (DbType = Guid), @p2='?', @p3='?', @p4='?', @p5='?' (DbType = Decimal), @p6='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "Products" ("Id", "CategoryId", "Description", "Image", "Name", "Price", "Quantity")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6);
+2025-11-03 16:51:46.250 +07:00 [INF] Executing OkObjectResult, writing value of type 'eCommerceApp.Application.DTOs.ServiceResponse'.
+2025-11-03 16:51:46.250 +07:00 [INF] Executed action eCommerceApp.Api.Controllers.ProductController.Add (eCommerceApp.Api) in 28.7421ms
+2025-11-03 16:51:46.250 +07:00 [INF] Executed endpoint 'eCommerceApp.Api.Controllers.ProductController.Add (eCommerceApp.Api)'
+2025-11-03 16:51:46.250 +07:00 [INF] HTTP POST /api/Product/add responded 200 in 28.9334 ms
+2025-11-03 16:51:46.250 +07:00 [INF] Request finished HTTP/1.1 POST https://localhost:7291/api/Product/add - 200 null application/json; charset=utf-8 29.1651ms
+2025-11-03 16:51:58.286 +07:00 [INF] Request starting HTTP/1.1 GET https://localhost:7291/api/Product/all - application/json 379
+2025-11-03 16:51:58.286 +07:00 [INF] Executing endpoint 'eCommerceApp.Api.Controllers.ProductController.GetAll (eCommerceApp.Api)'
+2025-11-03 16:51:58.286 +07:00 [INF] Route matched with {action = "GetAll", controller = "Product", page = "", area = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll() on controller eCommerceApp.Api.Controllers.ProductController (eCommerceApp.Api).
+2025-11-03 16:51:58.287 +07:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT p."Id", p."CategoryId", p."Description", p."Image", p."Name", p."Price", p."Quantity"
+FROM "Products" AS p
+2025-11-03 16:51:58.288 +07:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[eCommerceApp.Application.DTOs.Product.GetProduct, eCommerceApp.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-11-03 16:51:58.288 +07:00 [INF] Executed action eCommerceApp.Api.Controllers.ProductController.GetAll (eCommerceApp.Api) in 1.3403ms
+2025-11-03 16:51:58.288 +07:00 [INF] Executed endpoint 'eCommerceApp.Api.Controllers.ProductController.GetAll (eCommerceApp.Api)'
+2025-11-03 16:51:58.288 +07:00 [INF] HTTP GET /api/Product/all responded 200 in 1.4837 ms
+2025-11-03 16:51:58.288 +07:00 [INF] Request finished HTTP/1.1 GET https://localhost:7291/api/Product/all - 200 null application/json; charset=utf-8 1.7225ms
+2025-11-03 16:53:24.553 +07:00 [INF] Request starting HTTP/1.1 GET https://localhost:7291/api/Product/all - application/json 371
+2025-11-03 16:53:24.554 +07:00 [INF] Executing endpoint 'eCommerceApp.Api.Controllers.ProductController.GetAll (eCommerceApp.Api)'
+2025-11-03 16:53:24.554 +07:00 [INF] Route matched with {action = "GetAll", controller = "Product", page = "", area = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll() on controller eCommerceApp.Api.Controllers.ProductController (eCommerceApp.Api).
+2025-11-03 16:53:24.555 +07:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT p."Id", p."CategoryId", p."Description", p."Image", p."Name", p."Price", p."Quantity"
+FROM "Products" AS p
+2025-11-03 16:53:24.555 +07:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[eCommerceApp.Application.DTOs.Product.GetProduct, eCommerceApp.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-11-03 16:53:24.555 +07:00 [INF] Executed action eCommerceApp.Api.Controllers.ProductController.GetAll (eCommerceApp.Api) in 1.2034ms
+2025-11-03 16:53:24.555 +07:00 [INF] Executed endpoint 'eCommerceApp.Api.Controllers.ProductController.GetAll (eCommerceApp.Api)'
+2025-11-03 16:53:24.555 +07:00 [INF] HTTP GET /api/Product/all responded 200 in 1.3415 ms
+2025-11-03 16:53:24.555 +07:00 [INF] Request finished HTTP/1.1 GET https://localhost:7291/api/Product/all - 200 null application/json; charset=utf-8 1.5544ms
+2025-11-03 16:53:37.886 +07:00 [INF] Request starting HTTP/1.1 POST https://localhost:7291/api/Product/add - application/json 371
+2025-11-03 16:53:37.887 +07:00 [INF] Executing endpoint 'eCommerceApp.Api.Controllers.ProductController.Add (eCommerceApp.Api)'
+2025-11-03 16:53:37.887 +07:00 [INF] Route matched with {action = "Add", controller = "Product", page = "", area = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Add(eCommerceApp.Application.DTOs.Product.CreateProduct) on controller eCommerceApp.Api.Controllers.ProductController (eCommerceApp.Api).
+2025-11-03 16:53:37.889 +07:00 [INF] Executed DbCommand (1ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?' (DbType = Guid), @p2='?', @p3='?', @p4='?', @p5='?' (DbType = Decimal), @p6='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "Products" ("Id", "CategoryId", "Description", "Image", "Name", "Price", "Quantity")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6);
+2025-11-03 16:53:37.889 +07:00 [INF] Executing OkObjectResult, writing value of type 'eCommerceApp.Application.DTOs.ServiceResponse'.
+2025-11-03 16:53:37.889 +07:00 [INF] Executed action eCommerceApp.Api.Controllers.ProductController.Add (eCommerceApp.Api) in 2.4171ms
+2025-11-03 16:53:37.889 +07:00 [INF] Executed endpoint 'eCommerceApp.Api.Controllers.ProductController.Add (eCommerceApp.Api)'
+2025-11-03 16:53:37.889 +07:00 [INF] HTTP POST /api/Product/add responded 200 in 2.6222 ms
+2025-11-03 16:53:37.889 +07:00 [INF] Request finished HTTP/1.1 POST https://localhost:7291/api/Product/add - 200 null application/json; charset=utf-8 2.894ms
+2025-11-03 16:53:45.097 +07:00 [INF] Request starting HTTP/2 GET https://localhost:7291/api/product/all - null null
+2025-11-03 16:53:45.098 +07:00 [INF] CORS policy execution successful.
+2025-11-03 16:53:45.098 +07:00 [INF] Executing endpoint 'eCommerceApp.Api.Controllers.ProductController.GetAll (eCommerceApp.Api)'
+2025-11-03 16:53:45.098 +07:00 [INF] Route matched with {action = "GetAll", controller = "Product", page = "", area = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll() on controller eCommerceApp.Api.Controllers.ProductController (eCommerceApp.Api).
+2025-11-03 16:53:45.099 +07:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT p."Id", p."CategoryId", p."Description", p."Image", p."Name", p."Price", p."Quantity"
+FROM "Products" AS p
+2025-11-03 16:53:45.099 +07:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[eCommerceApp.Application.DTOs.Product.GetProduct, eCommerceApp.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-11-03 16:53:45.099 +07:00 [INF] Executed action eCommerceApp.Api.Controllers.ProductController.GetAll (eCommerceApp.Api) in 1.3424ms
+2025-11-03 16:53:45.099 +07:00 [INF] Executed endpoint 'eCommerceApp.Api.Controllers.ProductController.GetAll (eCommerceApp.Api)'
+2025-11-03 16:53:45.099 +07:00 [INF] HTTP GET /api/product/all responded 200 in 1.5394 ms
+2025-11-03 16:53:45.099 +07:00 [INF] Request finished HTTP/2 GET https://localhost:7291/api/product/all - 200 null application/json; charset=utf-8 2.0138ms
+2025-11-03 16:53:54.273 +07:00 [INF] Request starting HTTP/2 GET https://localhost:7291/api/product/all - null null
+2025-11-03 16:53:54.273 +07:00 [INF] CORS policy execution successful.
+2025-11-03 16:53:54.273 +07:00 [INF] Executing endpoint 'eCommerceApp.Api.Controllers.ProductController.GetAll (eCommerceApp.Api)'
+2025-11-03 16:53:54.274 +07:00 [INF] Route matched with {action = "GetAll", controller = "Product", page = "", area = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll() on controller eCommerceApp.Api.Controllers.ProductController (eCommerceApp.Api).
+2025-11-03 16:53:54.275 +07:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT p."Id", p."CategoryId", p."Description", p."Image", p."Name", p."Price", p."Quantity"
+FROM "Products" AS p
+2025-11-03 16:53:54.275 +07:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[eCommerceApp.Application.DTOs.Product.GetProduct, eCommerceApp.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-11-03 16:53:54.275 +07:00 [INF] Executed action eCommerceApp.Api.Controllers.ProductController.GetAll (eCommerceApp.Api) in 1.3219ms
+2025-11-03 16:53:54.275 +07:00 [INF] Executed endpoint 'eCommerceApp.Api.Controllers.ProductController.GetAll (eCommerceApp.Api)'
+2025-11-03 16:53:54.275 +07:00 [INF] HTTP GET /api/product/all responded 200 in 1.4892 ms
+2025-11-03 16:53:54.275 +07:00 [INF] Request finished HTTP/2 GET https://localhost:7291/api/product/all - 200 null application/json; charset=utf-8 1.746ms
+2025-11-03 17:11:01.512 +07:00 [INF] Request starting HTTP/1.1 GET https://localhost:7291/api/Product/all - application/json 371
+2025-11-03 17:11:01.513 +07:00 [INF] Executing endpoint 'eCommerceApp.Api.Controllers.ProductController.GetAll (eCommerceApp.Api)'
+2025-11-03 17:11:01.513 +07:00 [INF] Route matched with {action = "GetAll", controller = "Product", page = "", area = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll() on controller eCommerceApp.Api.Controllers.ProductController (eCommerceApp.Api).
+2025-11-03 17:11:01.541 +07:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT p."Id", p."CategoryId", p."Description", p."Image", p."Name", p."Price", p."Quantity"
+FROM "Products" AS p
+2025-11-03 17:11:01.542 +07:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[eCommerceApp.Application.DTOs.Product.GetProduct, eCommerceApp.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-11-03 17:11:01.542 +07:00 [INF] Executed action eCommerceApp.Api.Controllers.ProductController.GetAll (eCommerceApp.Api) in 29.0516ms
+2025-11-03 17:11:01.542 +07:00 [INF] Executed endpoint 'eCommerceApp.Api.Controllers.ProductController.GetAll (eCommerceApp.Api)'
+2025-11-03 17:11:01.542 +07:00 [INF] HTTP GET /api/Product/all responded 200 in 29.2355 ms
+2025-11-03 17:11:01.542 +07:00 [INF] Request finished HTTP/1.1 GET https://localhost:7291/api/Product/all - 200 null application/json; charset=utf-8 29.5611ms
+2025-11-03 17:11:33.671 +07:00 [INF] Request starting HTTP/2 GET https://localhost:7291/api/product/all - null null
+2025-11-03 17:11:33.671 +07:00 [INF] CORS policy execution successful.
+2025-11-03 17:11:33.671 +07:00 [INF] Executing endpoint 'eCommerceApp.Api.Controllers.ProductController.GetAll (eCommerceApp.Api)'
+2025-11-03 17:11:33.671 +07:00 [INF] Route matched with {action = "GetAll", controller = "Product", page = "", area = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll() on controller eCommerceApp.Api.Controllers.ProductController (eCommerceApp.Api).
+2025-11-03 17:11:33.672 +07:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT p."Id", p."CategoryId", p."Description", p."Image", p."Name", p."Price", p."Quantity"
+FROM "Products" AS p
+2025-11-03 17:11:33.672 +07:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[eCommerceApp.Application.DTOs.Product.GetProduct, eCommerceApp.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-11-03 17:11:33.672 +07:00 [INF] Executed action eCommerceApp.Api.Controllers.ProductController.GetAll (eCommerceApp.Api) in 1.1485ms
+2025-11-03 17:11:33.672 +07:00 [INF] Executed endpoint 'eCommerceApp.Api.Controllers.ProductController.GetAll (eCommerceApp.Api)'
+2025-11-03 17:11:33.672 +07:00 [INF] HTTP GET /api/product/all responded 200 in 1.3029 ms
+2025-11-03 17:11:33.672 +07:00 [INF] Request finished HTTP/2 GET https://localhost:7291/api/product/all - 200 null application/json; charset=utf-8 1.6148ms
+2025-11-03 19:25:52.525 +07:00 [INF] Request starting HTTP/2 GET https://localhost:7291/api/product/all - null null
+2025-11-03 19:25:52.525 +07:00 [INF] CORS policy execution successful.
+2025-11-03 19:25:52.526 +07:00 [INF] Executing endpoint 'eCommerceApp.Api.Controllers.ProductController.GetAll (eCommerceApp.Api)'
+2025-11-03 19:25:52.526 +07:00 [INF] Route matched with {action = "GetAll", controller = "Product", page = "", area = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll() on controller eCommerceApp.Api.Controllers.ProductController (eCommerceApp.Api).
+2025-11-03 19:25:52.559 +07:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT p."Id", p."CategoryId", p."Description", p."Image", p."Name", p."Price", p."Quantity"
+FROM "Products" AS p
+2025-11-03 19:25:52.559 +07:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[eCommerceApp.Application.DTOs.Product.GetProduct, eCommerceApp.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-11-03 19:25:52.560 +07:00 [INF] Executed action eCommerceApp.Api.Controllers.ProductController.GetAll (eCommerceApp.Api) in 33.378ms
+2025-11-03 19:25:52.560 +07:00 [INF] Executed endpoint 'eCommerceApp.Api.Controllers.ProductController.GetAll (eCommerceApp.Api)'
+2025-11-03 19:25:52.560 +07:00 [INF] HTTP GET /api/product/all responded 200 in 33.9201 ms
+2025-11-03 19:25:52.560 +07:00 [INF] Request finished HTTP/2 GET https://localhost:7291/api/product/all - 200 null application/json; charset=utf-8 35.0236ms
+2025-11-03 19:29:55.141 +07:00 [INF] Request starting HTTP/2 GET https://localhost:7291/api/product/all - null null
+2025-11-03 19:29:55.141 +07:00 [INF] CORS policy execution successful.
+2025-11-03 19:29:55.141 +07:00 [INF] Executing endpoint 'eCommerceApp.Api.Controllers.ProductController.GetAll (eCommerceApp.Api)'
+2025-11-03 19:29:55.142 +07:00 [INF] Route matched with {action = "GetAll", controller = "Product", page = "", area = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll() on controller eCommerceApp.Api.Controllers.ProductController (eCommerceApp.Api).
+2025-11-03 19:29:55.143 +07:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT p."Id", p."CategoryId", p."Description", p."Image", p."Name", p."Price", p."Quantity"
+FROM "Products" AS p
+2025-11-03 19:29:55.143 +07:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[eCommerceApp.Application.DTOs.Product.GetProduct, eCommerceApp.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-11-03 19:29:55.143 +07:00 [INF] Executed action eCommerceApp.Api.Controllers.ProductController.GetAll (eCommerceApp.Api) in 1.6402ms
+2025-11-03 19:29:55.143 +07:00 [INF] Executed endpoint 'eCommerceApp.Api.Controllers.ProductController.GetAll (eCommerceApp.Api)'
+2025-11-03 19:29:55.143 +07:00 [INF] HTTP GET /api/product/all responded 200 in 1.7916 ms
+2025-11-03 19:29:55.143 +07:00 [INF] Request finished HTTP/2 GET https://localhost:7291/api/product/all - 200 null application/json; charset=utf-8 2.0649ms
+2025-11-03 19:30:08.269 +07:00 [INF] Request starting HTTP/2 GET https://localhost:7291/api/product/all - null null
+2025-11-03 19:30:08.270 +07:00 [INF] CORS policy execution successful.
+2025-11-03 19:30:08.270 +07:00 [INF] Executing endpoint 'eCommerceApp.Api.Controllers.ProductController.GetAll (eCommerceApp.Api)'
+2025-11-03 19:30:08.270 +07:00 [INF] Route matched with {action = "GetAll", controller = "Product", page = "", area = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll() on controller eCommerceApp.Api.Controllers.ProductController (eCommerceApp.Api).
+2025-11-03 19:30:08.271 +07:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT p."Id", p."CategoryId", p."Description", p."Image", p."Name", p."Price", p."Quantity"
+FROM "Products" AS p
+2025-11-03 19:30:08.271 +07:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[eCommerceApp.Application.DTOs.Product.GetProduct, eCommerceApp.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-11-03 19:30:08.271 +07:00 [INF] Executed action eCommerceApp.Api.Controllers.ProductController.GetAll (eCommerceApp.Api) in 1.2961ms
+2025-11-03 19:30:08.271 +07:00 [INF] Executed endpoint 'eCommerceApp.Api.Controllers.ProductController.GetAll (eCommerceApp.Api)'
+2025-11-03 19:30:08.271 +07:00 [INF] HTTP GET /api/product/all responded 200 in 1.4296 ms
+2025-11-03 19:30:08.271 +07:00 [INF] Request finished HTTP/2 GET https://localhost:7291/api/product/all - 200 null application/json; charset=utf-8 1.7068ms
+2025-11-03 19:33:05.960 +07:00 [INF] Request starting HTTP/2 GET https://localhost:7291/api/product/all - null null
+2025-11-03 19:33:05.961 +07:00 [INF] CORS policy execution successful.
+2025-11-03 19:33:05.961 +07:00 [INF] Executing endpoint 'eCommerceApp.Api.Controllers.ProductController.GetAll (eCommerceApp.Api)'
+2025-11-03 19:33:05.961 +07:00 [INF] Route matched with {action = "GetAll", controller = "Product", page = "", area = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll() on controller eCommerceApp.Api.Controllers.ProductController (eCommerceApp.Api).
+2025-11-03 19:33:05.989 +07:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT p."Id", p."CategoryId", p."Description", p."Image", p."Name", p."Price", p."Quantity"
+FROM "Products" AS p
+2025-11-03 19:33:05.989 +07:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[eCommerceApp.Application.DTOs.Product.GetProduct, eCommerceApp.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-11-03 19:33:05.989 +07:00 [INF] Executed action eCommerceApp.Api.Controllers.ProductController.GetAll (eCommerceApp.Api) in 28.6558ms
+2025-11-03 19:33:05.990 +07:00 [INF] Executed endpoint 'eCommerceApp.Api.Controllers.ProductController.GetAll (eCommerceApp.Api)'
+2025-11-03 19:33:05.990 +07:00 [INF] HTTP GET /api/product/all responded 200 in 28.8435 ms
+2025-11-03 19:33:05.990 +07:00 [INF] Request finished HTTP/2 GET https://localhost:7291/api/product/all - 200 null application/json; charset=utf-8 29.1217ms
+2025-11-03 19:37:30.726 +07:00 [INF] Request starting HTTP/2 GET https://localhost:7291/api/product/all - null null
+2025-11-03 19:37:30.726 +07:00 [INF] CORS policy execution successful.
+2025-11-03 19:37:30.726 +07:00 [INF] Executing endpoint 'eCommerceApp.Api.Controllers.ProductController.GetAll (eCommerceApp.Api)'
+2025-11-03 19:37:30.726 +07:00 [INF] Route matched with {action = "GetAll", controller = "Product", page = "", area = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll() on controller eCommerceApp.Api.Controllers.ProductController (eCommerceApp.Api).
+2025-11-03 19:37:30.728 +07:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT p."Id", p."CategoryId", p."Description", p."Image", p."Name", p."Price", p."Quantity"
+FROM "Products" AS p
+2025-11-03 19:37:30.728 +07:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[eCommerceApp.Application.DTOs.Product.GetProduct, eCommerceApp.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-11-03 19:37:30.728 +07:00 [INF] Executed action eCommerceApp.Api.Controllers.ProductController.GetAll (eCommerceApp.Api) in 1.6046ms
+2025-11-03 19:37:30.728 +07:00 [INF] Executed endpoint 'eCommerceApp.Api.Controllers.ProductController.GetAll (eCommerceApp.Api)'
+2025-11-03 19:37:30.728 +07:00 [INF] HTTP GET /api/product/all responded 200 in 1.8574 ms
+2025-11-03 19:37:30.728 +07:00 [INF] Request finished HTTP/2 GET https://localhost:7291/api/product/all - 200 null application/json; charset=utf-8 2.0977ms
+2025-11-03 19:40:13.276 +07:00 [INF] Request starting HTTP/2 GET https://localhost:7291/api/product/all - null null
+2025-11-03 19:40:13.276 +07:00 [INF] CORS policy execution successful.
+2025-11-03 19:40:13.276 +07:00 [INF] Executing endpoint 'eCommerceApp.Api.Controllers.ProductController.GetAll (eCommerceApp.Api)'
+2025-11-03 19:40:13.276 +07:00 [INF] Route matched with {action = "GetAll", controller = "Product", page = "", area = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll() on controller eCommerceApp.Api.Controllers.ProductController (eCommerceApp.Api).
+2025-11-03 19:40:13.304 +07:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT p."Id", p."CategoryId", p."Description", p."Image", p."Name", p."Price", p."Quantity"
+FROM "Products" AS p
+2025-11-03 19:40:13.304 +07:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[eCommerceApp.Application.DTOs.Product.GetProduct, eCommerceApp.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-11-03 19:40:13.305 +07:00 [INF] Executed action eCommerceApp.Api.Controllers.ProductController.GetAll (eCommerceApp.Api) in 28.2817ms
+2025-11-03 19:40:13.305 +07:00 [INF] Executed endpoint 'eCommerceApp.Api.Controllers.ProductController.GetAll (eCommerceApp.Api)'
+2025-11-03 19:40:13.305 +07:00 [INF] HTTP GET /api/product/all responded 200 in 28.5656 ms
+2025-11-03 19:40:13.305 +07:00 [INF] Request finished HTTP/2 GET https://localhost:7291/api/product/all - 200 null application/json; charset=utf-8 28.8287ms
+2025-11-03 19:40:35.360 +07:00 [INF] Request starting HTTP/2 GET https://localhost:7291/api/product/all - null null
+2025-11-03 19:40:35.360 +07:00 [INF] CORS policy execution successful.
+2025-11-03 19:40:35.360 +07:00 [INF] Executing endpoint 'eCommerceApp.Api.Controllers.ProductController.GetAll (eCommerceApp.Api)'
+2025-11-03 19:40:35.360 +07:00 [INF] Route matched with {action = "GetAll", controller = "Product", page = "", area = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll() on controller eCommerceApp.Api.Controllers.ProductController (eCommerceApp.Api).
+2025-11-03 19:40:35.361 +07:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT p."Id", p."CategoryId", p."Description", p."Image", p."Name", p."Price", p."Quantity"
+FROM "Products" AS p
+2025-11-03 19:40:35.362 +07:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[eCommerceApp.Application.DTOs.Product.GetProduct, eCommerceApp.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-11-03 19:40:35.362 +07:00 [INF] Executed action eCommerceApp.Api.Controllers.ProductController.GetAll (eCommerceApp.Api) in 1.418ms
+2025-11-03 19:40:35.362 +07:00 [INF] Executed endpoint 'eCommerceApp.Api.Controllers.ProductController.GetAll (eCommerceApp.Api)'
+2025-11-03 19:40:35.362 +07:00 [INF] HTTP GET /api/product/all responded 200 in 1.7215 ms
+2025-11-03 19:40:35.362 +07:00 [INF] Request finished HTTP/2 GET https://localhost:7291/api/product/all - 200 null application/json; charset=utf-8 1.9914ms
+2025-11-03 19:43:44.168 +07:00 [INF] Request starting HTTP/2 GET https://localhost:7291/api/product/all - null null
+2025-11-03 19:43:44.168 +07:00 [INF] CORS policy execution successful.
+2025-11-03 19:43:44.169 +07:00 [INF] Executing endpoint 'eCommerceApp.Api.Controllers.ProductController.GetAll (eCommerceApp.Api)'
+2025-11-03 19:43:44.169 +07:00 [INF] Route matched with {action = "GetAll", controller = "Product", page = "", area = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll() on controller eCommerceApp.Api.Controllers.ProductController (eCommerceApp.Api).
+2025-11-03 19:43:44.170 +07:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT p."Id", p."CategoryId", p."Description", p."Image", p."Name", p."Price", p."Quantity"
+FROM "Products" AS p
+2025-11-03 19:43:44.170 +07:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[eCommerceApp.Application.DTOs.Product.GetProduct, eCommerceApp.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-11-03 19:43:44.170 +07:00 [INF] Executed action eCommerceApp.Api.Controllers.ProductController.GetAll (eCommerceApp.Api) in 1.2569ms
+2025-11-03 19:43:44.170 +07:00 [INF] Executed endpoint 'eCommerceApp.Api.Controllers.ProductController.GetAll (eCommerceApp.Api)'
+2025-11-03 19:43:44.170 +07:00 [INF] HTTP GET /api/product/all responded 200 in 1.3745 ms
+2025-11-03 19:43:44.170 +07:00 [INF] Request finished HTTP/2 GET https://localhost:7291/api/product/all - 200 null application/json; charset=utf-8 1.6574ms
+2025-11-03 19:44:35.824 +07:00 [INF] Request starting HTTP/2 GET https://localhost:7291/api/product/all - null null
+2025-11-03 19:44:35.825 +07:00 [INF] CORS policy execution successful.
+2025-11-03 19:44:35.825 +07:00 [INF] Executing endpoint 'eCommerceApp.Api.Controllers.ProductController.GetAll (eCommerceApp.Api)'
+2025-11-03 19:44:35.825 +07:00 [INF] Route matched with {action = "GetAll", controller = "Product", page = "", area = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll() on controller eCommerceApp.Api.Controllers.ProductController (eCommerceApp.Api).
+2025-11-03 19:44:35.826 +07:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT p."Id", p."CategoryId", p."Description", p."Image", p."Name", p."Price", p."Quantity"
+FROM "Products" AS p
+2025-11-03 19:44:35.826 +07:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[eCommerceApp.Application.DTOs.Product.GetProduct, eCommerceApp.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-11-03 19:44:35.826 +07:00 [INF] Executed action eCommerceApp.Api.Controllers.ProductController.GetAll (eCommerceApp.Api) in 1.1307ms
+2025-11-03 19:44:35.826 +07:00 [INF] Executed endpoint 'eCommerceApp.Api.Controllers.ProductController.GetAll (eCommerceApp.Api)'
+2025-11-03 19:44:35.826 +07:00 [INF] HTTP GET /api/product/all responded 200 in 1.2804 ms
+2025-11-03 19:44:35.826 +07:00 [INF] Request finished HTTP/2 GET https://localhost:7291/api/product/all - 200 null application/json; charset=utf-8 1.5189ms
+2025-11-03 19:47:39.471 +07:00 [INF] Request starting HTTP/2 GET https://localhost:7291/api/product/all - null null
+2025-11-03 19:47:39.471 +07:00 [INF] CORS policy execution successful.
+2025-11-03 19:47:39.471 +07:00 [INF] Executing endpoint 'eCommerceApp.Api.Controllers.ProductController.GetAll (eCommerceApp.Api)'
+2025-11-03 19:47:39.471 +07:00 [INF] Route matched with {action = "GetAll", controller = "Product", page = "", area = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll() on controller eCommerceApp.Api.Controllers.ProductController (eCommerceApp.Api).
+2025-11-03 19:47:39.499 +07:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT p."Id", p."CategoryId", p."Description", p."Image", p."Name", p."Price", p."Quantity"
+FROM "Products" AS p
+2025-11-03 19:47:39.500 +07:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[eCommerceApp.Application.DTOs.Product.GetProduct, eCommerceApp.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-11-03 19:47:39.500 +07:00 [INF] Executed action eCommerceApp.Api.Controllers.ProductController.GetAll (eCommerceApp.Api) in 28.3432ms
+2025-11-03 19:47:39.500 +07:00 [INF] Executed endpoint 'eCommerceApp.Api.Controllers.ProductController.GetAll (eCommerceApp.Api)'
+2025-11-03 19:47:39.500 +07:00 [INF] HTTP GET /api/product/all responded 200 in 28.4721 ms
+2025-11-03 19:47:39.500 +07:00 [INF] Request finished HTTP/2 GET https://localhost:7291/api/product/all - 200 null application/json; charset=utf-8 28.715ms
+2025-11-03 19:47:43.359 +07:00 [INF] Request starting HTTP/2 OPTIONS https://localhost:7291/api/Authentication/login - null null
+2025-11-03 19:47:43.359 +07:00 [INF] CORS policy execution successful.
+2025-11-03 19:47:43.360 +07:00 [INF] Request finished HTTP/2 OPTIONS https://localhost:7291/api/Authentication/login - 204 null null 1.0514ms
+2025-11-03 19:47:43.361 +07:00 [INF] Request starting HTTP/2 POST https://localhost:7291/api/Authentication/login - application/json; charset=utf-8 52
+2025-11-03 19:47:43.361 +07:00 [INF] CORS policy execution successful.
+2025-11-03 19:47:43.361 +07:00 [INF] Executing endpoint 'AuthenticationController.LoginUser (eCommerceApp.Api)'
+2025-11-03 19:47:43.364 +07:00 [INF] Route matched with {action = "LoginUser", controller = "Authentication", page = "", area = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] LoginUser(eCommerceApp.Application.DTOs.Identity.LoginUser) on controller AuthenticationController (eCommerceApp.Api).
+2025-11-03 19:47:43.442 +07:00 [INF] Executed DbCommand (5ms) [Parameters=[@__normalizedEmail_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."AccessFailedCount", a."ConcurrencyStamp", a."Email", a."EmailConfirmed", a."Fullname", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+FROM "AspNetUsers" AS a
+WHERE a."NormalizedEmail" = @__normalizedEmail_0
+LIMIT 2
+2025-11-03 19:47:43.552 +07:00 [INF] Executed DbCommand (0ms) [Parameters=[@__normalizedEmail_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."AccessFailedCount", a."ConcurrencyStamp", a."Email", a."EmailConfirmed", a."Fullname", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+FROM "AspNetUsers" AS a
+WHERE a."NormalizedEmail" = @__normalizedEmail_0
+LIMIT 2
+2025-11-03 19:47:43.569 +07:00 [INF] Executed DbCommand (1ms) [Parameters=[@__userId_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a0."Name"
+FROM "AspNetUserRoles" AS a
+INNER JOIN "AspNetRoles" AS a0 ON a."RoleId" = a0."Id"
+WHERE a."UserId" = @__userId_0
+2025-11-03 19:47:43.570 +07:00 [INF] Executed DbCommand (0ms) [Parameters=[@__normalizedEmail_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."AccessFailedCount", a."ConcurrencyStamp", a."Email", a."EmailConfirmed", a."Fullname", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+FROM "AspNetUsers" AS a
+WHERE a."NormalizedEmail" = @__normalizedEmail_0
+LIMIT 2
+2025-11-03 19:47:43.572 +07:00 [INF] Executed DbCommand (0ms) [Parameters=[@__normalizedEmail_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."AccessFailedCount", a."ConcurrencyStamp", a."Email", a."EmailConfirmed", a."Fullname", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+FROM "AspNetUsers" AS a
+WHERE a."NormalizedEmail" = @__normalizedEmail_0
+LIMIT 2
+2025-11-03 19:47:43.572 +07:00 [INF] Executed DbCommand (0ms) [Parameters=[@__normalizedEmail_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."AccessFailedCount", a."ConcurrencyStamp", a."Email", a."EmailConfirmed", a."Fullname", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+FROM "AspNetUsers" AS a
+WHERE a."NormalizedEmail" = @__normalizedEmail_0
+LIMIT 2
+2025-11-03 19:47:43.573 +07:00 [INF] Executed DbCommand (0ms) [Parameters=[@__userId_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a0."Name"
+FROM "AspNetUserRoles" AS a
+INNER JOIN "AspNetRoles" AS a0 ON a."RoleId" = a0."Id"
+WHERE a."UserId" = @__userId_0
+2025-11-03 19:47:43.646 +07:00 [INF] Executed DbCommand (5ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?' (DbType = DateTime), @p2='?' (DbType = Boolean), @p3='?', @p4='?'], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "RefreshToken" ("Id", "ExpiryDate", "IsRevoked", "Token", "UserId")
+VALUES (@p0, @p1, @p2, @p3, @p4);
+2025-11-03 19:47:43.646 +07:00 [INF] Executing OkObjectResult, writing value of type 'eCommerceApp.Application.DTOs.LoginResponse'.
+2025-11-03 19:47:43.647 +07:00 [INF] Executed action AuthenticationController.LoginUser (eCommerceApp.Api) in 283.0941ms
+2025-11-03 19:47:43.647 +07:00 [INF] Executed endpoint 'AuthenticationController.LoginUser (eCommerceApp.Api)'
+2025-11-03 19:47:43.647 +07:00 [INF] HTTP POST /api/Authentication/login responded 200 in 285.8409 ms
+2025-11-03 19:47:43.647 +07:00 [INF] Request finished HTTP/2 POST https://localhost:7291/api/Authentication/login - 200 null application/json; charset=utf-8 286.7636ms
+2025-11-03 19:47:44.224 +07:00 [INF] Request starting HTTP/2 GET https://localhost:7291/api/product/all - null null
+2025-11-03 19:47:44.224 +07:00 [INF] CORS policy execution successful.
+2025-11-03 19:47:44.224 +07:00 [INF] Executing endpoint 'eCommerceApp.Api.Controllers.ProductController.GetAll (eCommerceApp.Api)'
+2025-11-03 19:47:44.224 +07:00 [INF] Route matched with {action = "GetAll", controller = "Product", page = "", area = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll() on controller eCommerceApp.Api.Controllers.ProductController (eCommerceApp.Api).
+2025-11-03 19:47:44.225 +07:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT p."Id", p."CategoryId", p."Description", p."Image", p."Name", p."Price", p."Quantity"
+FROM "Products" AS p
+2025-11-03 19:47:44.225 +07:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[eCommerceApp.Application.DTOs.Product.GetProduct, eCommerceApp.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-11-03 19:47:44.225 +07:00 [INF] Executed action eCommerceApp.Api.Controllers.ProductController.GetAll (eCommerceApp.Api) in 1.1071ms
+2025-11-03 19:47:44.225 +07:00 [INF] Executed endpoint 'eCommerceApp.Api.Controllers.ProductController.GetAll (eCommerceApp.Api)'
+2025-11-03 19:47:44.225 +07:00 [INF] HTTP GET /api/product/all responded 200 in 1.2264 ms
+2025-11-03 19:47:44.225 +07:00 [INF] Request finished HTTP/2 GET https://localhost:7291/api/product/all - 200 null application/json; charset=utf-8 1.4609ms
+2025-11-03 19:58:58.517 +07:00 [INF] Application is shutting down...

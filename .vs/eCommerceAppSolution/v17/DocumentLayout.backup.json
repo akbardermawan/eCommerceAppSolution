@@ -1,0 +1,137 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\C sharp\\eCommerce\\eCommerceAppSolution\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FB79059E-7795-42F8-9B32-B4339BB0876F}|eCommerceApp.Application\\eCommerceApp.Application.csproj|d:\\c sharp\\ecommerce\\ecommerceappsolution\\ecommerceapp.application\\services\\implementations\\order\\orderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB79059E-7795-42F8-9B32-B4339BB0876F}|eCommerceApp.Application\\eCommerceApp.Application.csproj|solutionrelative:ecommerceapp.application\\services\\implementations\\order\\orderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF0959A8-C4BD-40A8-8126-C75781BFF59D}|eCommerceApp.Api\\eCommerceApp.Api.csproj|d:\\c sharp\\ecommerce\\ecommerceappsolution\\ecommerceapp.api\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF0959A8-C4BD-40A8-8126-C75781BFF59D}|eCommerceApp.Api\\eCommerceApp.Api.csproj|solutionrelative:ecommerceapp.api\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB79059E-7795-42F8-9B32-B4339BB0876F}|eCommerceApp.Application\\eCommerceApp.Application.csproj|d:\\c sharp\\ecommerce\\ecommerceappsolution\\ecommerceapp.application\\dtos\\order\\payment\\paymentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB79059E-7795-42F8-9B32-B4339BB0876F}|eCommerceApp.Application\\eCommerceApp.Application.csproj|solutionrelative:ecommerceapp.application\\dtos\\order\\payment\\paymentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB79059E-7795-42F8-9B32-B4339BB0876F}|eCommerceApp.Application\\eCommerceApp.Application.csproj|d:\\c sharp\\ecommerce\\ecommerceappsolution\\ecommerceapp.application\\services\\interfaces\\order\\iorderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB79059E-7795-42F8-9B32-B4339BB0876F}|eCommerceApp.Application\\eCommerceApp.Application.csproj|solutionrelative:ecommerceapp.application\\services\\interfaces\\order\\iorderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5CCFC3F5-D4DE-45E4-AF56-477681B492DF}|eCommerceApp.Domain\\eCommerceApp.Domain.csproj|d:\\c sharp\\ecommerce\\ecommerceappsolution\\ecommerceapp.domain\\interfaces\\order\\iorderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5CCFC3F5-D4DE-45E4-AF56-477681B492DF}|eCommerceApp.Domain\\eCommerceApp.Domain.csproj|solutionrelative:ecommerceapp.domain\\interfaces\\order\\iorderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB79059E-7795-42F8-9B32-B4339BB0876F}|eCommerceApp.Application\\eCommerceApp.Application.csproj|d:\\c sharp\\ecommerce\\ecommerceappsolution\\ecommerceapp.application\\helper\\ordermapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB79059E-7795-42F8-9B32-B4339BB0876F}|eCommerceApp.Application\\eCommerceApp.Application.csproj|solutionrelative:ecommerceapp.application\\helper\\ordermapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AA2535B-1024-487C-9C4E-9108F3487EB9}|eCommerceApp.Infrastructure\\eCommerceApp.Infrastructure.csproj|d:\\c sharp\\ecommerce\\ecommerceappsolution\\ecommerceapp.infrastructure\\repositories\\order\\orderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0AA2535B-1024-487C-9C4E-9108F3487EB9}|eCommerceApp.Infrastructure\\eCommerceApp.Infrastructure.csproj|solutionrelative:ecommerceapp.infrastructure\\repositories\\order\\orderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 210,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PaymentDto.cs",
+              "DocumentMoniker": "D:\\C sharp\\eCommerce\\eCommerceAppSolution\\eCommerceApp.Application\\DTOs\\Order\\Payment\\PaymentDto.cs",
+              "RelativeDocumentMoniker": "eCommerceApp.Application\\DTOs\\Order\\Payment\\PaymentDto.cs",
+              "ToolTip": "D:\\C sharp\\eCommerce\\eCommerceAppSolution\\eCommerceApp.Application\\DTOs\\Order\\Payment\\PaymentDto.cs",
+              "RelativeToolTip": "eCommerceApp.Application\\DTOs\\Order\\Payment\\PaymentDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T06:15:29.548Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "OrderMapper.cs",
+              "DocumentMoniker": "D:\\C sharp\\eCommerce\\eCommerceAppSolution\\eCommerceApp.Application\\Helper\\OrderMapper.cs",
+              "RelativeDocumentMoniker": "eCommerceApp.Application\\Helper\\OrderMapper.cs",
+              "ToolTip": "D:\\C sharp\\eCommerce\\eCommerceAppSolution\\eCommerceApp.Application\\Helper\\OrderMapper.cs",
+              "RelativeToolTip": "eCommerceApp.Application\\Helper\\OrderMapper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T01:28:26.593Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "OrderRepository.cs",
+              "DocumentMoniker": "D:\\C sharp\\eCommerce\\eCommerceAppSolution\\eCommerceApp.Infrastructure\\Repositories\\Order\\OrderRepository.cs",
+              "RelativeDocumentMoniker": "eCommerceApp.Infrastructure\\Repositories\\Order\\OrderRepository.cs",
+              "ToolTip": "D:\\C sharp\\eCommerce\\eCommerceAppSolution\\eCommerceApp.Infrastructure\\Repositories\\Order\\OrderRepository.cs",
+              "RelativeToolTip": "eCommerceApp.Infrastructure\\Repositories\\Order\\OrderRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T00:48:37.418Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IOrderRepository.cs",
+              "DocumentMoniker": "D:\\C sharp\\eCommerce\\eCommerceAppSolution\\eCommerceApp.Domain\\Interfaces\\Order\\IOrderRepository.cs",
+              "RelativeDocumentMoniker": "eCommerceApp.Domain\\Interfaces\\Order\\IOrderRepository.cs",
+              "ToolTip": "D:\\C sharp\\eCommerce\\eCommerceAppSolution\\eCommerceApp.Domain\\Interfaces\\Order\\IOrderRepository.cs",
+              "RelativeToolTip": "eCommerceApp.Domain\\Interfaces\\Order\\IOrderRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T00:47:20.057Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "OrderService.cs",
+              "DocumentMoniker": "D:\\C sharp\\eCommerce\\eCommerceAppSolution\\eCommerceApp.Application\\Services\\Implementations\\Order\\OrderService.cs",
+              "RelativeDocumentMoniker": "eCommerceApp.Application\\Services\\Implementations\\Order\\OrderService.cs",
+              "ToolTip": "D:\\C sharp\\eCommerce\\eCommerceAppSolution\\eCommerceApp.Application\\Services\\Implementations\\Order\\OrderService.cs",
+              "RelativeToolTip": "eCommerceApp.Application\\Services\\Implementations\\Order\\OrderService.cs",
+              "ViewState": "AgIAANkAAAAAAAAAAAAkwP4AAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T23:19:16.191Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IOrderService.cs",
+              "DocumentMoniker": "D:\\C sharp\\eCommerce\\eCommerceAppSolution\\eCommerceApp.Application\\Services\\Interfaces\\Order\\IOrderService.cs",
+              "RelativeDocumentMoniker": "eCommerceApp.Application\\Services\\Interfaces\\Order\\IOrderService.cs",
+              "ToolTip": "D:\\C sharp\\eCommerce\\eCommerceAppSolution\\eCommerceApp.Application\\Services\\Interfaces\\Order\\IOrderService.cs",
+              "RelativeToolTip": "eCommerceApp.Application\\Services\\Interfaces\\Order\\IOrderService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T22:42:03.236Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "OrderController.cs",
+              "DocumentMoniker": "D:\\C sharp\\eCommerce\\eCommerceAppSolution\\eCommerceApp.Api\\Controllers\\OrderController.cs",
+              "RelativeDocumentMoniker": "eCommerceApp.Api\\Controllers\\OrderController.cs",
+              "ToolTip": "D:\\C sharp\\eCommerce\\eCommerceAppSolution\\eCommerceApp.Api\\Controllers\\OrderController.cs",
+              "RelativeToolTip": "eCommerceApp.Api\\Controllers\\OrderController.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAIwD0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T07:01:49.229Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
